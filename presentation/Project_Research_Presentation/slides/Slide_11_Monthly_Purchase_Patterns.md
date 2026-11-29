@@ -1,7 +1,7 @@
 # Slide 11 — Monthly Purchase Patterns
 
 **Phase:** 03 — Exploratory Data Analysis  
-**Status:** Scientific and editorial review completed; ready for rehearsal  
+**Status:** Final scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -23,7 +23,7 @@ The executed code groups the full dataset by Month and VisitorType, then aggrega
 | Nov | 419 | 128 | 30.55% | 2557 | 629 | 24.60% |
 | Dec | 335 | 75 | 22.39% | 1330 | 128 | 9.62% |
 
-New visitors have higher observed rates in nine of the ten represented months. February is the exception: zero purchases among one new-visitor session versus three purchases among 183 returning-visitor sessions. In May the gap is about 18.49 percentage points, in October 2.11 points, and in November 5.95 points, calculated from the displayed rounded rates.
+New-visitor sessions have higher observed rates in nine of the ten represented months. This is an unweighted descriptive count of months, not a purchase rate or inferential test. February is the exception: zero purchases among one new-visitor session versus three purchases among 183 returning-visitor sessions. In May the gap is about 18.49 percentage points, in October 2.11 points, and in November 5.95 points, calculated from the displayed rounded rates.
 
 This is a descriptive subgroup comparison, not a causal estimate, significance test or adjustment for all confounders. Month alone does not account for traffic sources, promotions or other differences. Session counts are not unique customer counts. January and April are absent, not zero-rate months. Other is omitted from this two-group chart but not removed from the dataset. Unequal group sizes and small denominators limit interpretation. Earlier full-dataset exploration included the eventual test partition. The findings do not establish predictive performance or resolve PageValues availability or leakage.
 
@@ -37,24 +37,24 @@ This is a descriptive subgroup comparison, not a causal estimate, significance t
 
 ## Speaker notes — delivery script
 
-After comparing visitor groups overall, I wanted to see whether the pattern persisted within individual months.
+After comparing the overall purchase rates, I wanted to know whether the visitor-type pattern persisted within individual months.
 
-I grouped sessions by month and visitor type, then calculated the proportion of sessions in each group that resulted in a purchase.
+For each month, I divided the number of purchasing sessions by the total sessions in each visitor group.
 
-The chart shows that new-visitor sessions had higher observed purchase rates in nine of the ten represented months. However, the size of the difference varies. In May, the rates were approximately 27.6 percent for new visitors and 9.1 percent for returning visitors, whereas in October they were much closer.
+New-visitor sessions had a higher observed purchase rate in nine of the ten represented months. The difference was not constant: in May, the rates were 27.6 and 9.1 percent, while in October they were 22.6 and 20.5 percent, respectively.
 
-February was the exception, but its new-visitor group contained only one session. That zero percent rate is based on a single observation, so we should not treat it as a reliable estimate.
+February was the exception, but the new-visitor group contained only one session. Its zero percent purchase rate therefore provides very limited evidence.
 
-The overall pattern appears across most observed months, but this is descriptive evidence, not proof that visitor type causes purchases.
+This suggests that the overall association is not confined to a single month. However, the comparison does not establish causality or prove that visitor type will improve prediction.
 
-**Transition to Slide 12:** I then examined how product-page browsing differed between purchase and non-purchase sessions.
+**Transition to Slide 12:** I then examined how product-page browsing differed between purchasing and non-purchasing sessions.
 
 ### Delivery cues
 
 - Introduce the question, then follow the grouped bars.
 - Point to May and October to explain variation in the size of the observed difference.
 - Pause at February and emphasize the denominator.
-- Estimated delivery: 70–90 seconds including transition and pauses; confirm through personal rehearsal.
+- Estimated delivery: 65–85 seconds including transition and pauses; confirm through personal rehearsal.
 
 ### Possible professor questions
 
@@ -69,7 +69,7 @@ The overall pattern appears across most observed months, but this is descriptive
 
 ## Visual instructions
 
-Use a zero-based grouped bar chart on a common percentage axis. Preserve chronological order for represented months, display rates rounded to one decimal, distinguish the two series by consistent colors, and keep the February denominator warning visible. The figure is redrawn from the observed documented results, not a new experiment.
+Use a zero-based grouped bar chart on a common percentage axis. Preserve chronological order for represented months, label February, May and October rates to one decimal; retain all exact rates and denominators in the preparation table. Match Slide 10: green for new visitors, navy for returning visitors, and keep the February denominator warning visible. The figure is redrawn from the observed documented results, not a new experiment.
 
 ## Review record
 
@@ -77,6 +77,12 @@ Use a zero-based grouped bar chart on a common percentage axis. Preserve chronol
 - Confirmed the zero-based common scale, chronological represented-month labels, nine-of-ten observation, and explicit February denominator and absent-month caveats.
 - Refined the delivery script to emphasize uncertainty in February and distinguish description from causation.
 - Editorial read-through checked transition from Slide 10 and into Slide 12. SVG source was inspected; actual projected appearance and personal rehearsal remain pending.
+
+### Final review refinements
+
+- Matched visitor-type colors to Slide 10 and reduced chart labels to the three months discussed aloud (February, May and October). All 20 bars and their underlying values are retained.
+- Clarified that the nine-of-ten observation is an unweighted count of represented months, not a pooled purchase rate, evidence of statistical significance, or evidence of out-of-sample predictive usefulness.
+- Rechecked delivery script and transition; chart source inspected, actual projection and personal rehearsal pending.
 
 ## Source references
 
