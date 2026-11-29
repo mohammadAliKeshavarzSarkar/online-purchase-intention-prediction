@@ -1,39 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
-<title id="title">Observed product-page visit percentiles by purchase outcome</title>
-<desc id="desc">No purchase Q1 6, median 16, Q3 35, P95 97, IQR 29. Purchase Q1 15, median 29, Q3 57, P95 159, IQR 42. Boxes show Q1 to Q3, vertical lines the median and separate dots P95, not whiskers or outliers.</desc>
-<rect width="960" height="480" fill="#FFFFFF" rx="12"/>
-<g font-family="Arial, Helvetica, sans-serif">
-<path d="M100 45 V263" stroke="#D7E1E9"/><text x="100" y="283" text-anchor="middle" font-size="15" fill="#526779">0</text>
-<path d="M298 45 V263" stroke="#D7E1E9"/><text x="298" y="283" text-anchor="middle" font-size="15" fill="#526779">40</text>
-<path d="M496 45 V263" stroke="#D7E1E9"/><text x="496" y="283" text-anchor="middle" font-size="15" fill="#526779">80</text>
-<path d="M694 45 V263" stroke="#D7E1E9"/><text x="694" y="283" text-anchor="middle" font-size="15" fill="#526779">120</text>
-<path d="M892 45 V263" stroke="#D7E1E9"/><text x="892" y="283" text-anchor="middle" font-size="15" fill="#526779">160</text>
-<text x="24" y="53" font-size="21" font-weight="700" fill="#183D5D">No purchase</text>
-<rect x="129.7" y="65" width="143.55" height="38" rx="3" fill="#DCE5ED" stroke="#183D5D" stroke-width="1.5"/>
-<path d="M179.2 65 V103" stroke="#183D5D" stroke-width="3"/>
-<circle cx="580.1500000000001" cy="84" r="6" fill="#183D5D"/>
-<text x="129.7" y="123" font-size="15" text-anchor="middle" fill="#183D5D">6</text>
-<text x="179.2" y="141" font-size="15" text-anchor="middle" fill="#183D5D">16</text>
-<text x="273.25" y="123" font-size="15" text-anchor="middle" fill="#183D5D">35</text>
-<text x="580.1500000000001" y="68" font-size="16" font-weight="700" text-anchor="middle" fill="#183D5D">97</text>
-<text x="24" y="167" font-size="21" font-weight="700" fill="#246B53">Purchase</text>
-<rect x="174.25" y="179" width="207.9" height="38" rx="3" fill="#DCECE5" stroke="#246B53" stroke-width="1.5"/>
-<path d="M243.55 179 V217" stroke="#246B53" stroke-width="3"/>
-<circle cx="887.0500000000001" cy="198" r="6" fill="#246B53"/>
-<text x="174.25" y="237" font-size="15" text-anchor="middle" fill="#246B53">15</text>
-<text x="243.55" y="255" font-size="15" text-anchor="middle" fill="#246B53">29</text>
-<text x="382.15000000000003" y="237" font-size="15" text-anchor="middle" fill="#246B53">57</text>
-<text x="887.0500000000001" y="182" font-size="16" font-weight="700" text-anchor="middle" fill="#246B53">159</text>
-<text x="496" y="305" text-anchor="middle" font-size="16" fill="#526779">Product-page visits</text>
-<rect x="100" y="322" width="30" height="16" fill="#DCE5ED" stroke="#183D5D"/><text x="140" y="335" font-size="16" fill="#526779">Q1–Q3</text>
-<path d="M318 320 V340" stroke="#183D5D" stroke-width="3"/><text x="332" y="335" font-size="16" fill="#526779">Median</text>
-<circle cx="514" cy="330" r="6" fill="#183D5D"/><text x="529" y="335" font-size="16" fill="#526779">95th percentile</text>
-<rect x="24" y="354" width="448" height="72" rx="6" fill="#F2F6FA"/>
-<text x="42" y="379" font-size="15" font-weight="600" fill="#526779">No purchase · IQR</text>
-<text x="42" y="411" font-size="25" font-weight="700" fill="#183D5D">35 − 6 = 29 pages</text>
-<rect x="488" y="354" width="448" height="72" rx="6" fill="#F2F6FA"/>
-<text x="506" y="379" font-size="15" font-weight="600" fill="#526779">Purchase · IQR</text>
-<text x="506" y="411" font-size="25" font-weight="700" fill="#246B53">57 − 15 = 42 pages</text>
-<text x="24" y="450" font-size="17" font-weight="600" fill="#183D5D">Higher reported percentiles and wider IQR in purchasing sessions.</text>
-<text x="24" y="472" font-size="13" fill="#526779">Source: documented Lesson 8. Quantile summary, not a conventional boxplot.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Product-page visit percentiles by purchase outcome</title>
+  <desc id="desc">Shared linear scale from 0 to 160 visits. No purchase: Q1 6, median 16, Q3 35, P95 97, IQR 29. Purchase: Q1 15, median 29, Q3 57, P95 159, IQR 42. Shaded intervals represent Q1 to Q3, vertical lines represent medians and isolated dots represent P95, not outliers or whiskers.</desc>
+  <rect width="1200" height="520" rx="12" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#183D5D">
+    <text x="28" y="31" font-size="16" font-weight="700" letter-spacing="1.2" fill="#526779">OBSERVED QUANTILES</text>
+    <rect x="408" y="16" width="30" height="18" rx="2" fill="#DCE5ED" stroke="#183D5D"/>
+    <text x="449" y="31" font-size="17" fill="#526779">Q1–Q3 · middle 50%</text>
+    <path d="M692 15 V35" stroke="#183D5D" stroke-width="3"/>
+    <text x="705" y="31" font-size="17" fill="#526779">Median</text>
+    <circle cx="843" cy="25" r="6" fill="#183D5D"/>
+    <text x="858" y="31" font-size="17" fill="#526779">P95 · 95th percentile</text>
+    <path d="M28 49 H1172" stroke="#D7E1E9"/>
+    <g stroke="#E0E7ED" stroke-width="1">
+      <path d="M230 64 V310 M450 64 V310 M670 64 V310 M890 64 V310 M1110 64 V310"/>
+    </g>
+    <path d="M28 186 H1172" stroke="#E0E7ED" stroke-dasharray="4 5"/>
+    <g id="no-purchase" fill="#183D5D">
+      <rect x="28" y="106" width="5" height="38" rx="2.5"/>
+      <text x="48" y="121" font-size="23" font-weight="700">No purchase</text>
+      <text x="48" y="144" font-size="16" fill="#526779">Revenue = False</text>
+      <rect x="263" y="106" width="159.5" height="38" rx="3" fill="#DCE5ED" stroke="#183D5D" stroke-width="1.5"/>
+      <path d="M318 106 V144" stroke="#183D5D" stroke-width="4"/>
+      <circle cx="763.5" cy="125" r="7"/>
+      <g font-size="18" font-weight="600" text-anchor="middle">
+        <text x="263" y="87">Q1: 6</text><text x="422.5" y="87">Q3: 35</text>
+        <text x="318" y="172">Median: 16</text><text x="763.5" y="87">P95: 97</text>
+      </g>
+      <path d="M263 93 V106 M422.5 93 V106 M318 144 V155 M763.5 93 V116" stroke="#183D5D" stroke-width="1.2" fill="none"/>
+    </g>
+    <g id="purchase" fill="#246B53">
+      <rect x="28" y="230" width="5" height="38" rx="2.5"/>
+      <text x="48" y="245" font-size="23" font-weight="700">Purchase</text>
+      <text x="48" y="268" font-size="16" fill="#526779">Revenue = True</text>
+      <rect x="312.5" y="230" width="231" height="38" rx="3" fill="#DCECE5" stroke="#246B53" stroke-width="1.5"/>
+      <path d="M389.5 230 V268" stroke="#246B53" stroke-width="4"/>
+      <circle cx="1104.5" cy="249" r="7"/>
+      <g font-size="18" font-weight="600" text-anchor="middle">
+        <text x="312.5" y="211">Q1: 15</text><text x="543.5" y="211">Q3: 57</text>
+        <text x="389.5" y="296">Median: 29</text><text x="1104.5" y="211">P95: 159</text>
+      </g>
+      <path d="M312.5 217 V230 M543.5 217 V230 M389.5 268 V279 M1104.5 217 V240" stroke="#246B53" stroke-width="1.2" fill="none"/>
+    </g>
+    <path d="M230 310 H1110 M230 310 V318 M450 310 V318 M670 310 V318 M890 310 V318 M1110 310 V318" stroke="#71899E" stroke-width="1.5" fill="none"/>
+    <g text-anchor="middle" font-size="16" fill="#526779">
+      <text x="230" y="337">0</text><text x="450" y="337">40</text><text x="670" y="337">80</text><text x="890" y="337">120</text><text x="1110" y="337">160</text>
+      <text x="670" y="361" font-size="18">Product-page visits</text>
+    </g>
+    <rect x="28" y="379" width="564" height="72" rx="6" fill="#F2F6FA"/>
+    <rect x="28" y="379" width="5" height="72" rx="2" fill="#183D5D"/>
+    <text x="48" y="402" font-size="15" font-weight="600" fill="#526779">NO PURCHASE · IQR</text>
+    <text x="48" y="433" font-size="26" font-weight="700">35 − 6 = 29 visits</text>
+    <rect x="608" y="379" width="564" height="72" rx="6" fill="#F2F6FA"/>
+    <rect x="608" y="379" width="5" height="72" rx="2" fill="#246B53"/>
+    <text x="628" y="402" font-size="15" font-weight="600" fill="#526779">PURCHASE · IQR</text>
+    <text x="628" y="433" font-size="26" font-weight="700" fill="#246B53">57 − 15 = 42 visits</text>
+    <text x="28" y="478" font-size="20" font-weight="600">Purchasing sessions have higher reported percentiles and a wider IQR.</text>
+    <text x="28" y="503" font-size="14" fill="#526779">Source: documented Lesson 8 experiment. Quantile summary, not a conventional boxplot.</text>
+  </g>
+</svg>
