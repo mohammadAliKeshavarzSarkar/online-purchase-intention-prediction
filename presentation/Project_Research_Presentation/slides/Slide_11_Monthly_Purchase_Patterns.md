@@ -1,7 +1,7 @@
 # Slide 11 — Monthly Purchase Patterns
 
 **Phase:** 03 — Exploratory Data Analysis  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -43,9 +43,9 @@ I grouped sessions by month and visitor type, then calculated the proportion of 
 
 The chart shows that new-visitor sessions had higher observed purchase rates in nine of the ten represented months. However, the size of the difference varies. In May, the rates were approximately 27.6 percent for new visitors and 9.1 percent for returning visitors, whereas in October they were much closer.
 
-February was the exception, but its new-visitor group contained only one session. A zero percent rate from a single observation is weak evidence.
+February was the exception, but its new-visitor group contained only one session. That zero percent rate is based on a single observation, so we should not treat it as a reliable estimate.
 
-The pattern appears across multiple months, but these comparisons do not establish a causal effect.
+The overall pattern appears across most observed months, but this is descriptive evidence, not proof that visitor type causes purchases.
 
 **Transition to Slide 12:** I then examined how product-page browsing differed between purchase and non-purchase sessions.
 
@@ -70,6 +70,13 @@ The pattern appears across multiple months, but these comparisons do not establi
 ## Visual instructions
 
 Use a zero-based grouped bar chart on a common percentage axis. Preserve chronological order for represented months, display rates rounded to one decimal, distinguish the two series by consistent colors, and keep the February denominator warning visible. The figure is redrawn from the observed documented results, not a new experiment.
+
+## Review record
+
+- Checked all 20 plotted rates against Lesson 6 counts; the ten new-visitor groups total 1,694 sessions and 422 purchases, and the ten returning-visitor groups total 10,551 sessions and 1,470 purchases, reconciling with Slide 10.
+- Confirmed the zero-based common scale, chronological represented-month labels, nine-of-ten observation, and explicit February denominator and absent-month caveats.
+- Refined the delivery script to emphasize uncertainty in February and distinguish description from causation.
+- Editorial read-through checked transition from Slide 10 and into Slide 12. SVG source was inspected; actual projected appearance and personal rehearsal remain pending.
 
 ## Source references
 
