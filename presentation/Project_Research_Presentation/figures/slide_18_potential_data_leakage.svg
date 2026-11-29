@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+<title id="title">PageValues association and proposed sensitivity comparison</title><desc id="desc">Full dataset: 11.44 percent of non-purchasing sessions and 80.61 percent of purchasing sessions have positive PageValues. Difference 69.17 percentage points. Pearson correlation 0.493. Proposed, unexecuted comparison: 17 raw features including PageValues versus 16 excluding it, under identical training cross-validation conditions.</desc>
+<rect width="1200" height="590" rx="12" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#183D5D">
+<text x="28" y="30" font-size="16" font-weight="700" letter-spacing="1" fill="#526779">OBSERVED EVIDENCE · FULL DATASET</text>
+<path d="M28 47 H1172" stroke="#D7E1E9"/>
+<text x="28" y="78" font-size="21" font-weight="700">Sessions with PageValues greater than zero</text>
+<path d="M250 95 V218" stroke="#D7E1E9"/><text x="250" y="239" text-anchor="middle" font-size="16" fill="#526779">0%</text>
+<path d="M462.5 95 V218" stroke="#D7E1E9"/><text x="462.5" y="239" text-anchor="middle" font-size="16" fill="#526779">25%</text>
+<path d="M675 95 V218" stroke="#D7E1E9"/><text x="675" y="239" text-anchor="middle" font-size="16" fill="#526779">50%</text>
+<path d="M887.5 95 V218" stroke="#D7E1E9"/><text x="887.5" y="239" text-anchor="middle" font-size="16" fill="#526779">75%</text>
+<path d="M1100 95 V218" stroke="#D7E1E9"/><text x="1100" y="239" text-anchor="middle" font-size="16" fill="#526779">100%</text>
+<text x="28" y="124" font-size="21" font-weight="700" fill="#183D5D">No purchase</text><text x="28" y="145" font-size="15" fill="#526779">n = 10,422</text><rect x="250" y="103" width="97.24" height="42" rx="3" fill="#183D5D"/><text x="359.24" y="130" font-size="23" font-weight="700" fill="#183D5D">11.44%</text>
+<text x="28" y="189" font-size="21" font-weight="700" fill="#246B53">Purchase</text><text x="28" y="210" font-size="15" fill="#526779">n = 1,908</text><rect x="250" y="168" width="685.185" height="42" rx="3" fill="#246B53"/><text x="947.185" y="195" font-size="23" font-weight="700" fill="#246B53">80.61%</text>
+<rect x="28" y="260" width="564" height="74" rx="6" fill="#F2F6FA"/><rect x="608" y="260" width="564" height="74" rx="6" fill="#F2F6FA"/>
+<text x="48" y="283" font-size="15" font-weight="600" fill="#526779">DIFFERENCE BETWEEN GROUPS</text><text x="48" y="316" font-size="27" font-weight="700">69.17 percentage points</text>
+<text x="628" y="283" font-size="15" font-weight="600" fill="#526779">PEARSON CORRELATION WITH REVENUE</text><text x="628" y="316" font-size="27" font-weight="700">r ≈ 0.493</text>
+<path d="M28 352 H1172" stroke="#D7E1E9"/>
+<text x="28" y="376" font-size="16" font-weight="700" letter-spacing=".8" fill="#526779">PROPOSED SENSITIVITY ANALYSIS · NOT YET EXECUTED</text>
+<rect x="28" y="392" width="564" height="80" rx="6" fill="white" stroke="#B6CADB" stroke-width="1.5"/>
+<rect x="608" y="392" width="564" height="80" rx="6" fill="white" stroke="#B6CADB" stroke-width="1.5"/>
+<text x="48" y="426" font-size="26" font-weight="700">17 raw features</text><text x="48" y="451" font-size="18" fill="#526779">Including PageValues</text>
+<text x="628" y="426" font-size="26" font-weight="700">16 raw features</text><text x="628" y="451" font-size="18" fill="#526779">Excluding PageValues</text>
+<path d="M310 472 V487 H890 V472 M600 487 V501" fill="none" stroke="#71899E" stroke-width="1.5"/>
+<text x="600" y="522" text-anchor="middle" font-size="18" font-weight="600">Identical training cross-validation conditions</text>
+<text x="28" y="552" font-size="21" font-weight="700">Association alone does not prove leakage.</text>
+<text x="28" y="576" font-size="14" fill="#526779">Source: documented Lesson 12 experiment · No model results reported.</text>
+</g></svg>
