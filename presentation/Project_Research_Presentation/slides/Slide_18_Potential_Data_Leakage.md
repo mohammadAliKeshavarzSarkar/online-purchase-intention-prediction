@@ -1,7 +1,7 @@
 # Slide 18 — Potential Data Leakage
 
 **Phase:** 04 — Critical Research Investigation  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -35,13 +35,13 @@ The PageValues analysis uses all rows, including the eventual test partition eve
 
 ## Speaker notes — delivery script
 
-The results show a clear association with purchase outcome. About eleven percent of non-purchasing sessions have a positive PageValues value, compared with eighty-one percent of purchasing sessions. The Pearson correlation with Revenue is approximately zero point four nine three.
+I compared PageValues between the two purchase-outcome groups. About eleven percent of non-purchasing sessions had a value above zero, compared with eighty-one percent of purchasing sessions. The correlation with Revenue was approximately zero point four nine.
 
-But this does not prove leakage. The feature could contain valid historical information, or it could depend on the current transaction. Its exact construction is still unclear.
+This is a clear association, but it does not tell us whether the feature contains information from the current transaction.
 
-To investigate its influence, I plan to compare two configurations: all seventeen raw features and sixteen features without PageValues, using the same training cross-validation conditions. This comparison has not yet been performed.
+My next step is to compare models using all seventeen raw features against models using sixteen, excluding PageValues. Both configurations will use the same training cross-validation conditions. This experiment has not yet been performed, and even a performance difference would not prove leakage.
 
-**Transition to Phase 05:** Before running these models, I needed to prepare the input features correctly, starting with categorical encoding.
+**Transition to Phase 05:** Before training these models, I began preparing the input features, starting with categorical encoding.
 
 ### Delivery cues
 
@@ -69,6 +69,13 @@ To investigate its influence, I plan to compare two configurations: all seventee
 - Show both observed percentages on a common zero-based percentage axis and label group denominators. Keep raw summary statistics in preparation notes.
 - Separate observed evidence from the proposed experiment using a divider and a clearly marked unexecuted status.
 - Do not invent model scores or imply that the correlation confirms leakage.
+
+## Review record
+
+- Reopened Lesson 12 and checked both summary rows, the reported Pearson coefficient, the 69.17 percentage-point difference, and both proportional SVG bar widths against the common zero-based scale. The correlation is displayed to three decimal places and spoken to two.
+- Refined the speech to distinguish observed conditional proportions from a leakage conclusion. The proposed 17-versus-16 raw-feature comparison is explicitly unexecuted and cannot alone establish feature provenance.
+- Confirmed the transition from Slide 17 and into categorical encoding. Full-dataset exploration and unresolved prediction-time availability remain explicit in the notes. No research data, code or experiments changed.
+- SVG geometry, labels and hierarchy checked from source; fresh rendered display, projection and personal rehearsal remain pending.
 
 ## Source references
 
