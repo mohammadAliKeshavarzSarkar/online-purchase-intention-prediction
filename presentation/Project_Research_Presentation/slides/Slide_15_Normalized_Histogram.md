@@ -1,7 +1,7 @@
 # Slide 15 — Product-Page Visits: Normalized Histogram
 
 **Phase:** 03 — Exploratory Data Analysis  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; original PNG reference verified; ready for rehearsal (visual display check pending)  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -49,13 +49,13 @@ Earlier exploratory work used all rows, including the eventual test partition. T
 
 To address the limitations of the previous histograms, I used the same ten-visit intervals for both groups and expressed the frequencies as percentages.
 
-Each bar now represents the proportion of sessions in that interval within its own purchase-outcome group. This allows a more meaningful comparison despite the unequal group sizes.
+Each bar represents the percentage of its own outcome group within a particular interval. This makes the comparison more meaningful despite the unequal group sizes.
 
-The documented plot shows that low page counts are more common among non-purchasing sessions, while purchasing sessions have higher proportions in several moderate and higher intervals. However, the distributions overlap substantially.
+Low page counts are more common among non-purchasing sessions, while purchasing sessions have higher percentages in several moderate and higher intervals. However, the distributions overlap substantially, so page count alone does not perfectly separate the outcomes.
 
-The displayed range ends at 210 visits. Larger observations remain in the dataset, and the percentages use each group's full sample size.
+The displayed range ends at 210 visits. Larger observations remain in the dataset, and each percentage uses its full group denominator.
 
-**Transition to Phase 04:** Having identified these descriptive patterns, I then moved toward a more controlled evaluation strategy, beginning with a stratified training and testing split.
+**Transition to Phase 04:** Having explored these descriptive patterns, I moved toward a more controlled evaluation strategy, beginning with a stratified training and testing split.
 
 ### Delivery cues
 
@@ -85,6 +85,13 @@ The displayed range ends at 210 visits. Larger observations remain in the datase
 - Use the figure as the main visual, with the method subtitle and one takeaway.
 - Keep the display-range caveat visible below the figure.
 - Repository existence and output path are verified. Direct binary retrieval returned a UTF-8 decoding error, so a fresh visual display check is pending; rely on documented prior observations rather than claiming a new pixel-level review.
+
+## Review record
+
+- Verified shared bin construction, 22 boundaries and 21 intervals, weighting denominators, original file path and the full-group interpretation against Lesson 10 and the implementation.
+- Confirmed that the plotted percentages are outcome-conditional frequencies, not posterior purchase probabilities, probability densities, or scaled feature values. Preserved the display-range caveat and labeled previously reported first-bin percentages as approximate visual estimates only.
+- Verified the original PNG in the live main-branch tree (blob c227b586134d4be1a131d39a183f430e332702f3, 43,885 bytes). Linked it unchanged; binary retrieval failed with a UTF-8 decoding error, so a new visual display inspection remains pending.
+- Refined delivery to distinguish descriptive overlap from predictive model results. Confirmed continuity with Slide 14 and the planned Phase 04 split; no new experiment or claim of causal effect was introduced. Personal rehearsal remains pending.
 
 ## Source references
 
