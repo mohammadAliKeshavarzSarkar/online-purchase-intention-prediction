@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
 <title id="title">Session-level supervised binary classification</title>
-<desc id="desc">A session's input features X enter a planned classifier, which produces a single predicted class: purchase or no purchase. The actual Revenue label y is separate and provides supervision during training and reference labels for evaluation. Conceptual diagram, not a trained model.</desc>
+<desc id="desc">A session's input features x enter a planned classifier, which produces a single predicted class: purchase or no purchase. The actual Revenue label y is separate and provides supervision during training and reference labels for evaluation. Conceptual diagram, not a trained model.</desc>
 <rect width="960" height="390" rx="12" fill="#FFFFFF"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="36" y="33" font-size="13" font-weight="700" letter-spacing="1.5" fill="#526779">INPUT</text>
 <text x="361" y="33" font-size="13" font-weight="700" letter-spacing="1.5" fill="#526779">PROPOSED MODEL</text>
 <text x="687" y="33" font-size="13" font-weight="700" letter-spacing="1.5" fill="#526779">PREDICTED CLASS</text>
 <rect x="36" y="52" width="238" height="177" rx="9" fill="#EAF1F7" stroke="#B6CADB" stroke-width="1.5"/>
-<text x="55" y="84" font-size="19" font-weight="700" fill="#183D5D">Session features (X)</text>
+<text x="55" y="84" font-size="19" font-weight="700" fill="#183D5D">Session features (x)</text>
 <g font-size="17" fill="#334F65">
 <text x="55" y="119">• Product-page visits</text>
 <text x="55" y="150">• Browsing duration</text>
@@ -16,7 +16,7 @@
 <text x="55" y="211" font-size="13" fill="#526779">Examples of inputs</text>
 <rect x="361" y="93" width="238" height="96" rx="9" fill="#183D5D"/>
 <text x="480" y="129" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">Classifier</text>
-<text x="480" y="157" text-anchor="middle" font-size="19" fill="#D9E7F2">ŷ = f(X)</text>
+<text x="480" y="157" text-anchor="middle" font-size="19" fill="#D9E7F2">ŷ = f(x)</text>
 <g stroke="#71899E" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M274 141 H359 M351 134 L359 141 L351 148"/>
 <path d="M599 141 H643 V93 H685 M677 86 L685 93 L677 100"/>
