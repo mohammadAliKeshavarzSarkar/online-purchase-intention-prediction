@@ -14,7 +14,7 @@ Each non-purchasing observation receives weight 100/10422 and each purchasing ob
 
 `h_g(B) = 100 × n_g(B) / N_g`
 
-Here N_g is the total number of sessions in the outcome group and n_g(B) is the number of that group's sessions in B. These are conditional percentages of visits given the outcome, not purchase probabilities given a page-count interval. The bars are not probability densities, and this histogram normalization is not numerical feature scaling for machine learning.
+Here N_g is the total number of sessions in the outcome group and n_g(B) is the number of that group's sessions in B. These are percentages of sessions falling within a visit-count interval, conditional on the outcome group, not purchase probabilities given that interval. The bars are not probability densities, and this histogram normalization is not numerical feature scaling for machine learning.
 
 | Property | Original histograms (Slide 14) | Normalized histogram (Slide 15) |
 |---|---|---|
@@ -47,15 +47,13 @@ Earlier exploratory work used all rows, including the eventual test partition. T
 
 ## Speaker notes — delivery script
 
-To address the limitations of the previous histograms, I used the same ten-visit intervals for both groups and expressed the frequencies as percentages.
+In this revised histogram, both groups use the same ten-visit intervals. Each bar shows the percentage of its own outcome group that falls within that interval.
 
-Each bar represents the percentage of its own outcome group within a particular interval. This makes the comparison more meaningful despite the unequal group sizes.
+Low page counts are more common among non-purchasing sessions, while purchasing sessions have higher percentages in several moderate and higher intervals. But there is substantial overlap, so this feature alone does not perfectly separate the outcomes.
 
-Low page counts are more common among non-purchasing sessions, while purchasing sessions have higher percentages in several moderate and higher intervals. However, the distributions overlap substantially, so page count alone does not perfectly separate the outcomes.
+Notice that the displayed range ends at 210 visits. Higher counts are not shown, but they remain in the dataset and in the percentage denominators.
 
-The displayed range ends at 210 visits. Larger observations remain in the dataset, and each percentage uses its full group denominator.
-
-**Transition to Phase 04:** Having explored these descriptive patterns, I moved toward a more controlled evaluation strategy, beginning with a stratified training and testing split.
+**Transition to Phase 04:** These exploratory findings help identify features worth investigating, but they do not establish predictive performance. I had explored the full dataset, so I then created a stratified train-test split to structure the subsequent evaluation.
 
 ### Delivery cues
 
@@ -64,7 +62,7 @@ The displayed range ends at 210 visits. Larger observations remain in the datase
 - Explain that each bar uses its own group's full denominator. It is not the probability of purchasing given a page count.
 - Point to the low-count region and overlap; do not state visual estimates as exact values.
 - Mention the 210-visit display boundary and that observations beyond it remain in the dataset.
-- Estimated delivery: 65–85 seconds including pauses and transition; confirm in personal rehearsal.
+- Estimated delivery: 60–80 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -92,6 +90,10 @@ The displayed range ends at 210 visits. Larger observations remain in the datase
 - Confirmed that the plotted percentages are outcome-conditional frequencies, not posterior purchase probabilities, probability densities, or scaled feature values. Preserved the display-range caveat and labeled previously reported first-bin percentages as approximate visual estimates only.
 - Verified the original PNG in the live main-branch tree (blob c227b586134d4be1a131d39a183f430e332702f3, 43,885 bytes). Linked it unchanged; binary retrieval failed with a UTF-8 decoding error, so a new visual display inspection remains pending.
 - Refined delivery to distinguish descriptive overlap from predictive model results. Confirmed continuity with Slide 14 and the planned Phase 04 split; no new experiment or claim of causal effect was introduced. Personal rehearsal remains pending.
+
+### Phase 03 speech continuity review
+
+- Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
 
 ## Source references
 
