@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+<title id="title">Online shopping behavior and machine learning</title>
+<desc id="desc">Conceptual illustration of an online shop, behavioral data and feature analysis. No experimental measurements or trained model results are depicted.</desc>
+<rect width="640" height="440" rx="20" fill="#F2F6FA"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#183D5D">
+<g transform="translate(46 76)">
+<rect width="298" height="230" rx="14" fill="#fff" stroke="#B6CADB" stroke-width="2"/>
+<path d="M0 38 H298" stroke="#B6CADB" stroke-width="2"/>
+<circle cx="20" cy="19" r="4" fill="#9EB4C7"/><circle cx="34" cy="19" r="4" fill="#9EB4C7"/><circle cx="48" cy="19" r="4" fill="#9EB4C7"/>
+<rect x="21" y="58" width="256" height="33" rx="6" fill="#E9F0F6"/>
+<path d="M34 74 H112 M240 69 H262 L258 82 H243 L238 66 H233" fill="none" stroke="#5184AD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="245" cy="86" r="2" fill="#5184AD"/><circle cx="256" cy="86" r="2" fill="#5184AD"/>
+<g fill="#F2F6FA" stroke="#C6D6E3"><rect x="21" y="108" width="76" height="97" rx="6"/><rect x="111" y="108" width="76" height="97" rx="6"/><rect x="201" y="108" width="76" height="97" rx="6"/></g>
+<g fill="none" stroke="#5184AD" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M43 129 L53 124 L60 131 L67 124 L77 129 L84 140 L75 146 L73 137 V164 H47 V137 L45 146 L36 140 Z"/>
+<rect x="130" y="134" width="38" height="30" rx="4"/><path d="M139 134 V129 Q149 117 159 129 V134"/>
+<path d="M223 143 Q231 129 240 139 L249 151 L260 156 V165 H218 V151 Z"/>
+<path d="M33 179 H83 M123 179 H173 M213 179 H263" stroke="#9EB4C7"/>
+</g></g>
+<path d="M344 149 H376 V126 H395 M344 191 H395 M344 233 H376 V256 H395" fill="none" stroke="#8BA8C0" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="#fff" stroke="#B6CADB" stroke-width="1.8"><rect x="395" y="103" width="198" height="46" rx="7"/><rect x="395" y="168" width="198" height="46" rx="7"/><rect x="395" y="233" width="198" height="46" rx="7"/></g>
+<g fill="#5184AD"><circle cx="415" cy="126" r="5"/><circle cx="415" cy="191" r="5"/><circle cx="415" cy="256" r="5"/></g>
+<g font-size="15" font-weight="600"><text x="430" y="131">Pages visited</text><text x="430" y="196">Browsing duration</text><text x="430" y="261">Visitor attributes</text></g>
+<path d="M494 279 V318" stroke="#8BA8C0" stroke-width="2.5"/><path d="M488 311 L494 318 L500 311" fill="none" stroke="#8BA8C0" stroke-width="2.5"/>
+<rect x="395" y="319" width="198" height="46" rx="7" fill="#183D5D"/>
+<text x="494" y="347" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Feature analysis</text>
+<text x="195" y="337" text-anchor="middle" font-size="15" font-weight="600">Online shopping session</text>
+<text x="320" y="409" text-anchor="middle" font-size="12" fill="#526779">Conceptual illustration · not experimental results</text>
+</g></svg>
