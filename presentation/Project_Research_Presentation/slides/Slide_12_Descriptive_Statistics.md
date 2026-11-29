@@ -35,24 +35,20 @@ Product-page visits by purchase outcome
 
 ## Speaker notes — delivery script
 
-I next examined the number of product-page visits in purchasing and non-purchasing sessions.
+Purchasing sessions averaged about 48 product-page visits, compared with 29 for non-purchasing sessions. The median also differed: 29 versus 16 visits.
 
-Purchasing sessions averaged about 48 visits, compared with 29 for non-purchasing sessions. However, unusually large values can influence the mean.
+What interested me was that the largest observed count, 705, actually belonged to a non-purchasing session.
 
-The medians show a similar difference: 29 visits for purchasing sessions and 16 for non-purchasing sessions.
+In both groups, the mean is higher than the median. This suggests possible right skew, because large values can influence the mean. But an unusually high value is not automatically a data error.
 
-Interestingly, the highest observed count was 705 visits in a non-purchasing session, despite that group's lower mean.
-
-In both groups, the mean is higher than the median. This is consistent with possible right skew, but it does not establish the distribution's shape. Extreme observations are not necessarily errors.
-
-**Transition to Slide 13:** To understand the spread beyond these central values, I examined percentiles and the interquartile range.
+**Transition to Slide 13:** To see more than the average, I examined how widely the observations were spread.
 
 ### Delivery cues
 
 - Point to the mean bars, then the medians, then the maximum counts.
 - Emphasize that the mean and median describe groups, whereas the maximum describes an extreme observation.
 - Do not describe the maxima as proven erroneous outliers.
-- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
+- Estimated delivery: 45–60 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -78,6 +74,10 @@ In both groups, the mean is higher than the median. This is consistent with poss
 - Checked the common zero-based scale and bar widths for the four central-tendency values. The observed maxima are separately labeled and not represented on that scale.
 - Refined the speaking script to distinguish evidence consistent with right skew from proof of distribution shape, and to avoid classifying maxima as proven outliers.
 - Confirmed the transition from Slide 11 and toward Slide 13. SVG source and textual delivery reviewed; projected appearance and personal rehearsal remain pending.
+
+### Phase 03 speech continuity review
+
+- Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
 
 ## Source references
 
