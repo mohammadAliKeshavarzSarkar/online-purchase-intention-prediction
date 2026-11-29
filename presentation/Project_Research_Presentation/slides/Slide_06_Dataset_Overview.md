@@ -1,7 +1,7 @@
 # Slide 06 — Dataset Overview
 
 **Phase:** 02 — Understanding the Dataset  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -34,13 +34,13 @@ UCI Machine Learning Repository · Dataset 468
 
 For this project, I selected the Online Shoppers Purchasing Intention Dataset from the UCI Machine Learning Repository.
 
-I retrieved the dataset in Python and checked its dimensions, column names and missing values.
+I loaded the dataset in Python and checked its structure and missing values.
 
-As the figure shows, it contains 12,330 shopping sessions and 18 columns. Seventeen columns describe the input features, while the remaining column, Revenue, records whether the session resulted in a purchase.
+As the figure shows, the dataset contains 12,330 shopping sessions and 18 columns. Seventeen columns are input features, and the remaining column, Revenue, is the target that records whether a purchase occurred.
 
-The initial validation reported no missing values in any column. However, this does not guarantee that every feature is suitable for prediction.
+My initial validation found no missing values in any column. However, this does not establish that all features are reliable or available at prediction time.
 
-**Transition to Slide 07:** To understand how these inputs should be handled, I next examined their meanings and data types.
+**Transition to Slide 07:** The next step was to understand what these features represent and how they should be prepared for machine learning.
 
 ### Delivery cues (not spoken)
 
@@ -66,6 +66,13 @@ The initial validation reported no missing values in any column. However, this d
 - Make the source name, dimensions and feature-target separation clear.
 - Keep the schematic free of invented values. The five visible grid rows represent structure, not actual sampled records.
 - Do not include the full feature list or imbalance chart; these belong to the next slides.
+
+## Review record
+
+- Checked dataset identifier, dimensions, target and missing-value observation against Lesson 3 and the exploration implementation.
+- Confirmed that the visual separates 17 input columns from the target and contains no invented sample records.
+- Refined the spoken explanation to distinguish null-value validation from feature reliability and prediction-time availability.
+- Confirmed transition continuity from Slide 05 and into Slide 07. Editorial read-through only; final projected appearance and personal rehearsal remain pending.
 
 ## Source references
 
