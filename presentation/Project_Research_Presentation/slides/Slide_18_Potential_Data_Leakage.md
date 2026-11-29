@@ -39,7 +39,7 @@ I examined that question by comparing PageValues across the two outcome groups. 
 
 These results show an association, not proof of leakage. The feature may reflect valid historical information, or it may include information from the current transaction. This analysis also used the full dataset after the split.
 
-I therefore plan to compare models with and without PageValues, using the same training validation folds and evaluation metrics. This will measure its influence on performance, but cannot by itself establish leakage.
+I therefore plan to compare models with all seventeen raw features and with sixteen, excluding PageValues. Both configurations will use the same training cross-validation folds and evaluation metrics. This will measure its influence on performance, but cannot by itself establish leakage.
 
 **Transition to Phase 05:** That comparison is still pending. Meanwhile, I began preparing the features through categorical encoding.
 
