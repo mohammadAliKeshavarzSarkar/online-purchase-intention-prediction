@@ -1,7 +1,7 @@
 # Slide 05 — Research Methodology
 
 **Phase:** 01 — Research Introduction  
-**Status:** Reviewed against current project documentation; ready for rehearsal  
+**Status:** Final editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -15,11 +15,11 @@ The project follows a progressive research approach informed by machine learning
 | 02 | Exploratory analysis | Lessons 5–10; visitor-type and monthly purchase rates, descriptive statistics, percentiles and histograms |
 | 03 | Stratified train/test split | Lesson 11; 80/20, random_state=42, stratify=y |
 | 04 | Preliminary leakage-risk investigation | Lesson 12; PageValues association investigated on all rows; availability and actual leakage remain unresolved |
-| 05 | Categorical encoding | Lesson 13; six nominal inputs transformed into 63 columns; fit on training data and transform the test data |
+| 05 | Categorical encoding | Lesson 13; six nominal inputs transformed into 63 columns; encoder fitted on training data and applied unchanged to test data |
 | 06 | Numerical scaling and unified preprocessing | Planned; Lesson 14 is next; complete 74-column representation remains an expectation for the current full-feature configuration |
 | 07 | Baseline model development | Planned; compare against a majority-class baseline and establish initial classifiers |
 | 08 | Feature-selection experiments | Planned; evaluate subsets and compare configurations with and without PageValues |
-| 09 | Comparative evaluation and research discussion | Planned; consistent training-fold validation, final held-out evaluation and qualified literature comparison |
+| 09 | Comparative evaluation and research discussion | Planned; consistent training-fold validation, evaluation on the reserved test partition with prior-exploration limitation disclosed, and qualified literature comparison |
 
 ### Methodological guardrails
 
@@ -32,9 +32,9 @@ The project follows a progressive research approach informed by machine learning
 
 ## Visible slide content
 
-### From Data to Reliable Predictions
+### Research Workflow and Current Progress
 
-Research methodology and current progress
+From dataset exploration to planned model evaluation
 
 ![Progress roadmap showing completed dataset validation, exploratory analysis, stratified split, preliminary leakage-risk investigation and categorical encoding, followed by planned scaling, baseline models, feature selection and comparative evaluation](../figures/slide_05_research_methodology.svg)
 
@@ -42,19 +42,17 @@ Research methodology and current progress
 
 ## Speaker notes — delivery script
 
-My methodology begins with understanding the data rather than immediately training a model.
+I began by validating the dataset and examining its features and class distribution. I then used exploratory analysis to investigate differences between purchasing and non-purchasing sessions.
 
-I first validated the dataset, examined its features and investigated the distribution of the purchase outcome. I then conducted exploratory analysis to identify behavioral patterns and understand how purchasing and non-purchasing sessions differ.
+Next, I created a stratified training and testing split and investigated PageValues as a potential source of data leakage. I also completed one-hot encoding of six categorical features, fitting the encoder on the training data and applying it to the test data.
 
-After that, I created a stratified training and testing split, investigated the potential leakage risk associated with PageValues, and completed one-hot encoding of the categorical features.
+This marks my current research position. No classifier has been trained yet.
 
-This is where the project currently stands.
+My next steps are numerical scaling and a unified preprocessing pipeline, followed by baseline models, feature selection and comparative evaluation.
 
-The next steps are numerical feature scaling and a unified preprocessing pipeline, followed by baseline classification, feature-selection experiments and comparative evaluation.
+One methodological limitation is that my earlier exploratory analysis included the full dataset. To avoid further test-driven decisions, I will perform model selection and preprocessing within the training-validation process.
 
-Throughout these stages, the goal is to make the experimental decisions reproducible and avoid using test data to tune the models. Earlier exploration included the full dataset, which I will acknowledge as a limitation.
-
-**Transition to Phase 02:** Let me now introduce the dataset and explain what the initial investigations revealed.
+**Transition to Phase 02:** Let me now introduce the dataset and its characteristics.
 
 ### Delivery cues (not spoken)
 
@@ -62,7 +60,8 @@ Throughout these stages, the goal is to make the experimental decisions reproduc
 - Emphasize that the leakage investigation is preliminary and does not prove leakage.
 - Use future tense for numerical scaling, model development, formal feature selection and evaluation.
 - Point to the lower row only when explaining planned experiments.
-- Acknowledge the full-dataset exploration limitation without suggesting that the train-only encoder itself used test data.
+- Acknowledge the full-dataset exploration limitation without suggesting that the encoder was fitted on test data. During later cross-validation, all learned transformations must be refitted inside each training fold.
+- Treat the current test partition as previously explored; if a genuinely untouched evaluation is required, seek independent data rather than claiming that a new split of the same already-explored data eliminates this limitation.
 - Estimated delivery: 65–85 seconds, including transition and pauses. Confirm by rehearsal.
 
 ### Possible professor questions (preparation only)
@@ -80,8 +79,8 @@ Throughout these stages, the goal is to make the experimental decisions reproduc
 ## Visual instructions
 
 - Use the [original SVG roadmap](../figures/slide_05_research_methodology.svg) as the primary visual.
-- Use two clearly labeled bands: completed experiments and planned experiments. The dividing line identifies the current position, not a numerical completion percentage.
-- Completed steps are muted green; planned steps are slate with dashed outlines. Text labels communicate status independently of color.
+- Use two clearly labeled bands: work completed to date and planned research stages. The dividing line identifies the current position, not a numerical completion percentage.
+- Completed activities are muted green; planned stages are slate with dashed outlines. Text labels communicate status independently of color.
 - The scientific foundations band is cross-cutting, not a claim that the entire literature review is finished.
 - Preserve the documented chronology: stratified split, preliminary PageValues investigation, then categorical encoding.
 - Do not add a model-performance chart or suggest that this roadmap is a trained pipeline.
