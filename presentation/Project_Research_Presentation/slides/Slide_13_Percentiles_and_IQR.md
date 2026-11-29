@@ -35,22 +35,20 @@ Product-page visits by purchase outcome
 
 ## Speaker notes — delivery script
 
-To understand the distribution beyond the mean, I calculated four percentiles for each purchase-outcome group.
+This figure summarizes four percentiles for each group. The shaded box runs from the twenty-fifth to the seventy-fifth percentile. The line inside marks the median, and the separate dot marks the ninety-fifth percentile.
 
-The shaded boxes extend from the twenty-fifth to the seventy-fifth percentile. The line inside each box marks the median, and the separate dot marks the ninety-fifth percentile.
+Notice that purchasing sessions have higher values at all four reported percentiles. For example, the seventy-fifth percentile is 57 visits for purchasing sessions and 35 for non-purchasing sessions. The box is also wider: the interquartile range, or IQR, is 42 visits for purchasing sessions and 29 for non-purchasing sessions.
 
-Purchasing sessions have higher values at all four reported percentiles. For example, approximately three quarters of purchasing sessions recorded 57 product-page visits or fewer, compared with 35 for non-purchasing sessions.
+This tells us that the central part of the purchase distribution is more spread out in page-count units.
 
-The interquartile range is the width of each box: 42 visits for purchasing sessions and 29 for non-purchasing sessions. This indicates greater absolute spread in the middle half of the purchase group.
-
-**Transition to Slide 14:** These summaries describe selected points. To inspect the shape of the distributions directly, I created histograms for both groups.
+**Transition to Slide 14:** To examine the overall shape, I created histograms for both groups.
 
 ### Delivery cues
 
 - Explain the rectangle, line and dot before comparing the two groups.
 - Point to Q3 values of 35 and 57, then the IQR calculations.
 - Stress that percentages refer to sessions within each group, not the entire dataset.
-- Estimated delivery: 60–80 seconds including pauses and transition; confirm during personal rehearsal.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -84,6 +82,10 @@ The interquartile range is the width of each box: 42 visits for purchasing sessi
 - Refined the existing editable SVG in the established navy/green presentation style, using a wider 1200 × 520 canvas, explicit labels and leader lines, aligned rows, shared linear scale and separate IQR summaries.
 - Verified Q1, median, Q3 and P95 coordinates using the same linear mapping x = 230 + 5.5 × visits; both IQR calculations remain unchanged. Rendered and visually inspected the SVG locally for label clarity and alignment.
 - Preserved the reviewed speaking script and source data. This is a quantile diagram based on documented observations, not a generated substitute for a measured histogram. The existing Python-generated histogram PNGs are reserved for Slides 14 and 15. Actual projection and personal rehearsal remain pending.
+
+### Phase 03 speech continuity review
+
+- Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
 
 ## Source references
 
