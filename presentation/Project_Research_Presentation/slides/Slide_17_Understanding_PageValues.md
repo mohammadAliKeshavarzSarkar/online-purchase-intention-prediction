@@ -1,7 +1,7 @@
 # Slide 17 — Understanding PageValues
 
 **Phase:** 04 — Critical Research Investigation  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -30,15 +30,15 @@ A historical value available at prediction time could be a legitimate feature. A
 
 ## Speaker notes — delivery script
 
-Before training a model, I needed to understand what PageValues actually represents.
+Before modeling, I wanted to understand what PageValues actually measures.
 
-Page Value is a web analytics measure that attributes monetary value to pages associated with conversions. It is different from the amount a particular visitor spends.
+Page Value is a web analytics metric that attributes monetary value to pages associated with conversions. It does not tell us how much an individual visitor spent.
 
-Consider this simplified example. Three sessions visit the same product page. Two result in a purchase of one hundred dollars each, and the third ends without a purchase. With three eligible unique pageviews and no additional goal value, the attributed value is about sixty-seven dollars per unique pageview.
+Consider this hypothetical example. Three sessions visit the same product page. Two end in purchases of one hundred dollars each, and the third ends without a purchase. Assuming three eligible unique pageviews and no additional goal value, the page is assigned an average value of about sixty-seven dollars per unique pageview.
 
-This illustrates the concept, not how the dataset's PageValues feature was necessarily calculated.
+This explains the concept, but the dataset's exact calculation is still unclear.
 
-**Transition to Slide 18:** The important question for prediction is whether the recorded value was available before the outcome occurred.
+**Transition to Slide 18:** What matters for prediction is whether the recorded value was genuinely available at the intended prediction time.
 
 ### Delivery cues
 
@@ -65,6 +65,13 @@ This illustrates the concept, not how the dataset's PageValues feature was neces
 - Show the three equally sized session cards, the explicit assumptions, the calculation and its interpretation.
 - Preserve the prominent hypothetical label. Do not include actual PageValues statistics in this figure; they belong to Slide 18.
 - The example illustrates a metric definition; it does not establish an attribution window or current-session feature availability.
+
+## Review record
+
+- Checked the metric description and simplified attribution example against Lesson 12. Two attributed $100 purchases and three eligible unique pageviews yield $200/3, rounded to $66.67; the assumptions and hypothetical status are explicit.
+- Inspected the SVG source for consistent spacing, aligned session cards, legible hierarchy and matching numeric labels. This is an explanatory diagram, not a measured result or a reconstruction of UCI's feature. Rendering and classroom projection are not independently tested in this review.
+- Refined the speaking script to avoid repeating Slide 16 and to frame the leakage question around the intended prediction time rather than merely whether the purchase occurred. The exact dataset attribution window and aggregation remain unresolved.
+- Confirmed the transition to Slide 18 and retained the full-dataset exploration limitation. No new experiments or external verification of the legacy analytics definition were performed; the explanation is grounded in the project's documented Lesson 12. Personal rehearsal remains pending.
 
 ## Source references
 
