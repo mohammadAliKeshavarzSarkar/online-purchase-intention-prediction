@@ -79,6 +79,12 @@ The interquartile range is the width of each box: 42 visits for purchasing sessi
 - Kept the claims restricted to the reported quantiles and absolute spread. No new experiments or inferential claims were introduced.
 - Editorial read-through and SVG source inspection completed; projected appearance and personal rehearsal remain pending.
 
+### Final visual refinement
+
+- Refined the existing editable SVG in the established navy/green presentation style, using a wider 1200 × 520 canvas, explicit labels and leader lines, aligned rows, shared linear scale and separate IQR summaries.
+- Verified Q1, median, Q3 and P95 coordinates using the same linear mapping x = 230 + 5.5 × visits; both IQR calculations remain unchanged. Rendered and visually inspected the SVG locally for label clarity and alignment.
+- Preserved the reviewed speaking script and source data. This is a quantile diagram based on documented observations, not a generated substitute for a measured histogram. The existing Python-generated histogram PNGs are reserved for Slides 14 and 15. Actual projection and personal rehearsal remain pending.
+
 ## Source references
 
 - [Lesson 8 — Percentiles and distributions](../../../docs/02_dataset_exploration/06_percentiles_and_distributions.md)
