@@ -1,52 +1,95 @@
 # Phase 01 — Research Introduction: Master Speech
 
-**Status:** Approved narrative; individual slide delivery scripts are being prepared.  
-**Scope:** Slides 01–05. This is a preparation draft, not yet the final timed speech.
+**Status:** Consolidated rehearsal draft from Slides 01–05.  
+**Scope:** Introduction only; the remaining project presentation will follow in subsequent phases.  
+**Estimated length:** 664 spoken words, approximately 5–6 minutes at 120–140 words per minute, before extended pauses or questions. Confirm by rehearsal; the final presentation duration has not been specified.
 
-Good morning. Today, I would like to present the current progress of my Data Mining research project, titled **Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection**.
+This document consolidates the individual slide scripts in delivery order. Headings are slide cues, not spoken text. The preceding master narrative remains available in Git history.
 
-Online shopping platforms generate a considerable amount of behavioral information through interactions between visitors and websites. This information includes the pages users visit, the duration of their browsing activities, and different characteristics of their shopping sessions.
+## Slide 01 — Research Title
 
-However, not every visitor completes a purchase.
+Good morning, everyone.
 
-The fundamental question behind my research is whether machine learning can identify meaningful behavioral patterns that distinguish purchasing sessions from non-purchasing sessions.
+Today, I would like to present the progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
 
-From a machine learning perspective, this is a supervised binary classification problem, where the target variable represents whether a session resulted in a purchase.
+My research focuses on understanding online shopping behavior and investigating which features may help us predict whether a shopping session will result in a purchase.
 
-However, my objective is not simply to train a classification model and achieve high accuracy.
+I will walk you through my dataset exploration, the patterns I discovered, and the decisions I made while preparing the data for machine learning.
 
-I also want to understand the dataset, investigate the relationships between its features and purchasing outcomes, identify potentially informative features, and develop a reliable experimental methodology.
+First, let me explain the problem behind this research.
 
-There are several important challenges associated with this problem, including class imbalance, feature selection, potential data leakage, and the generalization capability of machine learning models.
+## Slide 02 — Problem Definition
 
-To establish a scientific foundation for this research, I selected three academic articles.
+Each row in our dataset represents an online shopping session. It records information such as product-page visits, browsing duration and visitor type.
 
-The first article, written by Pedro Domingos in 2012, provides important theoretical and practical principles of machine learning, including generalization, feature engineering, overfitting, and the distinction between correlation and causation.
+My research question is whether these features can help distinguish sessions that end in a purchase from those that do not.
 
-The other two articles, published in 2026, investigate purchase intention prediction using the same Online Shoppers dataset selected for my project. Both journals are ranked Q1 according to the documented SCImago rankings.
+As the diagram shows, the planned classifier takes session features as input and predicts one of two classes: purchase or no purchase.
 
-These studies provide relevant references for feature selection, classification algorithms, ensemble learning, and advanced evaluation methods.
+The actual outcome is stored separately in the target variable, Revenue. It records whether a purchase occurred, not how much money was spent or the visitor's psychological intention.
 
-My research methodology follows a progressive approach. I began by understanding and validating the dataset, followed by exploratory data analysis and the investigation of behavioral patterns.
+Because the training examples have known labels and there are two possible classes, this is supervised binary classification.
 
-I then started preparing the data for machine learning, including training and testing separation, feature analysis, and categorical encoding.
+Beyond prediction, I want to investigate which features are useful and how reliably we can evaluate the model.
 
-The subsequent stages will involve numerical feature scaling, model development, feature selection, and comparative evaluation.
+## Slide 03 — Research Motivation and Objectives
 
-In this presentation, I will focus on the investigations completed so far, the results I have observed, and the reasoning behind my methodological decisions.
+A high accuracy score does not necessarily mean that a model is useful. That is why I organized my research around three objectives.
 
-## Slide allocation
+First, I want to understand the data by examining how browsing behavior and visitor characteristics are associated with purchase outcomes.
 
-| Slide | Topic |
-|---|---|
-| 01 | Research Title |
-| 02 | Problem Definition |
-| 03 | Research Motivation and Objectives |
-| 04 | Scientific Literature |
-| 05 | Research Methodology |
+Second, I want to investigate feature relevance. My goal is to determine whether a smaller feature set can maintain or improve predictive performance, while checking whether any features contain information that would not be available at prediction time.
+
+Third, I want to evaluate the models reliably. Because purchases are the minority class, I plan to compare classifiers using consistent validation conditions and metrics such as precision, recall and F1-score, alongside accuracy.
+
+These objectives guide both the analysis I have completed and the experiments I plan to conduct.
+
+To establish a scientific foundation for these decisions, I selected three academic articles.
+
+## Slide 04 — Scientific Literature
+
+I selected three publications to guide different aspects of my research.
+
+The first is Pedro Domingos's 2012 article, which I have already studied. Its discussion of generalization, feature engineering and overfitting helps me understand why a reliable methodology matters more than simply choosing a powerful algorithm.
+
+The second is a 2026 study by Zhen and colleagues. They investigate feature selection and compare several classifiers, proposing an ensemble that combines TabNet with K-nearest neighbors. This is particularly relevant to my planned feature-selection experiments.
+
+The third, by Wang and colleagues, explores how advanced feature representations can improve classification on imbalanced data. Its evaluation provides useful reference points for assessing minority-class prediction.
+
+Both recent studies use the same UCI Online Shoppers dataset and appear in journals ranked Q1 by SCImago for 2025. I have selected them for detailed review, not yet reproduced their results.
+
+These publications help guide my experimental design. Let me now explain how I have structured the research.
+
+## Slide 05 — Research Methodology
+
+My methodology begins with understanding the data rather than immediately training a model.
+
+I first validated the dataset, examined its features and investigated the distribution of the purchase outcome. I then conducted exploratory analysis to identify behavioral patterns and understand how purchasing and non-purchasing sessions differ.
+
+After that, I created a stratified training and testing split, investigated the potential leakage risk associated with PageValues, and completed one-hot encoding of the categorical features.
+
+This is where the project currently stands.
+
+The next steps are numerical feature scaling and a unified preprocessing pipeline, followed by baseline classification, feature-selection experiments and comparative evaluation.
+
+Throughout these stages, the goal is to make the experimental decisions reproducible and avoid using test data to tune the models. Earlier exploration included the full dataset, which I will acknowledge as a limitation.
+
+Let me now introduce the dataset and explain what the initial investigations revealed.
 
 ## Preparation notes
 
-The target records purchase outcome rather than directly measuring psychological intention. Q1 refers to SCImago/SJR 2025, not JCR. Dataset-specific literature has been selected; detailed review remains pending. No classifier has yet been trained. The master speech will be consolidated and timed after the individual phases are prepared.
+- Purchase intention is operationalized as the recorded purchase outcome, not psychological intent or a monetary amount.
+- The literature claims in Slide 04 are carried over from its existing reviewed script; this consolidation does not constitute an additional external source review. Detailed methodological review and reproduction of the two recent papers remain pending. Q1 refers to the documented SCImago 2025 journal ranking, not JCR.
+- The project has completed the categorical encoding experiment; numerical scaling and the unified pipeline are next. No classifier has been trained.
+- The initial exploration used all rows, including the eventual test partition. Further selection and tuning should remain within the training data.
+- If a shorter total presentation is required, condense this phase after all phases have been drafted.
+
+## Individual slide files
+
+- [Slide 01 — Research Title](slides/Slide_01_Title.md)
+- [Slide 02 — Problem Definition](slides/Slide_02_Problem_Definition.md)
+- [Slide 03 — Research Motivation and Objectives](slides/Slide_03_Research_Motivation_and_Objectives.md)
+- [Slide 04 — Scientific Literature](slides/Slide_04_Scientific_Literature.md)
+- [Slide 05 — Research Methodology](slides/Slide_05_Research_Methodology.md)
 
 Sources: [Project study guide](../../docs/README.md) · [Research documentation](../../research/README.md).
