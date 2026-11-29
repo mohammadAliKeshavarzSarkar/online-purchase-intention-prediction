@@ -20,6 +20,10 @@ This directory documents the scientific foundations, selected literature and met
 
 The two recent experimental articles were selected because they use the same public dataset as this project, were published in 2026, address relevant classification challenges and provide references for model comparison. The foundational article is retained separately for its methodological value.
 
+![Conceptual research framework connecting the three selected publications to planned feature selection, classifier comparison and independent evaluation](figures/research_framework.svg)
+
+*Figure 1. Literature-informed conceptual framework. Project-authored synthesis of the three selected references; not a completed experimental pipeline.*
+
 ## 2. Foundational literature
 
 ### ML-001 — Machine learning foundations
@@ -123,7 +127,11 @@ Source: [Publisher abstract and dataset declaration][zhen-publisher]. Exact scor
 | Random Forest | 85.1% | −6.4 |
 | MLP | 81.2% | −10.3 |
 
-Source: [IEEE article record][wang-publisher] and [full text, Section IV-B, Table 3][wang-full]. The existing research record identifies Table 3 as reporting means and standard deviations across five runs with different seeds. The table above presents the selected PR-AUC means only; percentage-point differences are calculated from those means.
+Source: [IEEE article record][wang-publisher] and [full text, Section IV-B, Table 3][wang-full]. Section IV-B reports means and standard deviations across five runs with different random seeds. The table above presents selected PR-AUC means only; percentage-point differences are calculated from those means.
+
+![Horizontal bar chart of five selected PR-AUC means: DEMA 91.5%, FT-Transformer 88.9%, XGBoost 87.4%, Random Forest 85.1%, MLP 81.2%](figures/published_benchmark_comparison.svg)
+
+*Figure 2. Selected published PR-AUC means on the Online Shoppers dataset, redrawn from [Wang et al. (2026), Section IV-B and Table 3][wang-full]. Uncertainty is not plotted; these results have not been independently reproduced.*
 
 **Why this paper was selected.** It supplies recent same-dataset performance references, compares advanced and conventional classifiers, and emphasizes evaluation beyond accuracy. Its reported F1 and PR-AUC results are particularly relevant to our imbalanced classification problem.
 
