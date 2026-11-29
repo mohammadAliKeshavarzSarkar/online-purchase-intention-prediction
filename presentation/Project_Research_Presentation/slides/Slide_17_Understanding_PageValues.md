@@ -12,11 +12,11 @@ Lesson 12 describes Page Value as a web analytics metric that attributes monetar
 
 `Page Value = (transaction revenue + total goal value) / unique pageviews`
 
-This simplified formula assumes eligible page attribution. The UCI dataset describes PageValues as an average page-value measure for pages visited before a transaction. The exact aggregation, attribution window, and contribution of the current transaction have not been established in the project. Do not assume that the example below reconstructs the dataset's feature.
+The legacy formula is independently supported by Google's July 24, 2012 Analytics article; eligible conversions occur after the page view. A unique pageview counts a visit containing the page, not every repeated view. This source verifies the illustrative metric definition, not the construction of the recorded UCI feature. The UCI dataset describes PageValues as an average page-value measure for pages visited before a transaction. The exact aggregation, attribution window, and contribution of the current transaction have not been established in the project. Do not assume that the example below reconstructs the dataset's feature.
 
 ### Hypothetical illustration (not measured data)
 
-Assume three sessions each have one eligible unique pageview of the same product page, with two purchases of $100 each attributed to that page and no additional goal value. The illustrative calculation is (100 + 100 + 0)/3 = $66.67 per unique pageview, rounded to cents. This is an attributed average, not the amount each visitor paid. A non-purchasing session could have nonzero PageValues if it visits pages whose values were assigned using previously available historical information. This possibility does not establish how UCI PageValues was produced.
+Assume three sessions each have one eligible unique pageview of the same product page, with two purchases of $100 each occurring after the page was viewed, attributed to that page, and no additional goal value. The illustrative calculation is (100 + 100 + 0)/3 = $66.67 per unique pageview, rounded to cents. This is an attributed average, not the amount each visitor paid. A non-purchasing session could have nonzero PageValues if it visits pages whose values were assigned using previously available historical information. This possibility does not establish how UCI PageValues was produced.
 
 A historical value available at prediction time could be a legitimate feature. A value derived using the current transaction or other information unavailable at the intended prediction time could introduce leakage. The feature's association with Revenue alone cannot establish which case applies. Slide 18 will present the observed association and planned with/without-PageValues comparison. No classifier has been trained; earlier full-dataset exploration included the eventual test rows. No new experiment was run here.
 
@@ -30,22 +30,20 @@ A historical value available at prediction time could be a legitimate feature. A
 
 ## Speaker notes — delivery script
 
-Before modeling, I wanted to understand what PageValues actually measures.
+Page Value is a web analytics metric that assigns monetary value to pages associated with conversions, rather than measuring how much each visitor spent.
 
-Page Value is a web analytics metric that attributes monetary value to pages associated with conversions. It does not tell us how much an individual visitor spent.
+Imagine three sessions visiting the same product page. Two visitors each spend one hundred dollars after viewing the page, and the third leaves without buying. Dividing the two hundred dollars by three unique pageviews gives a Page Value of about sixty-seven dollars, assuming no additional goal value.
 
-Consider this hypothetical example. Three sessions visit the same product page. Two end in purchases of one hundred dollars each, and the third ends without a purchase. Assuming three eligible unique pageviews and no additional goal value, the page is assigned an average value of about sixty-seven dollars per unique pageview.
+This is a hypothetical example, not the dataset's exact calculation.
 
-This explains the concept, but the dataset's exact calculation is still unclear.
-
-**Transition to Slide 18:** What matters for prediction is whether the recorded value was genuinely available at the intended prediction time.
+**Transition to Slide 18:** Could the recorded PageValues feature contain information from the very purchase we want to predict? That is the risk I investigated next.
 
 ### Delivery cues
 
 - Introduce the feature's meaning, then point to each session in the illustration.
 - Say the example is hypothetical before presenting the calculation.
 - Emphasize that the illustration is not the UCI calculation.
-- Estimated delivery: 55–75 seconds including pauses and transition; confirm through personal rehearsal.
+- Estimated delivery: 50–70 seconds including pauses and transition; confirm through personal rehearsal.
 - Reserve measured PageValues statistics and the proposed ablation for Slide 18.
 
 ### Possible professor questions
@@ -71,9 +69,19 @@ This explains the concept, but the dataset's exact calculation is still unclear.
 - Checked the metric description and simplified attribution example against Lesson 12. Two attributed $100 purchases and three eligible unique pageviews yield $200/3, rounded to $66.67; the assumptions and hypothetical status are explicit.
 - Inspected the SVG source for consistent spacing, aligned session cards, legible hierarchy and matching numeric labels. This is an explanatory diagram, not a measured result or a reconstruction of UCI's feature. Rendering and classroom projection are not independently tested in this review.
 - Refined the speaking script to avoid repeating Slide 16 and to frame the leakage question around the intended prediction time rather than merely whether the purchase occurred. The exact dataset attribution window and aggregation remain unresolved.
-- Confirmed the transition to Slide 18 and retained the full-dataset exploration limitation. No new experiments or external verification of the legacy analytics definition were performed; the explanation is grounded in the project's documented Lesson 12. Personal rehearsal remains pending.
+- Confirmed the transition to Slide 18 and retained the full-dataset exploration limitation. No new experiments were performed. The original review was grounded in Lesson 12; subsequent external verification is documented below. Personal rehearsal remains pending.
+
+### Final scientific and speech refinement
+
+- Reopened Lesson 12, Slide 16 and the SVG. Independently confirmed the general legacy Page Value formula in Google's 2012 article and the dataset feature description in UCI's official metadata. Neither establishes the exact attribution window or whether the current transaction contributes to the recorded feature.
+- Clarified that the example's two attributed purchases occur after page viewing. The $66.67 result is an illustrative page-level value, not a measured UCI observation or an amount charged to a visitor.
+- Shortened the delivery script, removed the opening that repeated Slide 16's transition, and ended with the specific research question about potential outcome-derived information. Preserved the separation of definition (Slide 17) from measured associations and proposed modeling comparison (Slide 18).
+- Rechecked SVG source geometry and text hierarchy; preserved the original editable design. Fresh rendering, projection and personal rehearsal remain pending. No experimental data or code changed.
 
 ## Source references
+
+- [Google Analytics — Understanding And Using Page Value (July 24, 2012)](https://analytics.googleblog.com/2012/07/understanding-and-using-page-value.html)
+- [UCI official dataset description](https://archive.ics.uci.edu/dataset/468/online)
 
 - [Lesson 12 — PageValues and potential leakage](../../../docs/02_dataset_exploration/10_pagevalues_and_leakage.md)
 - [Lesson 11 — Train-test split](../../../docs/02_dataset_exploration/09_train_test_split.md)
