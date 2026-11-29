@@ -1,7 +1,7 @@
 # Slide 14 — Product-Page Visits: Original Histogram
 
 **Phase:** 03 — Exploratory Data Analysis  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal; original image display check pending  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -38,15 +38,15 @@ This is full-dataset descriptive exploration, including the eventual test partit
 
 ## Speaker notes — delivery script
 
-After examining selected percentiles, I visualized the full distribution of product-page visits using two histograms.
+After examining the percentiles, I visualized the distribution of product-page visits using two histograms.
 
-The left panel represents sessions without a purchase, and the right panel represents purchasing sessions. Both distributions are strongly right-skewed, with many sessions concentrated at lower page counts and relatively few observations extending into long right tails.
+The left panel shows non-purchasing sessions, and the right panel shows purchasing sessions. Both distributions are strongly right-skewed: many sessions have relatively low page counts, while a smaller number extend into long right tails.
 
-This supports our earlier observation that the means are higher than the medians.
+This is consistent with our earlier observation that the means exceed the medians.
 
-However, there is an important limitation. The vertical axes show raw session counts, and the non-purchase group is much larger. Although both histograms use forty bins, their bin boundaries are different.
+However, the raw bar heights are not directly comparable. The non-purchase group contains many more sessions, and although both panels use forty bins, their bin widths are different.
 
-**Transition to Slide 15:** To make the comparison more meaningful, I used shared bin boundaries and converted the counts into percentages within each group.
+**Transition to Slide 15:** To make the comparison more meaningful, I used shared bin boundaries and expressed the frequencies as percentages within each outcome group.
 
 ### Delivery cues
 
@@ -73,6 +73,13 @@ However, there is an important limitation. The vertical axes show raw session co
 - Place the original chart on a white slide with the established navy title and restrained takeaway text. Do not recolor the empirical chart or replace it with an invented SVG.
 - Use the chart at full available slide width; keep explanatory text minimal.
 - Do not claim a fresh pixel-level inspection: the repository tree confirms the original PNG exists, but current connector attempts to read the binary image failed. Shape observations are grounded in the documented Lesson 9 review and code. Verify the actual display of the PNG before projection.
+
+## Review record
+
+- Verified the recorded right-skew finding against Lesson 9 and checked the two independent 40-bin histogram calls, axis labels, group sizes and original output path against the implementation and documentation.
+- Confirmed the existing PNG in the live main-branch tree (blob 5e60628c490626cc5823f0e6a7ff5c1393ba931f, 45,528 bytes). Reused the original file via its relative path; no duplicate or regenerated image.
+- Refined the speech to distinguish shape within each group from comparisons of raw bar heights, and to describe the documented association as consistent with earlier central-tendency summaries rather than proof of a mechanism.
+- Confirmed continuity with Slide 13 and the already executed normalized histogram in Lesson 10. Editorial read-through completed. Fresh visual inspection of the binary PNG was blocked by the GitHub connector's UTF-8-only retrieval; actual image display, projection and personal rehearsal remain pending.
 
 ## Source references
 
