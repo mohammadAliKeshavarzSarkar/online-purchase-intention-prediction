@@ -38,15 +38,11 @@ This is full-dataset descriptive exploration, including the eventual test partit
 
 ## Speaker notes — delivery script
 
-After examining the percentiles, I visualized the distribution of product-page visits using two histograms.
+The left histogram shows non-purchasing sessions, and the right shows purchasing sessions. Both have a concentration of observations at lower page counts and long right tails. This is consistent with the differences between the means and medians.
 
-The left panel shows non-purchasing sessions, and the right panel shows purchasing sessions. Both distributions are strongly right-skewed: many sessions have relatively low page counts, while a smaller number extend into long right tails.
+But I noticed a problem with comparing the two panels. There are 10,422 non-purchasing sessions and only 1,908 purchasing sessions. Also, the two histograms use different bin widths, even though each contains forty bins.
 
-This is consistent with our earlier observation that the means exceed the medians; large page counts can pull the averages upward.
-
-However, the raw bar heights are not directly comparable. The non-purchase group contains 10,422 sessions, compared with 1,908 purchasing sessions. Although both panels use forty bins, their bin widths are different.
-
-**Transition to Slide 15:** To make the comparison more meaningful, I used shared bin boundaries and expressed the frequencies as percentages within each outcome group.
+**Transition to Slide 15:** I therefore needed a common set of intervals and a comparable frequency scale.
 
 ### Delivery cues
 
@@ -54,7 +50,7 @@ However, the raw bar heights are not directly comparable. The non-purchase group
 - Point to the concentration of observations at low counts and then the right tails.
 - Point to the vertical axes and explain why raw counts cannot be interpreted as relative frequencies across groups.
 - Do not estimate exact bin frequencies or claim the shape establishes causation.
-- Estimated delivery: 65–85 seconds including pauses and transition; confirm through personal rehearsal.
+- Estimated delivery: 45–60 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -86,6 +82,10 @@ However, the raw bar heights are not directly comparable. The non-purchase group
 - Reconfirmed the original PNG path and unchanged blob SHA in the live main-branch tree; the relative Markdown image path resolves to the repository root figures directory.
 - Added the actual group denominators to the visible comparison limitation, calculated the bin widths explicitly from the reported ranges, and refined the speech to connect the histogram shape to Slide 12's central-tendency results.
 - Retained the original research figure and its original color scheme. Binary retrieval remains unavailable through the connector, and the original PNG was not found among the accessible conversation/library attachments. A direct visual display check remains necessary before classroom projection; no claim of fresh pixel inspection is made. The scientific content and file reference are ready; continue to Slide 15 without replacing the empirical image.
+
+### Phase 03 speech continuity review
+
+- Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
 
 ## Source references
 
