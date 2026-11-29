@@ -20,13 +20,23 @@ Research progress presentation
 
 ## Speaker notes — delivery script
 
-Good morning. Today, I would like to present the current progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
+Good morning, everyone.
 
-In this presentation, I will explain how I investigated the dataset, what I discovered through exploratory analysis, and the reasoning behind my data preparation decisions.
+Today, I would like to present the progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
 
-My focus is on the research process completed so far, rather than presenting a finished classification model.
+My research focuses on understanding online shopping behavior and investigating which features may help us predict whether a shopping session will result in a purchase.
 
-**Transition to Slide 02:** First, let me explain the problem I am trying to solve.
+I will walk you through my dataset exploration, the patterns I discovered, and the decisions I made while preparing the data for machine learning.
+
+**Transition to Slide 02:** First, let me explain the problem behind this research.
+
+### Delivery cues (not spoken)
+
+- Briefly pause after the title.
+- Refer to the illustration when introducing shopping behavior and features; leave detailed feature definitions for later slides.
+- Emphasize the research process and the reasoning behind decisions, rather than promising predictive results.
+- Speak at a comfortable pace; estimated duration is 40–50 seconds, including the transition. Confirm by rehearsal.
+- If asked about current progress: exploratory analysis and categorical encoding are completed; numerical scaling, model training, feature selection experiments and evaluation remain pending.
 
 ## Visual instructions
 
