@@ -2,7 +2,7 @@
 
 **Status:** Consolidated rehearsal draft from Slides 01–05.  
 **Scope:** Introduction only; the remaining project presentation will follow in subsequent phases.  
-**Estimated length:** 85 spoken words, approximately 5–6 minutes at 120–140 words per minute, before extended pauses or questions. Confirm by rehearsal; the final presentation duration has not been specified.
+**Estimated length:** 655 spoken words, approximately 5–6 minutes at 120–140 words per minute, before extended pauses or questions. Confirm by rehearsal; the final presentation duration has not been specified.
 
 This document consolidates the individual slide scripts in delivery order. Headings are slide cues, not spoken text. The preceding master narrative remains available in Git history.
 
