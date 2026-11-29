@@ -26,7 +26,7 @@ Stratification approximately preserves target proportions; it does not balance c
 
 ## Speaker notes — delivery script
 
-I used eighty percent of the sessions for training and twenty percent for testing. That gives us 9,864 training sessions and 2,466 test sessions.
+I reserved eighty percent of the sessions for training and twenty percent for testing. That gives us 9,864 training sessions and 2,466 test sessions.
 
 Notice that the purchase proportion is about 15.5 percent in both sets. This is the purpose of stratification: it preserves the class proportions rather than balancing the classes.
 
