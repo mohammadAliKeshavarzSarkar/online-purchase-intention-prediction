@@ -1,59 +1,71 @@
 # Slide 02 — Problem Definition
 
 **Phase:** 01 — Research Introduction  
-**Status:** Prepared for review  
+**Status:** Reviewed and ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
 
-The project investigates whether behavioral and session-level features can distinguish sessions that result in purchases from those that do not. Each observation represents a shopping session rather than necessarily a unique customer. The observed target is `Revenue`: True means a purchase occurred, False means no purchase occurred. Purchase intention is operationalized as the recorded purchase outcome, not a direct measure of psychological intent.
+**Research problem:** Can behavioral and session-level features distinguish online shopping sessions that result in a purchase from those that do not?
 
-This is supervised binary classification because the examples have known target labels and there are two possible classes. The proposed classifier maps session features X to a predicted label ŷ = f(X), where ŷ is 1 for purchase and 0 for no purchase. The observed label y and the prediction ŷ are distinct. The target must not be included among input features. The model diagram describes the planned task; no classifier has yet been trained. Session aggregates also do not establish that all inputs are available early in a visit. Feature availability and potential leakage are discussed later.
+Each observation represents one shopping session, not necessarily a unique customer. The dataset provides 17 input features and one observed Boolean target, `Revenue`. True indicates a purchase; False indicates no purchase. The title uses the dataset's purchase-intention terminology, but the measured outcome is whether a purchase occurred, not a direct measure of psychological intent or a monetary revenue amount.
+
+This is supervised binary classification: labeled examples provide the training signal, and the prediction belongs to one of two classes. In the proposed formulation, X denotes the input feature vector for a session, y denotes its observed label (encoded as 0 or 1), and ŷ = f(X) denotes its predicted label. The classifier f is to be learned from training examples. Revenue is not an input feature. Its observed values supply training labels and the reference outcomes used to evaluate predictions on held-out examples.
+
+The proposed model is not yet implemented. The dataset contains session aggregates, so availability at an early prediction time cannot be assumed. The potential leakage and timing questions will be discussed in the later PageValues investigation.
 
 ## Visible slide content
 
 # Can shopping behavior predict a purchase?
 
-Supervised binary classification
+**Supervised binary classification**
 
-![Shopping session features enter a proposed classifier that predicts purchase or no purchase; the observed target is Revenue](../figures/slide_02_binary_classification.svg)
+![Session features enter a proposed classifier, which predicts one class. The observed Revenue target is shown separately as the training and evaluation reference.](../figures/slide_02_binary_classification.svg)
 
-Target variable: **Revenue — True / False**
-
-*Conceptual prediction task; proposed model.*
+*Conceptual prediction task; no trained model results.*
 
 ## Speaker notes — delivery script
 
-When someone visits an online store, their interactions generate information, such as the number of pages they visit, the time they spend browsing, and their visitor characteristics.
+An online shopping session generates information about a visitor's behavior, such as the number of product pages visited and the time spent browsing.
 
-However, not every shopping session results in a purchase.
+The question is whether these features can help predict whether the session will result in a purchase.
 
-The question is whether we can use these features to predict the outcome of a session.
+In this diagram, the session features are the inputs to a proposed classification model, and the output is one of two possible classes: purchase or no purchase.
 
-As the diagram shows, the input is a set of features, and the proposed model predicts one of two classes: purchase or no purchase.
+The actual outcome is recorded separately in a variable called Revenue. True means a purchase occurred, and False means it did not. Although the project uses the term purchase intention, what the dataset actually records is the purchase outcome.
 
-In our dataset, the actual outcome is recorded in a variable called Revenue. True indicates a purchase, and False indicates no purchase.
+Since the examples have known labels and there are two possible classes, this is a supervised binary classification problem.
 
-Because we have labeled examples and two possible outcomes, this is a supervised binary classification problem.
-
-**Transition to Slide 03:** But predicting the correct class is only one part of my research objective.
+**Transition to Slide 03:** Predicting the outcome is the starting point. My broader objective is to investigate which features are useful and how reliably we can evaluate the predictions.
 
 ### Delivery cues (not spoken)
 
-- Point to the shopping-session box when introducing the inputs.
-- Follow the arrows toward the two predicted outcomes. Distinguish predictions from the actual Revenue label.
-- Emphasize "supervised binary classification"; no algorithm or detailed formula explanation is needed here.
-- Estimated speaking time: 55–70 seconds, depending on pace and pauses. Confirm by rehearsal.
-- If asked about intention, explain that Revenue records an actual outcome rather than psychological intent. Do not claim early-session prediction.
+- Start by referring to the examples in the left-hand input panel.
+- Follow the diagram from input to classifier to the two alternative output classes.
+- Point to the separate Revenue strip when discussing actual labels. Make clear that Revenue is not supplied to the model as an input feature.
+- Pause briefly after "purchase outcome" and emphasize "supervised binary classification."
+- Keep the explanation focused on the task definition; leave the data distribution, evaluation metrics and feature-leakage experiments for their dedicated slides.
+- Estimated delivery time: 60–75 seconds including the transition; verify through rehearsal.
+
+### Possible professor questions (preparation only)
+
+| Question | Answer |
+|---|---|
+| Why supervised learning? | The training examples have known purchase labels. |
+| Why classification rather than regression? | The target is Boolean and represents two discrete classes, not a monetary amount or continuous quantity. |
+| What is the difference between y and ŷ? | y is the observed outcome, while ŷ is the class predicted by the proposed model. |
+| Is Revenue an input feature? | No. It is the target used for training supervision and evaluation. |
+| Does this predict a customer's psychological intention? | Not directly. Purchase outcome is the operational definition in this dataset. |
+| Can the system predict purchases early in a visit? | Not established. Feature availability at prediction time must be investigated before making that claim. |
 
 ## Visual instructions
 
-- Use the question as the slide title, with the technical term as a subtitle.
-- Place the [original SVG diagram](../figures/slide_02_binary_classification.svg) centrally, with no competing charts.
-- Use consistent navy, slate-blue and muted green colors, matching Slide 01.
-- The diagram contains the target label; do not repeat it as a separate line if the final layout becomes crowded.
-- Preserve the distinction between observed y and predicted ŷ.
-- This is a project-authored conceptual diagram, not a trained model or experimental result.
+- Use the research question as the main heading and the technical term as a short subtitle.
+- Use the [widescreen SVG diagram](../figures/slide_02_binary_classification.svg) as the dominant visual. The left-to-right flow suits a 16:9 slide.
+- Keep the actual Revenue target visually separate from the model's input and predicted classes. Do not add another arrow suggesting that Revenue is an input.
+- Use consistent navy, slate-blue and muted green colors, matching Slide 01. Use readable labels and a single conceptual diagram rather than additional charts.
+- No separate duplicate target caption is necessary: the diagram already contains the label and its meaning.
+- This is a project-authored conceptual diagram, not an implemented classifier or an experimental result.
 
 ## Source references
 
