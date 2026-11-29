@@ -1,7 +1,7 @@
 # Slide 16 — Training and Testing Split
 
 **Phase:** 04 — Critical Research Investigation  
-**Status:** Draft for scientific and editorial review
+**Status:** Scientific and editorial review completed; ready for rehearsal
 
 ## Full preparation notes (not displayed or read aloud)
 
@@ -28,9 +28,9 @@ Stratification approximately preserves target proportions; it does not balance c
 
 After exploring the dataset, I divided the observations into training and testing sets using a stratified eighty-twenty split.
 
-The training set contains 9,864 sessions, and the test set contains 2,466. The purchase proportions are approximately 15.47 and 15.49 percent, respectively. Stratification preserves the original class distribution approximately.
+The training set contains 9,864 sessions, and the test set contains 2,466. The purchase proportions are approximately 15.47 and 15.49 percent, respectively. Stratification preserves the original class distribution approximately; it does not eliminate the imbalance.
 
-The training partition will be used for learning and model selection, while the test partition is reserved for final evaluation. However, earlier exploration included all observations, so I cannot describe this test set as completely untouched.
+The training partition is for fitting preprocessing and selecting models through validation, while the test partition is reserved for final evaluation. However, earlier exploration included all observations, so I cannot describe this test set as completely untouched.
 
 No classifier has been trained yet.
 
@@ -52,6 +52,13 @@ No classifier has been trained yet.
 | Is the test set untouched? | No, earlier descriptive exploration included its rows; avoid further test-driven decisions. |
 | Does the split prevent leakage? | No; feature construction and training-only fitting must also be checked. |
 | Have you trained a classifier? | No, the split and categorical encoding are preparation steps. |
+
+## Review record
+
+- Reconciled partition counts with the full dataset and independently recomputed percentages and proportional SVG widths. Checked split arguments against the implementation and observed output against Lesson 11.
+- Editorial read-through refined the distinction between stratification and balancing, and clarified training-only preprocessing and validation. The earlier full-dataset exploration caveat remains visible.
+- Original SVG geometry and labels checked from source; projected display and personal rehearsal remain pending. No new experiment was run.
+- Slide 01 has an older status label, but is treated as reviewed per the supplied baseline; reconcile its status at final cross-slide review.
 
 ## Source references
 
