@@ -28,6 +28,6 @@
 <text x="46" y="361" font-size="24" font-weight="700" fill="#183D5D">705</text><text x="46" y="383" font-size="16" fill="#526779">No purchase</text>
 <rect x="486" y="333" width="442" height="67" rx="6" fill="#F2F6FA"/>
 <text x="504" y="361" font-size="24" font-weight="700" fill="#246B53">534</text><text x="504" y="383" font-size="16" fill="#526779">Purchase</text>
-<text x="28" y="424" font-size="15" fill="#183D5D">Extreme observations require investigation, not automatic removal.</text>
+<text x="28" y="424" font-size="15" fill="#183D5D">Mean &gt; median in both groups · Investigate extreme values before removal.</text>
 <text x="928" y="442" text-anchor="end" font-size="12" fill="#526779">Source: Lesson 7 documented output.</text>
 </g></svg>
