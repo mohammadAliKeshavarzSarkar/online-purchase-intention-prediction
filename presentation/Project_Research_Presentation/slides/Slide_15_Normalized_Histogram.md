@@ -53,7 +53,7 @@ Low page counts are more common among non-purchasing sessions, while purchasing 
 
 Notice that the displayed range ends at 210 visits. Higher counts are not shown, but they remain in the dataset and in the percentage denominators.
 
-**Transition to Phase 04:** These exploratory findings help identify features worth investigating, but they do not establish predictive performance. I had explored the full dataset, so I then created a stratified train-test split to structure the subsequent evaluation.
+**Transition to Phase 04:** These exploratory findings help identify features worth investigating, but they do not establish predictive performance. I then created a stratified train-test split to structure the subsequent evaluation. However, I had already explored the full dataset, and that remains a limitation.
 
 ### Delivery cues
 
