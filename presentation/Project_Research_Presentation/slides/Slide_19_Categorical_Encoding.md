@@ -1,7 +1,7 @@
 # Slide 19 — Categorical Encoding
 
 **Phase:** 05 — Data Preparation  
-**Status:** Draft for scientific and editorial review
+**Status:** Scientific and editorial review completed; ready for rehearsal
 
 ## Full preparation notes (not displayed or read aloud)
 
@@ -19,20 +19,20 @@ The training split contains rare categories: Browser 9 and TrafficType 12 and 17
 
 ## Speaker notes — delivery script
 
-Some features contain numerical codes that represent categories rather than quantities. One-hot encoding gives each category its own indicator.
+Some of our inputs, such as browser identifiers, are stored as numbers but represent categories rather than quantities. To represent these categories without introducing an artificial ranking, I used one-hot encoding.
 
-For example, a new visitor activates the New column, while the other two columns remain zero. A returning visitor activates the Returning column instead. This avoids imposing an artificial numerical order.
+Consider this illustrative example. A new visitor is represented by one in the New column and zero in the other two. A returning visitor activates a different column. Each indicator describes category membership, not whether a purchase occurred.
 
-I fitted the encoder on the training set and applied the same mapping to the test set. An unseen category produces zeros in its corresponding block.
+I learned the category mapping from the training set and applied it unchanged to the test set. If an unseen category appears, its corresponding block contains only zeros.
 
-**Transition to Slide 20:** I applied this approach to six categorical features and examined the resulting dimensions.
+**Transition to Slide 20:** I applied this method to six categorical features. Let us look at the actual transformation results.
 
 ### Delivery cues
 
 - Point to one row, then contrast it with another.
 - Emphasize that the table is illustrative and zeros mean nonmembership.
 - Point to fit + transform versus transform only.
-- Estimated delivery: 50–65 seconds including pauses; personal rehearsal pending.
+- Estimated delivery: 60–80 seconds including pauses; personal rehearsal pending.
 
 ### Possible professor questions
 
@@ -48,6 +48,12 @@ I fitted the encoder on the training set and applied the same mapping to the tes
 ## Visual instructions
 
 Use the original editable SVG, with navy and green membership cells. The three rows are illustrative, not sampled observations. Preserve actual column order and the distinction between fitting and transforming.
+
+## Review record
+
+- Reopened Lesson 13 and implementation. Checked the actual New/Other/Returning column order and documented New and Returning sample rows; the diagram's Other row is illustrative, not a sampled observation. Verified fit_transform on training and transform on test, with unknown-category handling.
+- Reviewed SVG source geometry: three aligned category rows, distinct active indicators, separated training and testing steps. Rendering and projection remain pending.
+- Refined the speech to connect semantic types to encoding, clarify that indicators do not represent purchase outcomes, and distinguish training-only fitting from test transformation. Preserved the limitations and transition to measured dimensions on Slide 20. Editorial read-through completed; personal rehearsal pending. No new experiments or implementation edits.
 
 ## Source references
 
