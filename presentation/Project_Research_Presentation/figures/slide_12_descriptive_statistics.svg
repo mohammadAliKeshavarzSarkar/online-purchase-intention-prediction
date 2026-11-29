@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
+<title id="title">Mean, median and maximum product-page visits by purchase outcome</title>
+<desc id="desc">Documented Lesson 7 results. No purchase mean 28.71 median 16 maximum 705; purchase mean 48.21 median 29 maximum 534. Mean and median bars share a zero-based scale; maxima are shown separately as numbers.</desc>
+<rect width="960" height="450" rx="12" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="192" y="18" width="16" height="16" fill="#183D5D"/><text x="218" y="32" font-size="17" fill="#183D5D">No purchase</text>
+<rect x="374" y="18" width="16" height="16" fill="#246B53"/><text x="400" y="32" font-size="17" fill="#183D5D">Purchase</text>
+<path d="M192 51 V252" stroke="#D7E1E9"/><text x="192" y="274" font-size="14" text-anchor="middle" fill="#526779">0</text>
+<path d="M310 51 V252" stroke="#D7E1E9"/><text x="310" y="274" font-size="14" text-anchor="middle" fill="#526779">10</text>
+<path d="M428 51 V252" stroke="#D7E1E9"/><text x="428" y="274" font-size="14" text-anchor="middle" fill="#526779">20</text>
+<path d="M546 51 V252" stroke="#D7E1E9"/><text x="546" y="274" font-size="14" text-anchor="middle" fill="#526779">30</text>
+<path d="M664 51 V252" stroke="#D7E1E9"/><text x="664" y="274" font-size="14" text-anchor="middle" fill="#526779">40</text>
+<path d="M782 51 V252" stroke="#D7E1E9"/><text x="782" y="274" font-size="14" text-anchor="middle" fill="#526779">50</text>
+<path d="M900 51 V252" stroke="#D7E1E9"/><text x="900" y="274" font-size="14" text-anchor="middle" fill="#526779">60</text>
+<text x="28" y="95" font-size="22" font-weight="700" fill="#183D5D">Mean</text>
+<rect x="192" y="55" width="338.778" height="34" rx="3" fill="#183D5D"/>
+<text x="540.778" y="78" font-size="19" font-weight="700" fill="#183D5D">28.71</text>
+<rect x="192" y="94" width="568.878" height="34" rx="3" fill="#246B53"/>
+<text x="770.878" y="117" font-size="19" font-weight="700" fill="#246B53">48.21</text>
+<text x="28" y="200" font-size="22" font-weight="700" fill="#183D5D">Median</text>
+<rect x="192" y="160" width="188.8" height="34" rx="3" fill="#183D5D"/>
+<text x="390.8" y="183" font-size="19" font-weight="700" fill="#183D5D">16</text>
+<rect x="192" y="199" width="342.20000000000005" height="34" rx="3" fill="#246B53"/>
+<text x="544.2" y="222" font-size="19" font-weight="700" fill="#246B53">29</text>
+<text x="546" y="296" text-anchor="middle" font-size="15" fill="#526779">Product-page visits</text>
+<text x="28" y="322" font-size="14" font-weight="700" letter-spacing="1" fill="#526779">MAXIMUM OBSERVED COUNTS (SEPARATE FROM BAR SCALE)</text>
+<rect x="28" y="333" width="442" height="67" rx="6" fill="#F2F6FA"/>
+<text x="46" y="361" font-size="24" font-weight="700" fill="#183D5D">705</text><text x="46" y="383" font-size="16" fill="#526779">No purchase</text>
+<rect x="486" y="333" width="442" height="67" rx="6" fill="#F2F6FA"/>
+<text x="504" y="361" font-size="24" font-weight="700" fill="#246B53">534</text><text x="504" y="383" font-size="16" fill="#526779">Purchase</text>
+<text x="28" y="424" font-size="15" fill="#183D5D">Extreme observations require investigation, not automatic removal.</text>
+<text x="928" y="442" text-anchor="end" font-size="12" fill="#526779">Source: Lesson 7 documented output.</text>
+</g></svg>
