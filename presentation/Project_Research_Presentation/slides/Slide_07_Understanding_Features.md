@@ -1,7 +1,7 @@
 # Slide 07 — Understanding Features
 
 **Phase:** 02 — Understanding the Dataset  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -15,7 +15,7 @@ The 17 original inputs are grouped by semantic meaning, consistent with the docu
 | Boolean | 1 | Weekend |
 | Separate target | 1 | Revenue |
 
-The numerical group includes counts, durations, rates and other analytics measures. SpecialDay is a numerical proximity measure; it is not a Boolean holiday flag. Month is a calendar category, treated as nominal in the current encoding experiment, not a claim that calendar order or cyclic representations are irrelevant. Integer-coded browser, operating-system, region and traffic categories do not establish a meaningful numerical distance or identify the original category names. Weekend is a binary input; Revenue is the observed purchase label, not monetary revenue or an input.
+The numerical group includes counts, durations, rates and other analytics measures. SpecialDay is retained in the numerical group rather than treated as a Boolean holiday flag. Month is a calendar category, treated as nominal in the current encoding experiment, not a claim that calendar order or cyclic representations are irrelevant. Integer-coded browser, operating-system, region and traffic categories do not establish a meaningful numerical distance or identify the original category names. Weekend is a binary input; Revenue is the observed purchase label, not monetary revenue or an input.
 
 Feature semantics guide preprocessing. The six nominal inputs have been one-hot encoded in the documented experiment; numerical scaling and combining the numerical, categorical and Boolean blocks remain planned. Scaling requirements depend on the estimator. PageValues is a numerical analytics measure, but its prediction-time availability is unresolved; potential leakage has not been established. Earlier descriptive exploration included the eventual test partition. No new experiment or classifier training was performed for this slide.
 
@@ -31,15 +31,15 @@ Semantic types and preprocessing implications
 
 ## Speaker notes — delivery script
 
-The seventeen input features can be divided into three groups according to their meaning.
+The seventeen input features fall into three groups in my preprocessing approach.
 
-Ten are numerical, including page counts, browsing durations and web analytics measures. Six are categorical, describing characteristics such as the visitor type, browser and traffic source. The remaining feature, Weekend, is a Boolean indicator.
+Ten are numerical, including page counts, browsing durations and web analytics measures. Six are categorical, describing characteristics such as visitor type, browser and traffic source. Weekend is a binary indicator.
 
-This distinction matters because an integer can represent a category rather than a quantity. For example, browser code four does not mean twice browser code two.
+The important distinction is between a feature's meaning and its storage type. For example, browser code four does not represent twice the quantity of browser code two.
 
-The feature type therefore guides the choice of preprocessing. The purchase outcome, Revenue, remains separate from the inputs.
+These differences guide preprocessing: categorical labels need an appropriate representation, while numerical scaling depends on the model. Revenue remains separate as the purchase outcome.
 
-**Transition to Slide 08:** Having established the input structure, I then examined how frequently each purchase outcome occurs.
+**Transition to Slide 08:** Now that we understand the inputs, let us examine the distribution of the target.
 
 ### Delivery cues (not spoken)
 
@@ -65,6 +65,14 @@ The feature type therefore guides the choice of preprocessing. The purchase outc
 - Use the original SVG, matching the navy/slate/green palette of Slides 05–06.
 - The three cards are semantic groups, not proportional areas; the numbers convey column counts.
 - Keep the target separate and do not add performance claims or encoded dimensions to the visible slide.
+
+## Review record
+
+- Cross-checked all 17 distinct input names against the documented 18-column schema; the only excluded column is Revenue.
+- Confirmed 10 + 6 + 1 = 17 and consistency with the six-feature encoding configuration in Lesson 13.
+- Refined the script to describe the grouping as a preprocessing choice and avoid implying that every numerical feature requires scaling.
+- Checked SVG source labels and relative figure reference; the diagram represents original feature groups, not transformed dimensions. No projected rendering or personal rehearsal was performed.
+- Checked the transition from Slide 06 and forward to Slide 08. No new experimental results are claimed.
 
 ## Source references
 
