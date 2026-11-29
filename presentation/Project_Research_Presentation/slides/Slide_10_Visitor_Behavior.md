@@ -27,23 +27,21 @@ Other has only 85 sessions; avoid overinterpreting its rate. Month, traffic sour
 
 ## Speaker notes — delivery script
 
-I first asked whether returning-visitor sessions were more likely to end in a purchase than new-visitor sessions.
+I started with a question: are returning-visitor sessions more likely to end in a purchase?
 
-To answer this, I divided the number of purchasing sessions in each visitor group by its total number of sessions.
+To compare the groups fairly, I calculated the percentage of sessions that resulted in a purchase.
 
-The results show that new-visitor sessions had a purchase rate of 24.9 percent, compared with 13.9 percent for returning-visitor sessions. However, returning-visitor sessions accounted for more purchases in total because that group was much larger.
+The new-visitor group had a purchase rate of 24.9 percent, compared with 13.9 percent for returning visitors. Yet returning visitors accounted for more purchases in total because their group was much larger.
 
-The Other category contains only eighty-five sessions, so its rate deserves particular caution.
+The Other category contains only 85 sessions, so its rate needs particular caution.
 
-These are descriptive associations, not causal effects.
-
-**Transition to Slide 11:** I next examined whether this pattern persisted when comparing sessions within the same month.
+**Transition to Slide 11:** Would this difference remain if I compared the groups within the same month?
 
 ### Delivery cues
 
 - Point to the percentage bars, then the denominators.
 - Emphasize rate versus count; do not call the groups unique customers.
-- Estimated delivery: 55–70 seconds including pauses.
+- Estimated delivery: 45–60 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -65,6 +63,10 @@ Use zero-based bars on a common percentage scale, with exact denominators. Color
 - Checked common zero-based SVG scale, bar lengths and labels against source counts; visual source checked, projection not tested.
 - Refined spoken wording to distinguish sessions from unique customers and rates from absolute counts.
 - Editorial read-through checked continuity from Slide 09 and into Slide 11. Personal rehearsal remains pending.
+
+### Phase 03 speech continuity review
+
+- Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
 
 ## Source references
 
