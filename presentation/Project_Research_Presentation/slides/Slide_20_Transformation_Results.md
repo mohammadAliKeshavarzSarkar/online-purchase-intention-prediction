@@ -1,7 +1,7 @@
 # Slide 20 — Transformation Results
 
 **Phase:** 05 — Data Preparation  
-**Status:** Draft for scientific and editorial review
+**Status:** Scientific and editorial review completed; ready for rehearsal
 
 ## Full preparation notes (not displayed or read aloud)
 
@@ -17,16 +17,18 @@ The proposed combined width is 63 + 10 numerical + 1 Weekend = 74, assuming all 
 
 ## Speaker notes — delivery script
 
-The six categorical features produced sixty-three indicator columns. The training and test blocks have 9,864 and 2,466 rows respectively, with the same sixty-three columns.
+The transformation matched our expected dimensions. Six categorical inputs became sixty-three indicator columns, while the number of sessions stayed unchanged: 9,864 for training and 2,466 for testing.
 
-The next step is to combine these indicators with ten numerical features and one Weekend indicator, giving an expected total of seventy-four columns. This has not been implemented yet.
+These are the actual encoded blocks, not the complete model inputs. The next step is to combine them with ten numerical features and one Weekend indicator. If we retain all original inputs, we expect seventy-four columns in total.
 
-**Transition to Phase 06:** Let me summarize the progress and remaining work.
+That combined representation is still planned. Numerical scaling and classifier training also remain pending, so these results demonstrate successful encoding, not predictive performance.
+
+**Transition to Phase 06:** With that distinction in mind, let me summarize what we have achieved and what remains.
 
 ### Delivery cues
 
 - Point to the observed blocks before the planned width.
-- Estimated delivery: 45–60 seconds; personal rehearsal pending.
+- Estimated delivery: 55–75 seconds including pauses; personal rehearsal pending.
 
 ### Possible professor questions
 
@@ -42,6 +44,12 @@ The next step is to combine these indicators with ten numerical features and one
 ## Visual instructions
 
 Use the original SVG; observed blocks in green, planned arithmetic in outlined neutral boxes. Shapes are labels, not proportional areas.
+
+## Review record
+
+- Reopened Lesson 13 and implementation; confirmed both reported shapes, the six-category count sum of 63, unchanged row counts and the conditional 74-column expectation. Checked actual example rows against the documented output.
+- Checked SVG source labels, separation of observed and planned blocks, and geometry; rendered projection remains pending.
+- Editorial read-through refined the speech to distinguish encoded blocks from complete inputs and successful encoding from predictive performance. Transition from Slide 19 and into Phase 06 checked. Personal rehearsal remains pending. No experiments or implementation changes.
 
 ## Source references
 
