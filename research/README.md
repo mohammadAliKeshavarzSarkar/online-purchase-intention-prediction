@@ -2,6 +2,30 @@
 
 Keep the literature review, paper metadata (including DOI and publication year), methodological decisions, and research notes here. Store copyrighted paper PDFs in the private Google Drive workspace rather than this public repository.
 
+## Foundational reading — ML-001 (2012)
+
+### A Few Useful Things to Know about Machine Learning
+
+**Author:** Pedro Domingos  
+**Published:** 2012 · Communications of the ACM · Volume 55, Issue 10, pp. 78–87  
+**Article type:** Foundational perspective article; not a dataset-specific experimental study.  
+**Status:** Study completed; seven-slide class presentation and concise speaking script prepared.
+
+**Objective:** Explain twelve practical lessons about machine learning, including common pitfalls and design decisions beyond algorithm selection.
+
+**Main topics studied:**
+- Representation, evaluation and optimization.
+- Generalization, independent testing and cross-validation.
+- Feature engineering and feature interactions (XOR).
+- Overfitting, bias and variance, and model complexity.
+- Correlation versus causation.
+
+**Relevance to this project:** Provides the conceptual foundation for feature selection, classifier comparison, reliable evaluation, avoiding data leakage and critically interpreting observed purchasing patterns.
+
+**Resources:** [Original article PDF](https://homes.cs.washington.edu/~pedrod/papers/cacm12o.pdf) · [Seven-slide presentation and visual plans](../presentation/ML-001_Domingos_2012/) · [Class presentation speech](../presentation/ML-001_Domingos_2012/ML-001_Class_Presentation_Speech.md)
+
+**Scope:** This foundational article does not use the UCI Online Shoppers Purchasing Intention dataset and is not counted toward the project's 2026-or-later dataset-specific literature requirement. The class presentation focuses on five of its twelve lessons.
+
 ## Selected research articles (2026)
 
 Both articles use the [UCI Online Shoppers Purchasing Intention Dataset](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset).
