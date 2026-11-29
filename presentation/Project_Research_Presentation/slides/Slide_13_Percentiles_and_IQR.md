@@ -37,7 +37,7 @@ Product-page visits by purchase outcome
 
 This figure summarizes four percentiles for each group. The shaded box runs from the twenty-fifth to the seventy-fifth percentile. The line inside marks the median, and the separate dot marks the ninety-fifth percentile.
 
-Notice that purchasing sessions have higher values at all four reported percentiles. For example, the seventy-fifth percentile is 57 visits for purchasing sessions and 35 for non-purchasing sessions. The box is also wider: the interquartile range, or IQR, is 42 visits for purchasing sessions and 29 for non-purchasing sessions.
+Notice that purchasing sessions have higher values at all four reported percentiles. For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions. The box is also wider: the interquartile range, or IQR, is 42 visits for purchasing sessions and 29 for non-purchasing sessions.
 
 This tells us that the central part of the purchase distribution is more spread out in page-count units.
 
