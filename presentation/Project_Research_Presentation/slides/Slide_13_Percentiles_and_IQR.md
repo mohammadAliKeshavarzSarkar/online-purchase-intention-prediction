@@ -1,7 +1,7 @@
 # Slide 13 — Percentiles and Interquartile Range (IQR)
 
 **Phase:** 03 — Exploratory Data Analysis  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -37,15 +37,13 @@ Product-page visits by purchase outcome
 
 To understand the distribution beyond the mean, I calculated four percentiles for each purchase-outcome group.
 
-The shaded intervals represent the interquartile range, from the twenty-fifth to the seventy-fifth percentile. The vertical line indicates the median, and the separate dot indicates the ninety-fifth percentile.
+The shaded boxes extend from the twenty-fifth to the seventy-fifth percentile. The line inside each box marks the median, and the separate dot marks the ninety-fifth percentile.
 
 Purchasing sessions have higher values at all four reported percentiles. For example, approximately three quarters of purchasing sessions recorded 57 product-page visits or fewer, compared with 35 for non-purchasing sessions.
 
-The interquartile range is 42 visits for purchasing sessions and 29 for non-purchasing sessions. This indicates greater absolute spread in the middle half of the purchase group.
+The interquartile range is the width of each box: 42 visits for purchasing sessions and 29 for non-purchasing sessions. This indicates greater absolute spread in the middle half of the purchase group.
 
-These summaries describe selected points, not the complete distribution.
-
-**Transition to Slide 14:** To inspect the distribution's shape directly, I created histograms for both groups.
+**Transition to Slide 14:** These summaries describe selected points. To inspect the shape of the distributions directly, I created histograms for both groups.
 
 ### Delivery cues
 
@@ -72,6 +70,14 @@ These summaries describe selected points, not the complete distribution.
 - Explicitly distinguish Q1–Q3 boxes, median lines and P95 dots. Do not draw conventional whiskers from unknown bounds.
 - Keep maximums, exact group sizes and detailed limitations in preparation notes.
 - Preserve the narrative transition to the executed original histogram in Lesson 9.
+
+## Review record
+
+- Reopened Lesson 8 and checked all eight reported quantiles, both derived IQR values, the figure scale and marker positions, and consistency with the medians on Slide 12.
+- Clarified that the rectangle is the Q1–Q3 interval and its width is the IQR; P95 is a percentile cutoff, not a whisker or an outlier marker.
+- Confirmed that the histogram described in Lesson 9 was executed, so the transition uses past tense accurately.
+- Kept the claims restricted to the reported quantiles and absolute spread. No new experiments or inferential claims were introduced.
+- Editorial read-through and SVG source inspection completed; projected appearance and personal rehearsal remain pending.
 
 ## Source references
 
