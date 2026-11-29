@@ -17,7 +17,7 @@ Lesson 12 reports an executed full-dataset analysis. The code copies X, appends 
 
 Pearson correlation (point-biserial because Revenue is binary) = 0.4925692952512103. The mean ratio is approximately 13.8 and the difference in positive-value proportions is 69.17 percentage points, calculated from rounded reported values. Positive means strictly greater than zero; these proportions are conditional on the observed purchase outcome, not purchase probabilities. No negative PageValues were reported. Zero proportions are about 88.56% and 19.39%, consistent with the zero median in the non-purchase group.
 
-A marked association is a reason to investigate a feature, not evidence that it contains leakage. If the value is derived solely from legitimate historical information available at the intended prediction time, it could be useful. If it incorporates the current transaction or otherwise unavailable outcome information, it could leak the target. The precise aggregation and attribution window are unresolved. The dataset contains session aggregates; early-session prediction is not established.
+A marked association is a reason to investigate a feature, but is not sufficient evidence to establish leakage. If the value is derived solely from legitimate historical information available at the intended prediction time, it could be useful. If it incorporates the current transaction or otherwise unavailable outcome information, it could leak the target. The precise aggregation and attribution window are unresolved. The dataset contains session aggregates; early-session prediction is not established.
 
 Proposed sensitivity/ablation comparison (not executed):
 - Configuration A: all 17 raw input features, including PageValues.
@@ -35,20 +35,20 @@ The PageValues analysis uses all rows, including the eventual test partition eve
 
 ## Speaker notes — delivery script
 
-I compared PageValues between the two purchase-outcome groups. About eleven percent of non-purchasing sessions had a value above zero, compared with eighty-one percent of purchasing sessions. The correlation with Revenue was approximately zero point four nine.
+I examined that question by comparing PageValues across the two outcome groups. A nonzero value appeared in about eleven percent of non-purchasing sessions, compared with eighty-one percent of purchasing sessions. The correlation with Revenue was about zero point four nine.
 
-This is a clear association, but it does not tell us whether the feature contains information from the current transaction.
+These results show an association, not proof of leakage. The feature may reflect valid historical information, or it may include information from the current transaction. This analysis also used the full dataset after the split.
 
-My next step is to compare models using all seventeen raw features against models using sixteen, excluding PageValues. Both configurations will use the same training cross-validation conditions. This experiment has not yet been performed, and even a performance difference would not prove leakage.
+I therefore plan to compare models with and without PageValues, using the same training validation folds and evaluation metrics. This will measure its influence on performance, but cannot by itself establish leakage.
 
-**Transition to Phase 05:** Before training these models, I began preparing the input features, starting with categorical encoding.
+**Transition to Phase 05:** That comparison is still pending. Meanwhile, I began preparing the features through categorical encoding.
 
 ### Delivery cues
 
 - Point to the observed bars first; say the percentages are within each outcome group.
 - Emphasize that correlation measures association, not leakage or accuracy.
 - Pause at the two proposed configurations; explicitly state that the experiment has not been performed.
-- Estimated delivery: 60–80 seconds including pauses and transition; personal rehearsal pending.
+- Estimated delivery: 65–85 seconds including pauses and transition; confirm through personal rehearsal.
 
 ### Possible professor questions
 
@@ -76,6 +76,11 @@ My next step is to compare models using all seventeen raw features against model
 - Refined the speech to distinguish observed conditional proportions from a leakage conclusion. The proposed 17-versus-16 raw-feature comparison is explicitly unexecuted and cannot alone establish feature provenance.
 - Confirmed the transition from Slide 17 and into categorical encoding. Full-dataset exploration and unresolved prediction-time availability remain explicit in the notes. No research data, code or experiments changed.
 - SVG geometry, labels and hierarchy checked from source; fresh rendered display, projection and personal rehearsal remain pending.
+
+### Phase 04 final speech continuity review
+
+- Rechecked the analysis code: the PageValues summaries use X.copy() and the full target y after the split, not only X_train. The revised speech explicitly acknowledges this limitation. The comparison will use matched training folds and evaluation metrics, and cannot alone establish feature provenance or leakage.
+- Refined the spoken script against the documented experiments and neighboring slides to remove repeated introductions and make the methodological argument easier to deliver. Preserved the distinction between observed findings, unresolved feature construction and planned modeling. No new experiments or changes to the original visual assets. Personal rehearsal and projection remain pending.
 
 ## Source references
 
