@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Understanding Page Value through an illustrative attribution example</title>
+<desc id="desc">Hypothetical simplified legacy analytics example: three sessions each have one eligible unique view of the same page. Two purchases of 100 dollars each and one session without purchase give 200 dollars of attributed revenue divided by three unique pageviews, or approximately 66.67 dollars per unique pageview. This is not the UCI dataset calculation or a measured research result.</desc>
+<rect width="1200" height="520" rx="12" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="30" font-size="16" font-weight="700" letter-spacing="1" fill="#526779">ILLUSTRATIVE EXAMPLE · NOT DATASET RESULTS</text>
+<path d="M28 47 H1172" stroke="#D7E1E9"/>
+<text x="28" y="76" font-size="20" font-weight="700" fill="#183D5D">Three sessions visit the same product page</text>
+<rect x="28" y="93" width="372" height="135" rx="8" fill="#F2F6FA" stroke="#D7E1E9"/>
+<text x="48" y="120" font-size="17" font-weight="700" fill="#526779">Session A</text>
+<text x="48" y="148" font-size="18" fill="#183D5D">1 eligible unique pageview</text>
+<rect x="48" y="166" width="332" height="43" rx="5" fill="#DCECE5"/>
+<text x="60" y="193" font-size="17" font-weight="600" fill="#246B53">Purchase</text><text x="368" y="193" text-anchor="end" font-size="23" font-weight="700" fill="#246B53">$100</text>
+<rect x="414" y="93" width="372" height="135" rx="8" fill="#F2F6FA" stroke="#D7E1E9"/>
+<text x="434" y="120" font-size="17" font-weight="700" fill="#526779">Session B</text>
+<text x="434" y="148" font-size="18" fill="#183D5D">1 eligible unique pageview</text>
+<rect x="434" y="166" width="332" height="43" rx="5" fill="#DCECE5"/>
+<text x="446" y="193" font-size="17" font-weight="600" fill="#246B53">Purchase</text><text x="754" y="193" text-anchor="end" font-size="23" font-weight="700" fill="#246B53">$100</text>
+<rect x="800" y="93" width="372" height="135" rx="8" fill="#F2F6FA" stroke="#D7E1E9"/>
+<text x="820" y="120" font-size="17" font-weight="700" fill="#526779">Session C</text>
+<text x="820" y="148" font-size="18" fill="#183D5D">1 eligible unique pageview</text>
+<rect x="820" y="166" width="332" height="43" rx="5" fill="#DCE5ED"/>
+<text x="832" y="193" font-size="17" font-weight="600" fill="#183D5D">No purchase</text><text x="1140" y="193" text-anchor="end" font-size="23" font-weight="700" fill="#183D5D">$0</text>
+<path d="M214 228 V249 H986 V228 M600 228 V265" stroke="#71899E" stroke-width="1.5" fill="none"/>
+<path d="M594 257 L600 265 L606 257" stroke="#71899E" stroke-width="1.5" fill="none"/>
+<rect x="28" y="277" width="1144" height="113" rx="8" fill="#F2F6FA" stroke="#B6CADB"/>
+<text x="48" y="303" font-size="16" font-weight="700" fill="#526779">SIMPLIFIED PAGE VALUE · NO ADDITIONAL GOAL VALUE</text>
+<text x="48" y="349" font-size="29" font-weight="700" fill="#183D5D">($100 + $100 + $0) ÷ 3</text>
+<path d="M580 308 V371" stroke="#B6CADB"/>
+<text x="610" y="340" font-size="34" font-weight="700" fill="#246B53">≈ $66.67</text>
+<text x="610" y="366" font-size="19" fill="#526779">Attributed value per unique pageview</text>
+<path d="M28 409 H1172" stroke="#D7E1E9"/>
+<text x="28" y="437" font-size="20" font-weight="700" fill="#183D5D">Page Value is not the amount spent by an individual visitor.</text>
+<text x="28" y="464" font-size="17" fill="#526779">The dataset's exact attribution window and aggregation are not established in this project.</text>
+<text x="28" y="500" font-size="14" fill="#526779">Source: Lesson 12 teaching example · Hypothetical values, not observed UCI statistics.</text>
+</g></svg>
