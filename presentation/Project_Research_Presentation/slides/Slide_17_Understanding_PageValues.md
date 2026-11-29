@@ -32,7 +32,7 @@ A historical value available at prediction time could be a legitimate feature. A
 
 Page Value is a web analytics metric that assigns monetary value to pages associated with conversions. It is not the amount spent by an individual visitor.
 
-Consider this hypothetical example. Three sessions view the same product page. Two end in purchases of one hundred dollars each, and the third ends without a purchase. With two hundred dollars in attributed revenue, three eligible unique pageviews and no additional goal value, the Page Value is about sixty-seven dollars.
+Consider this hypothetical example. Three sessions view the same product page. Two end in purchases of one hundred dollars each after viewing the page, and the third ends without a purchase. With two hundred dollars in attributed revenue, three eligible unique pageviews and no additional goal value, the Page Value is about sixty-seven dollars.
 
 This illustrates the concept, but we do not know the dataset's exact calculation.
 
