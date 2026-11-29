@@ -1,0 +1,83 @@
+# Slide 13 — Percentiles and Interquartile Range (IQR)
+
+**Phase:** 03 — Exploratory Data Analysis  
+**Status:** Draft for scientific and editorial review  
+**Presentation type:** Research progress report
+
+## Full preparation notes (not displayed or read aloud)
+
+Research question: How are product-page visits distributed within purchase and non-purchase sessions beyond their averages?
+
+The executed Lesson 8 experiment grouped ProductRelated by Revenue and computed quantiles at 0.25, 0.50, 0.75 and 0.95 using pandas groupby quantile. The following values are documented observations; IQR is calculated from the reported quartiles.
+
+| Outcome | Q1 (25th) | Median (50th) | Q3 (75th) | P95 (95th) | IQR (Q3 − Q1) |
+|---|---:|---:|---:|---:|---:|
+| No purchase | 6 | 16 | 35 | 97 | 29 |
+| Purchase | 15 | 29 | 57 | 159 | 42 |
+
+A percentile is a cutoff at or below which approximately that proportion of observations lies. With discrete counts and ties, the exact fraction at or below a reported quantile need not equal the named percentile. Q1–Q3 spans the middle half in the quantile sense. IQR measures the width of this interval in original page-count units, not a percentage or the number of observations.
+
+The purchase group has higher values at every reported percentile and greater absolute IQR (42 versus 29). Its median is 29 versus 16 and its P95 is 159 versus 97. These are comparisons of the separate groups' empirical summaries; they do not establish dominance at every quantile, absence of overlap, statistical significance or causal effects. Previously documented maxima of 705 and 534 substantially exceed the respective P95 values. This is consistent with long right tails, not evidence of invalid data. No formal outlier flags or removal rules were executed.
+
+The graphic is a custom quantile-interval diagram, not a conventional boxplot. Rectangles extend from Q1 to Q3, vertical lines indicate medians, and isolated markers indicate P95. No whiskers, density curves or individual observations are inferred. Maximum values are omitted from the visual to keep the quantile scale legible.
+
+This is descriptive full-dataset exploration, including the eventual test partition. Predictive performance and prediction-time availability have not been established; PageValues leakage remains unresolved. No new experiment is performed.
+
+## Visible slide content
+
+### Beyond the Average: Understanding the Spread
+
+Product-page visits by purchase outcome
+
+![Quantile intervals, medians and separate P95 markers for purchase and no-purchase sessions, with calculated IQR values](../figures/slide_13_percentiles_and_iqr.svg)
+
+*Source: documented Lesson 8 experiment.*
+
+## Speaker notes — delivery script
+
+To understand the distribution beyond the mean, I calculated four percentiles for each purchase-outcome group.
+
+The shaded intervals represent the interquartile range, from the twenty-fifth to the seventy-fifth percentile. The vertical line indicates the median, and the separate dot indicates the ninety-fifth percentile.
+
+Purchasing sessions have higher values at all four reported percentiles. For example, approximately three quarters of purchasing sessions recorded 57 product-page visits or fewer, compared with 35 for non-purchasing sessions.
+
+The interquartile range is 42 visits for purchasing sessions and 29 for non-purchasing sessions. This indicates greater absolute spread in the middle half of the purchase group.
+
+These summaries describe selected points, not the complete distribution.
+
+**Transition to Slide 14:** To inspect the distribution's shape directly, I created histograms for both groups.
+
+### Delivery cues
+
+- Explain the rectangle, line and dot before comparing the two groups.
+- Point to Q3 values of 35 and 57, then the IQR calculations.
+- Stress that percentages refer to sessions within each group, not the entire dataset.
+- Estimated delivery: 60–80 seconds including pauses and transition; confirm during personal rehearsal.
+
+### Possible professor questions
+
+| Question | Answer |
+|---|---|
+| What does Q3=57 mean? | Approximately three quarters of purchasing sessions have 57 visits or fewer; ties can affect the exact fraction. |
+| What is IQR? | Q3 minus Q1, the width of the central quantile interval in page-count units. |
+| Why compare IQR instead of just the range? | IQR describes the middle half and is less affected by extreme observations than the minimum-to-maximum range. |
+| Does 42 mean 42% of sessions? | No. It means a width of 42 product-page visits. |
+| What is P95=159? | Approximately 95% of purchasing-session counts fall at or below 159, subject to ties. |
+| Is the P95 marker an outlier? | No. It is a quantile cutoff; this visual does not classify individual observations. |
+| Does higher IQR imply higher predictive usefulness? | No. It describes greater absolute spread, not predictive performance. |
+
+## Visual instructions
+
+- Use the shared zero-based page-count axis and the navy/green outcome palette from Slide 12.
+- Explicitly distinguish Q1–Q3 boxes, median lines and P95 dots. Do not draw conventional whiskers from unknown bounds.
+- Keep maximums, exact group sizes and detailed limitations in preparation notes.
+- Preserve the narrative transition to the executed original histogram in Lesson 9.
+
+## Source references
+
+- [Lesson 8 — Percentiles and distributions](../../../docs/02_dataset_exploration/06_percentiles_and_distributions.md)
+- [Lesson 7 — Descriptive statistics](../../../docs/02_dataset_exploration/05_mean_median_outliers.md)
+- [Lesson 9 — Histograms](../../../docs/02_dataset_exploration/07_histogram_product_pages.md)
+- [Exploration implementation](../../../src/01_explore_dataset.py)
+- [Slide 12](Slide_12_Descriptive_Statistics.md)
+- [Phase 03 narrative](../Phase_03_Exploratory_Data_Analysis_Narrative.md)
