@@ -26,21 +26,19 @@ Stratification approximately preserves target proportions; it does not balance c
 
 ## Speaker notes — delivery script
 
-After exploring the dataset, I divided the observations into training and testing sets using a stratified eighty-twenty split.
+I used eighty percent of the sessions for training and twenty percent for testing. That gives us 9,864 training sessions and 2,466 test sessions.
 
-The training set contains 9,864 sessions, and the test set contains 2,466. The purchase proportions are approximately 15.47 and 15.49 percent, respectively. Stratification preserves the original class distribution approximately; it does not eliminate the imbalance.
+Notice that the purchase proportion is about 15.5 percent in both sets. This is the purpose of stratification: it preserves the class proportions rather than balancing the classes.
 
-The training partition is for fitting preprocessing and selecting models through validation, while the test partition is reserved for final evaluation. However, earlier exploration included all observations, so I cannot describe this test set as completely untouched.
+I will use the training set to fit preprocessing and validate models, reserving the test set for final evaluation. As mentioned earlier, the full dataset has already been explored, which limits the independence of that evaluation.
 
-No classifier has been trained yet.
-
-**Transition to Slide 17:** Before modeling, I investigated the meaning of PageValues and whether it would be available at prediction time.
+**Transition to Slide 17:** A split alone cannot prevent leakage. I also needed to investigate what individual features represent, especially PageValues.
 
 ### Delivery cues
 
 - Point to the 80/20 partition first, then the nearly identical purchase proportions.
 - Distinguish stratification from balancing and acknowledge earlier exploration.
-- Estimated delivery 55–75 seconds; personal rehearsal pending.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm through personal rehearsal.
 
 ### Possible professor questions
 
@@ -59,6 +57,10 @@ No classifier has been trained yet.
 - Editorial read-through refined the distinction between stratification and balancing, and clarified training-only preprocessing and validation. The earlier full-dataset exploration caveat remains visible.
 - Original SVG geometry and labels checked from source; projected display and personal rehearsal remain pending. No new experiment was run.
 - Slide 01 has an older status label, but is treated as reviewed per the supplied baseline; reconcile its status at final cross-slide review.
+
+### Phase 04 final speech continuity review
+
+- Refined the spoken script against the documented experiments and neighboring slides to remove repeated introductions and make the methodological argument easier to deliver. Preserved the distinction between observed findings, unresolved feature construction and planned modeling. No new experiments or changes to the original visual assets. Personal rehearsal and projection remain pending.
 
 ## Source references
 
