@@ -2,7 +2,7 @@
 
 **Status:** Consolidated rehearsal draft from Slides 01–05.  
 **Scope:** Introduction only; the remaining project presentation will follow in subsequent phases.  
-**Estimated length:** 664 spoken words, approximately 5–6 minutes at 120–140 words per minute, before extended pauses or questions. Confirm by rehearsal; the final presentation duration has not been specified.
+**Estimated length:** 85 spoken words, approximately 5–6 minutes at 120–140 words per minute, before extended pauses or questions. Confirm by rehearsal; the final presentation duration has not been specified.
 
 This document consolidates the individual slide scripts in delivery order. Headings are slide cues, not spoken text. The preceding master narrative remains available in Git history.
 
@@ -62,19 +62,18 @@ These publications help guide my experimental design. Let me now explain how I h
 
 ## Slide 05 — Research Methodology
 
-My methodology begins with understanding the data rather than immediately training a model.
+I began by validating the dataset and examining its features and class distribution. I then used exploratory analysis to investigate differences between purchasing and non-purchasing sessions.
 
-I first validated the dataset, examined its features and investigated the distribution of the purchase outcome. I then conducted exploratory analysis to identify behavioral patterns and understand how purchasing and non-purchasing sessions differ.
+Next, I created a stratified training and testing split and investigated PageValues as a potential source of data leakage. I also completed one-hot encoding of six categorical features, fitting the encoder on the training data and applying it to the test data.
 
-After that, I created a stratified training and testing split, investigated the potential leakage risk associated with PageValues, and completed one-hot encoding of the categorical features.
+This marks my current research position. No classifier has been trained yet.
 
-This is where the project currently stands.
+My next steps are numerical scaling and a unified preprocessing pipeline, followed by baseline models, feature selection and comparative evaluation.
 
-The next steps are numerical feature scaling and a unified preprocessing pipeline, followed by baseline classification, feature-selection experiments and comparative evaluation.
+One methodological limitation is that my earlier exploratory analysis included the full dataset. To avoid further test-driven decisions, I will perform model selection and preprocessing within the training-validation process.
 
-Throughout these stages, the goal is to make the experimental decisions reproducible and avoid using test data to tune the models. Earlier exploration included the full dataset, which I will acknowledge as a limitation.
+Let me now introduce the dataset and its characteristics.
 
-Let me now introduce the dataset and explain what the initial investigations revealed.
 
 ## Preparation notes
 
