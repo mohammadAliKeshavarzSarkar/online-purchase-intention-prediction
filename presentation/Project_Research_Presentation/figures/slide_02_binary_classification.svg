@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-labelledby="title desc">
+<title id="title">Proposed binary classification task</title>
+<desc id="desc">Shopping session features X enter a proposed classifier f, which predicts purchase as one or no purchase as zero. The observed target is Revenue, True or False. No trained model results are depicted.</desc>
+<rect width="800" height="470" rx="12" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="220" y="25" width="360" height="75" rx="9" fill="#EAF1F7" stroke="#B6CADB" stroke-width="1.5"/>
+<text x="400" y="55" font-size="22" font-weight="700" fill="#183D5D">Shopping session</text>
+<text x="400" y="79" font-size="16" fill="#526779">Behavioral features (X)</text>
+<g stroke="#8BA8C0" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M400 100 V140 M393 132 L400 140 L407 132"/></g>
+<rect x="230" y="141" width="340" height="87" rx="9" fill="#183D5D"/>
+<text x="400" y="175" font-size="22" font-weight="700" fill="#FFFFFF">Classification model</text>
+<text x="400" y="204" font-size="19" fill="#D9E7F2">ŷ = f(X)</text>
+<g stroke="#8BA8C0" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M400 228 V264 H205 V304 M400 264 H595 V304 M198 296 L205 304 L212 296 M588 296 L595 304 L602 296"/></g>
+<rect x="65" y="305" width="280" height="76" rx="9" fill="#E7F2EE" stroke="#78AC98" stroke-width="1.5"/>
+<rect x="455" y="305" width="280" height="76" rx="9" fill="#F0F3F6" stroke="#B6CADB" stroke-width="1.5"/>
+<text x="205" y="337" font-size="22" font-weight="700" fill="#246B53">Purchase</text>
+<text x="205" y="361" font-size="17" fill="#246B53">ŷ = 1</text>
+<text x="595" y="337" font-size="22" font-weight="700" fill="#183D5D">No purchase</text>
+<text x="595" y="361" font-size="17" fill="#526779">ŷ = 0</text>
+<text x="400" y="417" font-size="17" fill="#183D5D">Observed target: Revenue — True / False</text>
+<text x="400" y="446" font-size="13" fill="#526779">Conceptual prediction task · No trained model results</text>
+</g></svg>
