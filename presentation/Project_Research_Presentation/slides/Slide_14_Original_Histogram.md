@@ -1,7 +1,7 @@
 # Slide 14 — Product-Page Visits: Original Histogram
 
 **Phase:** 03 — Exploratory Data Analysis  
-**Status:** Scientific and editorial review completed; ready for rehearsal; original image display check pending  
+**Status:** Scientific and editorial review completed; original PNG reference verified; ready for rehearsal (visual display check pending)  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -20,7 +20,7 @@ Lesson 9 records that both distributions are strongly right-skewed, with most ob
 | Minimum | 0 | 0 |
 | Maximum | 705 | 534 |
 
-There are two main obstacles to direct comparison of bar heights: unequal group sizes and independently determined bins. Both panels use 40 bins, but the recorded ranges differ, so the bin widths differ. From the documented ranges and the default equal-width bin construction, the widths are approximately 17.625 and 13.35 visits, respectively. Equal bin counts do not mean equal bin boundaries. The panels also use independently scaled axes, so apparent heights on the page must not be treated as comparable rates. A common set of bin boundaries and within-group percentages makes the comparison more interpretable, as implemented in Lesson 10.
+There are two main obstacles to direct comparison of bar heights: unequal group sizes and independently determined bins. Both panels use 40 bins, but the recorded ranges differ, so the bin widths differ. From the documented ranges and the default equal-width bin construction, the widths are (705 − 0)/40 = 17.625 and (534 − 0)/40 = 13.35 visits, respectively. These are calculated bin widths, not measured bin frequencies. Equal bin counts do not mean equal bin boundaries. The panels also use independently scaled axes, so apparent heights on the page must not be treated as comparable rates. A common set of bin boundaries and within-group percentages makes the comparison more interpretable, as implemented in Lesson 10.
 
 This is full-dataset descriptive exploration, including the eventual test partition. The histogram is not model performance, does not establish causal effects, and does not establish early-session feature availability. PageValues leakage remains unresolved. No new experiment, outlier removal or regenerated histogram is introduced here.
 
@@ -30,9 +30,9 @@ This is full-dataset descriptive exploration, including the eventual test partit
 
 ![Original Python-generated two-panel histogram of product-page visits by purchase outcome](../../../figures/product_pages_histogram.png)
 
-**Both groups show long right tails.**
+**Both distributions are right-skewed.**
 
-**Comparison limitation:** Unequal sample sizes · Different bin widths
+**Comparison limitations:** Unequal sample sizes (10,422 vs. 1,908) · Different bin widths
 
 *Source: original Lesson 9 Python experiment.*
 
@@ -42,9 +42,9 @@ After examining the percentiles, I visualized the distribution of product-page v
 
 The left panel shows non-purchasing sessions, and the right panel shows purchasing sessions. Both distributions are strongly right-skewed: many sessions have relatively low page counts, while a smaller number extend into long right tails.
 
-This is consistent with our earlier observation that the means exceed the medians.
+This is consistent with our earlier observation that the means exceed the medians; large page counts can pull the averages upward.
 
-However, the raw bar heights are not directly comparable. The non-purchase group contains many more sessions, and although both panels use forty bins, their bin widths are different.
+However, the raw bar heights are not directly comparable. The non-purchase group contains 10,422 sessions, compared with 1,908 purchasing sessions. Although both panels use forty bins, their bin widths are different.
 
 **Transition to Slide 15:** To make the comparison more meaningful, I used shared bin boundaries and expressed the frequencies as percentages within each outcome group.
 
@@ -54,7 +54,7 @@ However, the raw bar heights are not directly comparable. The non-purchase group
 - Point to the concentration of observations at low counts and then the right tails.
 - Point to the vertical axes and explain why raw counts cannot be interpreted as relative frequencies across groups.
 - Do not estimate exact bin frequencies or claim the shape establishes causation.
-- Estimated delivery: 60–80 seconds including pauses and transition; confirm through personal rehearsal.
+- Estimated delivery: 65–85 seconds including pauses and transition; confirm through personal rehearsal.
 
 ### Possible professor questions
 
@@ -80,6 +80,12 @@ However, the raw bar heights are not directly comparable. The non-purchase group
 - Confirmed the existing PNG in the live main-branch tree (blob 5e60628c490626cc5823f0e6a7ff5c1393ba931f, 45,528 bytes). Reused the original file via its relative path; no duplicate or regenerated image.
 - Refined the speech to distinguish shape within each group from comparisons of raw bar heights, and to describe the documented association as consistent with earlier central-tendency summaries rather than proof of a mechanism.
 - Confirmed continuity with Slide 13 and the already executed normalized histogram in Lesson 10. Editorial read-through completed. Fresh visual inspection of the binary PNG was blocked by the GitHub connector's UTF-8-only retrieval; actual image display, projection and personal rehearsal remain pending.
+
+### Final review refinements
+
+- Reconfirmed the original PNG path and unchanged blob SHA in the live main-branch tree; the relative Markdown image path resolves to the repository root figures directory.
+- Added the actual group denominators to the visible comparison limitation, calculated the bin widths explicitly from the reported ranges, and refined the speech to connect the histogram shape to Slide 12's central-tendency results.
+- Retained the original research figure and its original color scheme. Binary retrieval remains unavailable through the connector, and the original PNG was not found among the accessible conversation/library attachments. A direct visual display check remains necessary before classroom projection; no claim of fresh pixel inspection is made. The scientific content and file reference are ready; continue to Slide 15 without replacing the empirical image.
 
 ## Source references
 
