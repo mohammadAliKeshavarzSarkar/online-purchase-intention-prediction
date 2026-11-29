@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">Structure of the Online Shoppers Purchasing Intention Dataset</title>
+<desc id="desc">Documented loading results: 12,330 sessions, 17 input features, one Revenue target, 18 columns total, zero missing values reported. Schematic matrix, not actual individual data records.</desc>
+<rect width="960" height="420" rx="12" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="24" y="16" width="292" height="88" rx="8" fill="#F2F6FA" stroke="#B6CADB"/>
+<text x="44" y="56" font-size="34" font-weight="700" fill="#183D5D">12,330</text>
+<text x="44" y="82" font-size="17" fill="#526779">Shopping sessions</text>
+<rect x="334" y="16" width="292" height="88" rx="8" fill="#F2F6FA" stroke="#B6CADB"/>
+<text x="354" y="56" font-size="34" font-weight="700" fill="#183D5D">17</text>
+<text x="354" y="82" font-size="17" fill="#526779">Input features</text>
+<rect x="644" y="16" width="292" height="88" rx="8" fill="#F2F6FA" stroke="#B6CADB"/>
+<text x="664" y="56" font-size="34" font-weight="700" fill="#183D5D">0</text>
+<text x="664" y="82" font-size="17" fill="#526779">Missing values reported</text>
+<text x="427" y="140" text-anchor="middle" font-size="20" font-weight="700" fill="#183D5D">Feature matrix X</text>
+<text x="829" y="140" text-anchor="middle" font-size="20" font-weight="700" fill="#246B53">Target y</text>
+<rect x="116" y="154" width="612" height="164" rx="4" fill="#EAF1F7" stroke="#B6CADB"/>
+<rect x="748" y="154" width="162" height="164" rx="4" fill="#E7F2EE" stroke="#78AC98"/>
+<path d="M152 154 V318" stroke="#B6CADB"/>
+<path d="M188 154 V318" stroke="#B6CADB"/>
+<path d="M224 154 V318" stroke="#B6CADB"/>
+<path d="M260 154 V318" stroke="#B6CADB"/>
+<path d="M296 154 V318" stroke="#B6CADB"/>
+<path d="M332 154 V318" stroke="#B6CADB"/>
+<path d="M368 154 V318" stroke="#B6CADB"/>
+<path d="M404 154 V318" stroke="#B6CADB"/>
+<path d="M440 154 V318" stroke="#B6CADB"/>
+<path d="M476 154 V318" stroke="#B6CADB"/>
+<path d="M512 154 V318" stroke="#B6CADB"/>
+<path d="M548 154 V318" stroke="#B6CADB"/>
+<path d="M584 154 V318" stroke="#B6CADB"/>
+<path d="M620 154 V318" stroke="#B6CADB"/>
+<path d="M656 154 V318" stroke="#B6CADB"/>
+<path d="M692 154 V318" stroke="#B6CADB"/>
+<path d="M116 186 H728 M748 186 H910" stroke="#B6CADB"/>
+<path d="M116 219 H728 M748 219 H910" stroke="#B6CADB"/>
+<path d="M116 252 H728 M748 252 H910" stroke="#B6CADB"/>
+<path d="M116 285 H728 M748 285 H910" stroke="#B6CADB"/>
+<path d="M105 154 H92 V318 H105" fill="none" stroke="#71899E" stroke-width="2"/>
+<text x="67" y="236" text-anchor="middle" transform="rotate(-90 67 236)" font-size="17" font-weight="600" fill="#183D5D">12,330 rows</text>
+<text x="422" y="342" text-anchor="middle" font-size="18" font-weight="600" fill="#183D5D">17 columns</text>
+<text x="829" y="342" text-anchor="middle" font-size="18" font-weight="600" fill="#246B53">Revenue</text>
+<rect x="24" y="360" width="912" height="36" rx="5" fill="#EAF1F7"/>
+<text x="42" y="384" font-size="16" font-weight="700" fill="#183D5D">Dataset shape: 12,330 × 18</text>
+<text x="918" y="383" text-anchor="end" font-size="13" fill="#526779">Schematic · Documented loading results</text>
+</g></svg>
