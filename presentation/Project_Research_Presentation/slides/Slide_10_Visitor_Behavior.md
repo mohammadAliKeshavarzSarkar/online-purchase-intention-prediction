@@ -1,7 +1,7 @@
 # Slide 10 — Visitor Behavior
 
 **Phase:** 03 — Exploratory Data Analysis
-**Status:** Draft for review
+**Status:** Scientific and editorial review completed; ready for rehearsal
 
 ## Full preparation notes
 
@@ -31,7 +31,7 @@ I first asked whether returning-visitor sessions were more likely to end in a pu
 
 To answer this, I divided the number of purchasing sessions in each visitor group by its total number of sessions.
 
-The results show that new-visitor sessions had a purchase rate of approximately twenty-five percent, compared with fourteen percent for returning visitors. However, returning visitors contributed more purchases in total because their group was much larger.
+The results show that new-visitor sessions had a purchase rate of 24.9 percent, compared with 13.9 percent for returning-visitor sessions. However, returning-visitor sessions accounted for more purchases in total because that group was much larger.
 
 The Other category contains only eighty-five sessions, so its rate deserves particular caution.
 
@@ -58,6 +58,13 @@ These are descriptive associations, not causal effects.
 ## Visual instructions
 
 Use zero-based bars on a common percentage scale, with exact denominators. Colors distinguish categories, not statistical significance.
+
+## Review record
+
+- Recomputed all rates from documented counts and reconciled totals to the dataset validation. The difference is 10.98 percentage points, not a relative percentage increase.
+- Checked common zero-based SVG scale, bar lengths and labels against source counts; visual source checked, projection not tested.
+- Refined spoken wording to distinguish sessions from unique customers and rates from absolute counts.
+- Editorial read-through checked continuity from Slide 09 and into Slide 11. Personal rehearsal remains pending.
 
 ## Source references
 
