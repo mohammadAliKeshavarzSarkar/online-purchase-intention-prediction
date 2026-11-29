@@ -1,7 +1,7 @@
 # Slide 08 — Class Imbalance
 
 **Phase:** 02 — Understanding the Dataset  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -31,9 +31,9 @@ The target distribution reveals an important challenge for this research: class 
 
 Of the 12,330 sessions, 10,422 ended without a purchase, while only 1,908 resulted in a purchase. This corresponds to approximately 84.5 percent and 15.5 percent, respectively.
 
-Consider a rule that always predicts no purchase. On the complete dataset, its calculated accuracy would be 84.5 percent, even though it would identify none of the purchasing sessions.
+Consider a rule that always predicts no purchase. On the complete dataset, its calculated accuracy would be 84.5 percent, while missing every purchasing session. Its purchase recall would be zero.
 
-This is an arithmetic reference, not a model performance result. It demonstrates why accuracy alone cannot establish effective purchase detection.
+These figures are calculated from the observed class counts, not from a trained model. It demonstrates why accuracy alone cannot establish effective purchase detection.
 
 **Transition to Slide 09:** To evaluate that ability, we need metrics that explicitly account for the positive class.
 
@@ -59,6 +59,14 @@ This is an arithmetic reference, not a model performance result. It demonstrates
 - Use the original SVG with proportional segments and explicit count and percentage labels.
 - Separate observed distribution from the hypothetical rule using the lower panel.
 - Preserve the established navy and muted green palette; do not rely on color alone.
+
+## Review record
+
+- Recomputed percentages from the documented counts; checked the total and rounding. The SVG segment widths use unrounded proportions.
+- Checked the hypothetical confusion counts and zero recall; distinguished undefined precision from software conventions.
+- Refined the speech to explicitly name purchase recall and distinguish the arithmetic reference from model evaluation.
+- Confirmed continuity with Slide 07 and transition to Slide 09. Editorial read-through completed; personal rehearsal and projected visual inspection remain pending.
+- No new experiments or implementation changes.
 
 ## Source references
 
