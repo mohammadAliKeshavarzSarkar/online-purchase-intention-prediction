@@ -30,20 +30,20 @@ A historical value available at prediction time could be a legitimate feature. A
 
 ## Speaker notes — delivery script
 
-Page Value is a web analytics metric that assigns monetary value to pages associated with conversions, rather than measuring how much each visitor spent.
+Page Value is a web analytics metric that assigns monetary value to pages associated with conversions. It is not the amount spent by an individual visitor.
 
-Imagine three sessions visiting the same product page. Two visitors each spend one hundred dollars after viewing the page, and the third leaves without buying. Dividing the two hundred dollars by three unique pageviews gives a Page Value of about sixty-seven dollars, assuming no additional goal value.
+Consider this hypothetical example. Three sessions view the same product page. Two end in purchases of one hundred dollars each, and the third ends without a purchase. With two hundred dollars in attributed revenue, three eligible unique pageviews and no additional goal value, the Page Value is about sixty-seven dollars.
 
-This is a hypothetical example, not the dataset's exact calculation.
+This illustrates the concept, but we do not know the dataset's exact calculation.
 
-**Transition to Slide 18:** Could the recorded PageValues feature contain information from the very purchase we want to predict? That is the risk I investigated next.
+**Transition to Slide 18:** Could the recorded feature contain information from the purchase we want to predict?
 
 ### Delivery cues
 
 - Introduce the feature's meaning, then point to each session in the illustration.
 - Say the example is hypothetical before presenting the calculation.
 - Emphasize that the illustration is not the UCI calculation.
-- Estimated delivery: 50–70 seconds including pauses and transition; confirm through personal rehearsal.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm through personal rehearsal.
 - Reserve measured PageValues statistics and the proposed ablation for Slide 18.
 
 ### Possible professor questions
@@ -77,6 +77,10 @@ This is a hypothetical example, not the dataset's exact calculation.
 - Clarified that the example's two attributed purchases occur after page viewing. The $66.67 result is an illustrative page-level value, not a measured UCI observation or an amount charged to a visitor.
 - Shortened the delivery script, removed the opening that repeated Slide 16's transition, and ended with the specific research question about potential outcome-derived information. Preserved the separation of definition (Slide 17) from measured associations and proposed modeling comparison (Slide 18).
 - Rechecked SVG source geometry and text hierarchy; preserved the original editable design. Fresh rendering, projection and personal rehearsal remain pending. No experimental data or code changed.
+
+### Phase 04 final speech continuity review
+
+- Refined the spoken script against the documented experiments and neighboring slides to remove repeated introductions and make the methodological argument easier to deliver. Preserved the distinction between observed findings, unresolved feature construction and planned modeling. No new experiments or changes to the original visual assets. Personal rehearsal and projection remain pending.
 
 ## Source references
 
