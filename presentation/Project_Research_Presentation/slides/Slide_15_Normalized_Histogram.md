@@ -1,0 +1,96 @@
+# Slide 15 — Product-Page Visits: Normalized Histogram
+
+**Phase:** 03 — Exploratory Data Analysis  
+**Status:** Draft for scientific and editorial review  
+**Presentation type:** Research progress report
+
+## Full preparation notes (not displayed or read aloud)
+
+Research question: How do the product-page visit distributions differ when outcome groups are compared on the same bin boundaries and percentage scale?
+
+The executed Lesson 10 experiment uses the existing original Python-generated figure, figures/product_pages_normalized.png. The implementation defines shared bin edges with np.arange(0, 211, 10), giving 22 edges and 21 equal-width bins from 0 to 210 visits. Under the histogram convention, intervals are left-inclusive and right-exclusive except for the final bin, which includes its right endpoint (210).
+
+Each non-purchasing observation receives weight 100/10422 and each purchasing observation receives weight 100/1908. For an interval B and outcome group g:
+
+`h_g(B) = 100 × n_g(B) / N_g`
+
+Here N_g is the total number of sessions in the outcome group and n_g(B) is the number of that group's sessions in B. These are conditional percentages of visits given the outcome, not purchase probabilities given a page-count interval. The bars are not probability densities, and this histogram normalization is not numerical feature scaling for machine learning.
+
+| Property | Original histograms (Slide 14) | Normalized histogram (Slide 15) |
+|---|---|---|
+| Horizontal bins | 40 per group, independently determined | 21 shared ten-visit bins |
+| Vertical axis | Raw session counts | Percent of each full outcome group |
+| Group comparison | Limited by different denominators and bins | Directly comparable within the displayed intervals |
+| Displayed range | Each group's full observed range | 0–210 visits; larger counts not plotted |
+
+Documented Lesson 10 observations:
+- The first interval (0 to below 10 visits) contains approximately 35% of non-purchasing sessions and 12% of purchasing sessions, as visually estimated in the prior lesson. These are not exact bin counts or freshly measured values.
+- Purchasing sessions have higher within-group percentages in several moderate and higher displayed intervals, notably around 20–40 visits.
+- The two outcome distributions overlap substantially; page count alone does not perfectly separate the observed outcomes.
+- The full distributions have long right tails, documented on Slide 14.
+
+The underlying data are not filtered by the plot's bin limits. Sessions with counts above 210 remain in the data and in the denominators; their weights are not shown in the plotted bars. The visible percentages therefore need not sum to 100% in each group. Do not infer the exact omitted mass from the available notes. This plot improves visual comparability, not predictive accuracy. It cannot establish causation, feature availability at prediction time or out-of-sample predictive performance.
+
+Earlier exploratory work used all rows, including the eventual test partition. The subsequent train/test split does not erase this limitation; use training-only validation for model selection and preprocessing. PageValues leakage remains unproven. No new experiment, model fitting, data filtering or replotting was performed for this slide.
+
+## Visible slide content
+
+### Making the Distributions Comparable
+
+**Shared 10-visit bins · Percentage of each outcome group**
+
+![Original Python-generated normalized histogram with shared bins and within-group percentage frequencies](../../../figures/product_pages_normalized.png)
+
+**Different browsing patterns, substantial overlap.**
+
+*Display: 0–210 visits; larger counts remain in the data and denominators. Source: Lesson 10.*
+
+## Speaker notes — delivery script
+
+To address the limitations of the previous histograms, I used the same ten-visit intervals for both groups and expressed the frequencies as percentages.
+
+Each bar now represents the proportion of sessions in that interval within its own purchase-outcome group. This allows a more meaningful comparison despite the unequal group sizes.
+
+The documented plot shows that low page counts are more common among non-purchasing sessions, while purchasing sessions have higher proportions in several moderate and higher intervals. However, the distributions overlap substantially.
+
+The displayed range ends at 210 visits. Larger observations remain in the dataset, and the percentages use each group's full sample size.
+
+**Transition to Phase 04:** Having identified these descriptive patterns, I then moved toward a more controlled evaluation strategy, beginning with a stratified training and testing split.
+
+### Delivery cues
+
+- Point to the shared horizontal intervals and the percentage y-axis.
+- Identify blue as no purchase and orange as purchase, following the actual Python figure rather than the custom SVG palette.
+- Explain that each bar uses its own group's full denominator. It is not the probability of purchasing given a page count.
+- Point to the low-count region and overlap; do not state visual estimates as exact values.
+- Mention the 210-visit display boundary and that observations beyond it remain in the dataset.
+- Estimated delivery: 65–85 seconds including pauses and transition; confirm in personal rehearsal.
+
+### Possible professor questions
+
+| Question | Answer |
+|---|---|
+| Why use shared bins? | Both groups are compared over exactly the same page-count intervals. |
+| Why use percentages instead of counts? | The groups have unequal sample sizes; percentages use each full group as its denominator. |
+| Does a 12% purchase-group bar mean a 12% purchase probability? | No. It means about 12% of purchasing sessions fall in that interval; the conditioning direction differs. |
+| Do the bars sum to 100%? | Not necessarily in the displayed range, because weights for values above 210 are not plotted. |
+| Did you delete observations beyond 210? | No. They are outside the plotted bin range and remain in the dataset and denominators. |
+| Does normalization here scale the input feature? | No. Only the plotted frequencies are weighted; ProductRelated remains in its original units. |
+| Does overlap imply the feature is useless? | No. It does not perfectly separate the observed outcomes by itself; predictive usefulness still requires evaluation. |
+| Is 35% versus 12% an exact measured result? | No. Lesson 10 reports these as approximate visual estimates, not exact computed bin counts. |
+
+## Visual instructions
+
+- Use the authentic existing research PNG unchanged. Retain its original colors, legend, axes and title. Match the surrounding slide title, margins and typography to our navy/green presentation style; do not recolor or recreate empirical bars.
+- Use the figure as the main visual, with the method subtitle and one takeaway.
+- Keep the display-range caveat visible below the figure.
+- Repository existence and output path are verified. Direct binary retrieval returned a UTF-8 decoding error, so a fresh visual display check is pending; rely on documented prior observations rather than claiming a new pixel-level review.
+
+## Source references
+
+- [Lesson 10 — Normalized histograms](../../../docs/02_dataset_exploration/08_normalized_histograms.md)
+- [Lesson 9 — Original histograms](../../../docs/02_dataset_exploration/07_histogram_product_pages.md)
+- [Original normalized histogram PNG](../../../figures/product_pages_normalized.png)
+- [Exploration implementation](../../../src/01_explore_dataset.py)
+- [Slide 14](Slide_14_Original_Histogram.md)
+- [Phase 03 narrative](../Phase_03_Exploratory_Data_Analysis_Narrative.md)
