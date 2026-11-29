@@ -1,7 +1,7 @@
 # Slide 12 — Descriptive Statistics: Mean, Median and Outliers
 
 **Phase:** 03 — Exploratory Data Analysis  
-**Status:** Draft for scientific and editorial review  
+**Status:** Scientific and editorial review completed; ready for rehearsal  
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -37,13 +37,13 @@ Product-page visits by purchase outcome
 
 I next examined the number of product-page visits in purchasing and non-purchasing sessions.
 
-Purchasing sessions averaged about 48 visits, compared with 29 for non-purchasing sessions. However, the mean can be influenced by unusually large observations.
+Purchasing sessions averaged about 48 visits, compared with 29 for non-purchasing sessions. However, unusually large values can influence the mean.
 
-The medians show the same pattern: 29 visits for purchasing sessions and 16 for non-purchasing sessions.
+The medians show a similar difference: 29 visits for purchasing sessions and 16 for non-purchasing sessions.
 
-Interestingly, the largest observed count was 705 visits in a non-purchasing session, despite that group's lower average.
+Interestingly, the highest observed count was 705 visits in a non-purchasing session, despite that group's lower mean.
 
-In both groups, the mean exceeds the median. This is consistent with possible right skew, but we need to examine the distribution before drawing conclusions. Extreme observations are not necessarily data errors.
+In both groups, the mean is higher than the median. This is consistent with possible right skew, but it does not establish the distribution's shape. Extreme observations are not necessarily errors.
 
 **Transition to Slide 13:** To understand the spread beyond these central values, I examined percentiles and the interquartile range.
 
@@ -71,6 +71,13 @@ In both groups, the mean exceeds the median. This is consistent with possible ri
 - Display maximum values separately with explicit labels, not as bars on the central-tendency axis.
 - Do not display invented individual observations, outlier markers or an unverified distribution shape.
 - Reserve percentiles, IQR and histogram analysis for Slides 13–15.
+
+## Review record
+
+- Rechecked all six descriptive statistics for both outcome groups against Lesson 7 and confirmed that the session counts total 12,330.
+- Checked the common zero-based scale and bar widths for the four central-tendency values. The observed maxima are separately labeled and not represented on that scale.
+- Refined the speaking script to distinguish evidence consistent with right skew from proof of distribution shape, and to avoid classifying maxima as proven outliers.
+- Confirmed the transition from Slide 11 and toward Slide 13. SVG source and textual delivery reviewed; projected appearance and personal rehearsal remain pending.
 
 ## Source references
 
