@@ -81,7 +81,7 @@ This is a hypothetical example, not the dataset's exact calculation.
 ## Source references
 
 - [Google Analytics — Understanding And Using Page Value (July 24, 2012)](https://analytics.googleblog.com/2012/07/understanding-and-using-page-value.html)
-- [UCI official dataset description](https://archive.ics.uci.edu/dataset/468/online)
+- [UCI official dataset description](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset)
 
 - [Lesson 12 — PageValues and potential leakage](../../../docs/02_dataset_exploration/10_pagevalues_and_leakage.md)
 - [Lesson 11 — Train-test split](../../../docs/02_dataset_exploration/09_train_test_split.md)
