@@ -1,7 +1,7 @@
 # Slide 09 — Evaluation Metrics
 
 **Phase:** 02 — Understanding the Dataset  
-**Status:** Draft for review
+**Status:** Scientific and editorial review completed; ready for rehearsal
 
 ## Full preparation notes
 
@@ -19,7 +19,7 @@ F1 is threshold-dependent and ignores TN directly; it is not universally prefera
 
 To assess purchase detection, I will use precision, recall and F1 alongside accuracy.
 
-Precision asks: among sessions predicted to result in a purchase, how many actually purchased? Recall asks: among all actual purchasing sessions, how many did we identify?
+Precision asks: among sessions predicted to result in a purchase, what proportion actually purchased? Recall asks: among all actual purchasing sessions, what proportion did we identify?
 
 Consider a fictional example with fifteen correctly identified purchases, ten false alarms and five missed purchases. Precision is sixty percent, recall is seventy-five percent, and their harmonic mean, F1, is approximately sixty-seven percent.
 
@@ -46,6 +46,13 @@ These are teaching values, not measured project performance. F1 summarizes the b
 ## Visual instructions
 
 Use the three aligned metric cards; preserve the hypothetical label and distinguish percentages from measured results.
+
+## Review record
+
+- Recomputed all three illustrative metrics independently from the confusion counts; confirmed F1 rounds to 66.7%.
+- Refined the spoken definitions to emphasize proportions and their distinct denominators.
+- Checked SVG labels and relative figure reference; no measured performance is implied.
+- Checked transition from Slide 08 and into exploratory analysis. Editorial read-through completed; personal rehearsal and projected appearance remain pending.
 
 ## Source references
 
