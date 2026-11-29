@@ -10,42 +10,42 @@
 
 Each observation represents one shopping session, not necessarily a unique customer. The dataset provides 17 input features and one observed Boolean target, `Revenue`. True indicates a purchase; False indicates no purchase. The title uses the dataset's purchase-intention terminology, but the measured outcome is whether a purchase occurred, not a direct measure of psychological intent or a monetary revenue amount.
 
-This is supervised binary classification: labeled examples provide the training signal, and the prediction belongs to one of two classes. In the proposed formulation, X denotes the input feature vector for a session, y denotes its observed label (encoded as 0 or 1), and ŷ = f(X) denotes its predicted label. The classifier f is to be learned from training examples. Revenue is not an input feature. Its observed values supply training labels and the reference outcomes used to evaluate predictions on held-out examples.
+This is supervised binary classification: labeled examples provide the training signal, and the prediction belongs to one of two classes. In the proposed formulation, x denotes the input feature vector for one session (X denotes the full feature matrix), y denotes its observed label (encoded as 0 or 1), and ŷ = f(x) ∈ {0, 1} denotes its predicted label. The classifier f is to be learned from training examples. Revenue is not an input feature. Its observed values supply training labels and the reference outcomes used to evaluate predictions on held-out examples.
 
 The proposed model is not yet implemented. The dataset contains session aggregates, so availability at an early prediction time cannot be assumed. The potential leakage and timing questions will be discussed in the later PageValues investigation.
 
 ## Visible slide content
 
-# Can shopping behavior predict a purchase?
+### Can shopping behavior predict a purchase?
 
 **Supervised binary classification**
 
 ![Session features enter a proposed classifier, which predicts one class. The observed Revenue target is shown separately as the training and evaluation reference.](../figures/slide_02_binary_classification.svg)
 
-*Conceptual prediction task; no trained model results.*
+*Project-authored conceptual diagram; not experimental results.*
 
 ## Speaker notes — delivery script
 
-An online shopping session generates information about a visitor's behavior, such as the number of product pages visited and the time spent browsing.
+Each row in our dataset represents an online shopping session. It records information such as product-page visits, browsing duration and visitor type.
 
-The question is whether these features can help predict whether the session will result in a purchase.
+My research question is whether these features can help distinguish sessions that end in a purchase from those that do not.
 
-In this diagram, the session features are the inputs to a proposed classification model, and the output is one of two possible classes: purchase or no purchase.
+As the diagram shows, the planned classifier takes session features as input and predicts one of two classes: purchase or no purchase.
 
-The actual outcome is recorded separately in a variable called Revenue. True means a purchase occurred, and False means it did not. Although the project uses the term purchase intention, what the dataset actually records is the purchase outcome.
+The actual outcome is stored separately in the target variable, Revenue. It records whether a purchase occurred, not how much money was spent or the visitor's psychological intention.
 
-Since the examples have known labels and there are two possible classes, this is a supervised binary classification problem.
+Because the training examples have known labels and there are two possible classes, this is supervised binary classification.
 
-**Transition to Slide 03:** Predicting the outcome is the starting point. My broader objective is to investigate which features are useful and how reliably we can evaluate the predictions.
+**Transition to Slide 03:** Beyond prediction, I want to investigate which features are useful and how reliably we can evaluate the model.
 
 ### Delivery cues (not spoken)
 
 - Start by referring to the examples in the left-hand input panel.
 - Follow the diagram from input to classifier to the two alternative output classes.
 - Point to the separate Revenue strip when discussing actual labels. Make clear that Revenue is not supplied to the model as an input feature.
-- Pause briefly after "purchase outcome" and emphasize "supervised binary classification."
+- Pause briefly after explaining Revenue and emphasize "supervised binary classification."
 - Keep the explanation focused on the task definition; leave the data distribution, evaluation metrics and feature-leakage experiments for their dedicated slides.
-- Estimated delivery time: 60–75 seconds including the transition; verify through rehearsal.
+- Estimated delivery time: 60–75 seconds including the transition and pauses; verify through rehearsal.
 
 ### Possible professor questions (preparation only)
 
@@ -62,6 +62,7 @@ Since the examples have known labels and there are two possible classes, this is
 
 - Use the research question as the main heading and the technical term as a short subtitle.
 - Use the [widescreen SVG diagram](../figures/slide_02_binary_classification.svg) as the dominant visual. The left-to-right flow suits a 16:9 slide.
+- Use lowercase x for one session and uppercase X for the feature matrix in later slides.
 - Keep the actual Revenue target visually separate from the model's input and predicted classes. Do not add another arrow suggesting that Revenue is an input.
 - Use consistent navy, slate-blue and muted green colors, matching Slide 01. Use readable labels and a single conceptual diagram rather than additional charts.
 - No separate duplicate target caption is necessary: the diagram already contains the label and its meaning.
