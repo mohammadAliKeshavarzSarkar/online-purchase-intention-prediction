@@ -2,7 +2,7 @@
 
 **Status:** Consolidated rehearsal draft from Slides 01–05.  
 **Scope:** Introduction only; the remaining project presentation will follow in subsequent phases.  
-**Estimated length:** 655 spoken words, approximately 5–6 minutes at 120–140 words per minute, before extended pauses or questions. Confirm by rehearsal; the final presentation duration has not been specified.
+**Estimated length:** 625 spoken words, approximately 5–6 minutes at 120–140 words per minute before extended pauses; confirm by rehearsal.
 
 This document consolidates the individual slide scripts in delivery order. Headings are slide cues, not spoken text. The preceding master narrative remains available in Git history.
 
@@ -34,51 +34,50 @@ Beyond prediction, I want to investigate which features are useful and how relia
 
 ## Slide 03 — Research Motivation and Objectives
 
-A high accuracy score does not necessarily mean that a model is useful. That is why I organized my research around three objectives.
+My research is organized around three objectives.
 
-First, I want to understand the data by examining how browsing behavior and visitor characteristics are associated with purchase outcomes.
+First, I want to understand the data. I have examined how visitor characteristics and browsing behavior differ between purchasing and non-purchasing sessions.
 
-Second, I want to investigate feature relevance. My goal is to determine whether a smaller feature set can maintain or improve predictive performance, while checking whether any features contain information that would not be available at prediction time.
+Second, I want to investigate the features themselves. Feature selection means retaining a subset of the available inputs. I want to test whether fewer features can preserve or improve predictive performance. I also need to check whether those features would genuinely be available when a prediction is made.
 
-Third, I want to evaluate the models reliably. Because purchases are the minority class, I plan to compare classifiers using consistent validation conditions and metrics such as precision, recall and F1-score, alongside accuracy.
+Third, I want to evaluate the classifiers under consistent conditions. A useful model must generalize beyond its training data and identify purchasing sessions, not simply achieve high overall accuracy.
 
-These objectives guide both the analysis I have completed and the experiments I plan to conduct.
-
-To establish a scientific foundation for these decisions, I selected three academic articles.
+These objectives are informed by the machine learning literature.
 
 ## Slide 04 — Scientific Literature
 
-I selected three publications to guide different aspects of my research.
+I have selected three publications, each serving a different purpose in this research.
 
-The first is Pedro Domingos's 2012 article, which I have already studied. Its discussion of generalization, feature engineering and overfitting helps me understand why a reliable methodology matters more than simply choosing a powerful algorithm.
+The first is Pedro Domingos's 2012 article, which I have already studied. One of its central lessons is that learning a model is not enough: we must evaluate whether it generalizes to new data. That principle also guides my approach to features and overfitting.
 
-The second is a 2026 study by Zhen and colleagues. They investigate feature selection and compare several classifiers, proposing an ensemble that combines TabNet with K-nearest neighbors. This is particularly relevant to my planned feature-selection experiments.
+The second is a 2026 study by Zhen and colleagues. They examine feature selection and classifier performance, and propose an ensemble combining TabNet with K-nearest neighbors. I selected it because of its relevance to my planned model comparisons.
 
-The third, by Wang and colleagues, explores how advanced feature representations can improve classification on imbalanced data. Its evaluation provides useful reference points for assessing minority-class prediction.
+The third, by Wang and colleagues, studies learned feature representations for imbalanced purchase prediction. It provides a different perspective on representation and evaluation.
 
-Both recent studies use the same UCI Online Shoppers dataset and appear in journals ranked Q1 by SCImago for 2025. I have selected them for detailed review, not yet reproduced their results.
+Both recent studies use the same UCI dataset as my project. Their detailed methods still need to be reviewed before I can make meaningful comparisons with my own future results.
 
-These publications help guide my experimental design. Let me now explain how I have structured the research.
+With this foundation, let me show how I have organized the research.
 
 ## Slide 05 — Research Methodology
 
-I began by validating the dataset and examining its features and class distribution. I then used exploratory analysis to investigate differences between purchasing and non-purchasing sessions.
+This roadmap separates the work I have completed from the experiments that are still planned.
 
-Next, I created a stratified training and testing split and investigated PageValues as a potential source of data leakage. I also completed one-hot encoding of six categorical features, fitting the encoder on the training data and applying it to the test data.
+I started by validating the dataset and understanding its features. I then explored shopping behavior, looking for patterns and questioning the limitations of my initial findings.
 
-This marks my current research position. No classifier has been trained yet.
+Next, I created a stratified training and testing split, investigated PageValues as a possible source of leakage, and completed one-hot encoding of six categorical features.
 
-My next steps are numerical scaling and a unified preprocessing pipeline, followed by baseline models, feature selection and comparative evaluation.
+That is my current position. The categorical transformation is complete, but the full preprocessing pipeline and classifier training are not.
 
-One methodological limitation is that my earlier exploratory analysis included the full dataset. To avoid further test-driven decisions, I will perform model selection and preprocessing within the training-validation process.
+The planned stages are numerical scaling where appropriate, baseline model development, feature selection and comparative evaluation.
 
-Let me now introduce the dataset and its characteristics.
+Earlier exploration involved the full dataset, so the later evaluation has a limitation that I will explain in more detail.
 
+To understand these decisions, we need to start with the dataset itself.
 
 ## Preparation notes
 
 - Purchase intention is operationalized as the recorded purchase outcome, not psychological intent or a monetary amount.
-- The literature claims in Slide 04 are carried over from its existing reviewed script; this consolidation does not constitute an additional external source review. Detailed methodological review and reproduction of the two recent papers remain pending. Q1 refers to the documented SCImago 2025 journal ranking, not JCR.
+- Deep speech review of Slides 03–05 completed. The publication records, Springer abstract and dataset declaration, and Wang accessible article text were checked on 2026-11-30. Detailed methodological review and reproduction of the two recent papers remain pending; ranking and benchmark figures were not newly audited. The spoken script emphasizes methodological relevance rather than journal quartile or scores.
 - The project has completed the categorical encoding experiment; numerical scaling and the unified pipeline are next. No classifier has been trained.
 - The initial exploration used all rows, including the eventual test partition. Further selection and tuning should remain within the training data.
 - If a shorter total presentation is required, condense this phase after all phases have been drafted.
