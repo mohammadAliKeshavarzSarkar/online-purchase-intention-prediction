@@ -1,7 +1,7 @@
 # Slide 01 — Research Title
 
 **Phase:** 01 — Research Introduction  
-**Status:** Prepared for review  
+**Status:** Deep scientific and editorial speech review completed; ready for personal rehearsal
 **Presentation type:** Research progress report
 
 ## Visible slide content
@@ -20,22 +20,22 @@ Research progress presentation
 
 ## Speaker notes — delivery script
 
-Good morning, everyone.
+Hello, everyone.
 
-Today, I would like to present the progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
+Today, I will present the progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
 
-My research focuses on understanding online shopping behavior and investigating which features may help us predict whether a shopping session will result in a purchase.
+The central question is whether the information recorded during an online shopping session can help us predict its purchase outcome.
 
-I will walk you through my dataset exploration, the patterns I discovered, and the decisions I made while preparing the data for machine learning.
+At this stage, my work focuses on understanding the data and establishing a reliable approach to modeling.
 
-**Transition to Slide 02:** First, let me explain the problem behind this research.
+**Transition to Slide 02:** Let me begin by defining exactly what we want to predict.
 
 ### Delivery cues (not spoken)
 
 - Briefly pause after the title.
 - Refer to the illustration when introducing shopping behavior and features; leave detailed feature definitions for later slides.
 - Emphasize the research process and the reasoning behind decisions, rather than promising predictive results.
-- Speak at a comfortable pace; estimated duration is 40–50 seconds, including the transition. Confirm by rehearsal.
+- Estimated delivery: 40–55 seconds including the transition and a pause after the title; confirm by personal rehearsal.
 - If asked about current progress: exploratory analysis and categorical encoding are completed; numerical scaling, model training, feature selection experiments and evaluation remain pending.
 
 ## Visual instructions
@@ -48,6 +48,11 @@ I will walk you through my dataset exploration, the patterns I discovered, and t
 - The illustration depicts a generic online shop and example behavioral feature categories; it is project-authored, not a screenshot of the source website or an actual experiment.
 - No numerical chart or trained-model architecture is necessary on the title slide.
 - Do not present the project as a completed predictive system.
+
+## Final deep speech review
+
+- The opening identifies the work as a progress report, states the research question and current scope, and hands off to the formal problem definition. Used a time-neutral greeting because the presentation time is unconfirmed.
+- Checked against the project scope and existing conceptual SVG labels; reviewed continuity with the neighboring slide. No data, code or figures changed. Actual delivery and projection remain untested.
 
 ## Source references
 
