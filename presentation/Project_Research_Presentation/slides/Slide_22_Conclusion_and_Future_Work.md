@@ -9,7 +9,7 @@ The current implementation ends at categorical encoding. Numerical scaling, Week
 
 1. Define the intended prediction time and audit the provenance and availability of all inputs, especially PageValues. Session aggregates may not be available early in a session.
 2. Integrate encoding, appropriate numerical scaling and Weekend. Fit all learned preprocessing inside each training validation fold.
-3. Establish a majority-class baseline and compare candidate classifiers using matched stratified training folds. Select models and thresholds without test-driven decisions.
+3. Establish a majority-class baseline and compare candidate classifiers and feature subsets using matched stratified training folds. Fit feature selection within each training fold. Select models, feature subsets and thresholds without test-driven decisions.
 4. Compare configurations with and without PageValues using matched validation protocols. A performance difference indicates sensitivity, not proof of leakage. Report accuracy, positive-class precision, recall and F1; optional ROC-AUC and precision-recall summaries should be defined before evaluation.
 5. Evaluate the selected configuration on the reserved test partition. Earlier full-dataset exploration included eventual test rows; this is not a pristine independent test. Seek fresh independent data for stronger confirmation if available.
 
@@ -27,9 +27,9 @@ First, I will define when the prediction should be made and verify which feature
 
 Second, I will complete the preprocessing pipeline, including numerical scaling where appropriate.
 
-Third, I will train and compare classifiers against a majority-class baseline, using cross-validation within the training set.
+Third, I will establish a majority-class baseline and compare classifiers and feature subsets using cross-validation within the training set.
 
-Finally, I will assess performance using accuracy, precision, recall and F1, including the PageValues comparison during validation. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
+Finally, I will assess performance using accuracy, precision, recall and F1. This includes testing whether feature selection can reduce the number of inputs without sacrificing performance, as well as the planned PageValues comparison. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
 
 The main lesson from this research is that reliable prediction requires more than choosing a powerful algorithm. It requires understanding the data, questioning the features, and evaluating the model under appropriate conditions.
 
@@ -63,6 +63,10 @@ Scientific review: checked current implementation, Lesson 13, Slides 09, 18 and 
 
 - Aligned the delivery with the four visible roadmap stages, specified the majority-class baseline and retained the earlier test exposure limitation. Ended with a research-specific methodological message instead of repeating Slide 21's current-progress disclaimer. The with/without comparison is governed by Slide 18's matched training-fold protocol; the test partition is reserved for final evaluation, not configuration selection.
 - Checked continuity with the preceding slide and the original SVG source. No empirical results, figure assets or implementation files changed. Personal rehearsal and projection remain pending.
+
+### Whole-presentation speech review
+
+- Whole-presentation read-through: explicitly restored formal feature-selection experiments as a proposed research objective, beyond the PageValues sensitivity analysis. Kept the same four-stage roadmap and training-only validation boundary; no new experiment or performance claim.
 
 ## Source references
 
