@@ -2,7 +2,7 @@
 
 Consolidated from the six reviewed phase speeches. Slide headings are cues, not spoken text. Personal rehearsal and projection checks remain pending. Full presentation duration is unspecified.
 
-Estimated spoken words: 2490. At 120–140 words/minute, approximately 18–21 minutes before extended pauses and questions. Allow additional time for figures.
+Estimated spoken words: 2602. At 120–140 words/minute, approximately 19–22 minutes before extended pauses and questions. Allow additional time for figures.
 
 ## Slide 01 — Research Title
 
@@ -156,51 +156,65 @@ To see more than the average, I examined how widely the observations were spread
 
 ## Slide 13 — Percentiles and Interquartile Range (IQR)
 
-This figure summarizes four percentiles for each group. The shaded box runs from the twenty-fifth to the seventy-fifth percentile. The line inside marks the median, and the separate dot marks the ninety-fifth percentile.
+To understand the spread of product-page visits, I calculated four percentiles for each outcome group.
 
-Notice that purchasing sessions have higher values at all four reported percentiles. For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions. The box is also wider: the interquartile range, or IQR, is 42 visits for purchasing sessions and 29 for non-purchasing sessions.
+The shaded box represents the middle half of the distribution, from the first to the third quartile. The line inside marks the median. The separate dot marks the ninety-fifth percentile, not an individual outlier.
 
-This tells us that the central part of the purchase distribution is more spread out in page-count units.
+Purchasing sessions have higher values at all four reported percentiles. For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions.
 
-To examine the overall shape, I created histograms for both groups.
+The width of each box is the interquartile range, or IQR. It is calculated by subtracting the first quartile from the third. Here, it is 42 visits for purchasing sessions and 29 for non-purchasing sessions. So the middle half of the purchase group spans a wider range of page counts.
+
+These summaries are useful, but they do not show the full distribution.
 
 ## Slide 14 — Product-Page Visits: Original Histogram
 
-The left histogram shows non-purchasing sessions, and the right shows purchasing sessions. Both have a concentration of observations at lower page counts and long right tails. This is consistent with the differences between the means and medians.
+To see the shape of the distributions, I plotted these two histograms using the original session counts.
 
-But I noticed a problem with comparing the two panels. There are 10,422 non-purchasing sessions and only 1,908 purchasing sessions. Also, the two histograms use different bin widths, even though each contains forty bins.
+The left panel represents non-purchasing sessions, and the right represents purchasing sessions. Both distributions are right-skewed. Most sessions have relatively low page counts, but a smaller number extend far to the right. This helps explain why the means are higher than the medians.
 
-I therefore needed a common set of intervals and a comparable frequency scale.
+There is a problem, however, if we compare the bar heights directly. The non-purchase group contains many more sessions. Also, although each histogram has forty bins, the bins cover different ranges and therefore have different widths.
+
+To make the comparison more meaningful, I needed to use the same intervals and account for the unequal group sizes.
 
 ## Slide 15 — Product-Page Visits: Normalized Histogram
 
-In this revised histogram, both groups use the same ten-visit intervals. Each bar shows the percentage of its own outcome group that falls within that interval.
+I addressed both problems by using shared ten-visit intervals and expressing the frequencies as percentages within each group.
 
-Low page counts are more common among non-purchasing sessions, while purchasing sessions have higher percentages in several moderate and higher intervals. But there is substantial overlap, so this feature alone does not perfectly separate the outcomes.
+This means that a bar represents the proportion of sessions in its own outcome group, not the probability of purchasing.
 
-Notice that the displayed range ends at 210 visits. Higher counts are not shown, but they remain in the dataset and in the percentage denominators.
+The blue bars are for non-purchasing sessions, and the orange bars are for purchasing sessions. Low page counts are more common in the non-purchase group, while the purchase group has higher percentages in several intervals, including around twenty to forty visits.
 
-These exploratory findings help identify features worth investigating, but they do not establish predictive performance. I then created a stratified train-test split to structure the subsequent evaluation. However, I had already explored the full dataset, and that remains a limitation.
+There is still substantial overlap between the distributions. These patterns motivate further investigation, but they do not tell us how accurately a model can predict purchases.
+
+The plot ends at 210 visits. Larger counts remain in the dataset and in the percentage denominators.
+
+To evaluate a future model, I then introduced a training and testing split.
 
 ## Slide 16 — Training and Testing Split
 
-I reserved eighty percent of the sessions for training and twenty percent for testing. That gives us 9,864 training sessions and 2,466 test sessions.
+I divided the dataset into eighty percent for training and twenty percent for testing. As the figure shows, that gives us 9,864 training sessions and 2,466 test sessions.
 
-Notice that the purchase proportion is about 15.5 percent in both sets. This is the purpose of stratification: it preserves the class proportions rather than balancing the classes.
+I used stratification because purchases represent only about 15.5 percent of the observations. Notice that this proportion is almost identical in both sets. Stratification preserves the class distribution; it does not balance the classes.
 
-I will use the training set to fit preprocessing and validate models, reserving the test set for final evaluation. As mentioned earlier, the full dataset has already been explored, which limits the independence of that evaluation.
+During model development, I will fit preprocessing and validate models using the training data, with learned transformations fitted separately inside each training fold. The test set is reserved for final evaluation.
 
-A split alone cannot prevent leakage. I also needed to investigate what individual features represent, especially PageValues.
+However, I had already explored the full dataset, including these test observations. This limits the independence of that evaluation.
+
+A split alone is not enough. We must also ask whether each feature would be available when making a prediction.
 
 ## Slide 17 — Understanding PageValues
 
-Page Value is a web analytics metric that assigns monetary value to pages associated with conversions. It is not the amount spent by an individual visitor.
+One feature that deserves particular attention is PageValues.
 
-Consider this hypothetical example. Three sessions view the same product page. Two end in purchases of one hundred dollars each after viewing the page, and the third ends without a purchase. With two hundred dollars in attributed revenue, three eligible unique pageviews and no additional goal value, the Page Value is about sixty-seven dollars.
+In legacy web analytics, Page Value describes the monetary value attributed to a page based on conversions associated with it. It is not the amount an individual visitor spends.
 
-This illustrates the concept, but we do not know the dataset's exact calculation.
+Consider this hypothetical example. Three sessions view the same product page. Two lead to purchases of one hundred dollars each after viewing the page, and one ends without a purchase.
 
-Could the recorded feature contain information from the purchase we want to predict?
+Assuming those three eligible unique pageviews and no additional goal value, we divide the two hundred dollars of attributed revenue by three. The Page Value is approximately sixty-seven dollars per unique pageview.
+
+This explains the concept, not the exact calculation used in our dataset.
+
+Could the recorded PageValues feature contain information from the purchase we want to predict?
 
 ## Slide 18 — Potential Data Leakage
 
@@ -281,6 +295,6 @@ Thank you for your attention. I welcome your questions.
 
 ## Review boundaries
 
-Final five-slide speech review completed for Slides 18–22; updated individual scripts and Phases 04–06 speeches synchronized. The first 17 slide scripts were preserved in this pass.
+Deep speech reviews completed for Slides 13–22. Updated individual scripts and Phases 03–06 speeches are synchronized. Slides 01–12 remain preserved for the next deep review batch.
 
 No new experiments or performance claims. Prior full-dataset exploration limits test independence; PageValues leakage remains unproven. Numerical scaling, unified preprocessing and classifier training remain pending in the reviewed scripts. Full slide-level source and visual audit remains outstanding.
