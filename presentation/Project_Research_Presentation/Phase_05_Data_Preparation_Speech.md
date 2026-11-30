@@ -2,29 +2,35 @@
 
 **Status:** Reviewed and synchronized; ready for personal rehearsal. Projection pending.
 
-**Spoken words:** 216. Estimated delivery: 2–3 minutes including pauses.
+**Spoken words:** 222. Estimated delivery: 2–3 minutes including pauses.
 
 ## Slide 19 — Categorical Encoding
 
-Some of our inputs, such as browser identifiers, are stored as numbers but represent categories rather than quantities. To represent these categories without introducing an artificial ranking, I used one-hot encoding.
+Not every number in the dataset represents a quantity. For example, browser code four is not twice browser code two. Treating these codes as measurements could introduce an artificial ordering.
 
-Consider this illustrative example. A new visitor is represented by one in the New column and zero in the other two. A returning visitor activates a different column. Each indicator describes category membership, not whether a purchase occurred.
+I used one-hot encoding to represent six categorical features.
 
-I learned the category mapping from the training set and applied it unchanged to the test set. If an unseen category appears, its corresponding block contains only zeros.
+Look at the VisitorType example. A new visitor has a one in the New column and zeros in the Other and Returning columns. A returning visitor activates the Returning column instead. These indicators describe category membership, not purchase outcome.
 
-I applied this method to six categorical features. Let us look at the actual transformation results.
+I fitted the encoder on the training data and applied the same mapping to the test data. An unseen category would produce zeros in its own block, rather than changing the learned columns.
+
+The resulting dimensions are shown on the next slide.
 
 ## Slide 20 — Transformation Results
 
-The transformation matched our expected dimensions. Six categorical inputs became sixty-three indicator columns, while the number of sessions stayed unchanged: 9,864 for training and 2,466 for testing.
+Here are the actual results of the transformation.
 
-These are the actual encoded blocks, not the complete model inputs. The next step is to combine them with ten numerical features and one Weekend indicator. If we retain all original inputs, we expect seventy-four columns in total.
+The six categorical features expanded into sixty-three indicator columns, exactly as expected from the categories observed in the training set. Both partitions kept the same number of sessions, and both now have the same sixty-three encoded columns.
 
-That combined representation is still planned. Numerical scaling and classifier training also remain pending, so these results demonstrate successful encoding, not predictive performance.
+The lower part of the figure shows the planned combined representation. By adding ten numerical features and one binary Weekend indicator, I expect seventy-four columns if all original features are retained.
 
-With that distinction in mind, let me summarize what we have achieved and what remains.
+That complete matrix has not yet been assembled. Numerical scaling and integration remain to be done.
+
+This brings us to the current stage of the research.
 
 ## Review notes
+
+- Final five-slide speech review synchronized the revised script(s) and clarified the distinct role of each slide. No experimental results or visuals changed.
 
 Both scripts distinguish illustrative mapping from observed output and planned integration. Training-only fitting does not reverse earlier full-dataset exploration; PageValues leakage remains unresolved. No classifier trained. Future preprocessing must be fitted within each training fold.
 
