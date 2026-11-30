@@ -31,23 +31,27 @@ Semantic types and preprocessing implications
 
 ## Speaker notes — delivery script
 
-The seventeen input features fall into three groups in my preprocessing approach.
+I organized the seventeen original inputs into three groups according to their meaning.
 
-Ten are numerical, including page counts, browsing durations and web analytics measures. Six are categorical, describing characteristics such as visitor type, browser and traffic source. Weekend is a binary indicator.
+The first group contains ten numerical features, such as page counts, browsing durations and web analytics measures.
 
-The important distinction is between a feature's meaning and its storage type. For example, browser code four does not represent twice the quantity of browser code two.
+The second contains six categorical features, including visitor type, month and browser. Although some category labels are stored as integers, their numerical distances do not necessarily represent meaningful differences.
 
-These differences guide preprocessing: categorical labels need an appropriate representation, while numerical scaling depends on the model. Revenue remains separate as the purchase outcome.
+The final input is Weekend, which is already a binary indicator.
 
-**Transition to Slide 08:** Now that we understand the inputs, let us examine the distribution of the target.
+This distinction guides my preprocessing approach. Categorical features need an appropriate numerical representation, while the need for scaling numerical features depends on the classifier.
+
+Revenue remains separate because it is the outcome we want to predict.
+
+**Transition to Slide 08:** After understanding the inputs, I examined how frequently each target class occurs.
 
 ### Delivery cues (not spoken)
 
 - Point to each of the three input groups in order.
-- Emphasize that the browser codes are illustrative labels, not measured quantities.
+- Explain that integer storage does not imply meaningful numerical distance; reserve the worked browser-code example for Slide 19.
 - Point to the separate target band when mentioning Revenue.
 - Avoid reading all 17 feature names aloud; retain them for questions.
-- Estimated speaking time: 50–65 seconds, including pauses. Confirm through personal rehearsal.
+- Estimated delivery: 50–70 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions (preparation only)
 
@@ -73,6 +77,11 @@ These differences guide preprocessing: categorical labels need an appropriate re
 - Refined the script to describe the grouping as a preprocessing choice and avoid implying that every numerical feature requires scaling.
 - Checked SVG source labels and relative figure reference; the diagram represents original feature groups, not transformed dimensions. No projected rendering or personal rehearsal was performed.
 - Checked the transition from Slide 06 and forward to Slide 08. No new experimental results are claimed.
+
+### Final deep speech review (Slides 03–07)
+
+- Made the three semantic groups easy to explain in the order of the visual. Preserved the actual 10/6/1 grouping and model-dependent scaling. Reserved the browser-code four-versus-two example for the already-reviewed Slide 19, avoiding repeated teaching material.
+- Checked the speech against the documented project sources and original SVG labels, and reviewed its transition to adjacent slides. No research data, implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
