@@ -21,23 +21,25 @@ The current implementation ends at categorical encoding. Numerical scaling, Week
 
 ## Speaker notes — delivery script
 
-The next stage of my research is to move from understanding the dataset to developing and evaluating predictive models.
+My next steps follow four stages.
 
-First, I will establish which features are available at the intended prediction time, especially PageValues. Then I will complete preprocessing and compare classifiers against a simple baseline using training-only validation.
+First, I will define when the prediction should be made and verify which features are available at that point.
 
-Because the dataset is imbalanced, I will report precision, recall and F1 alongside accuracy. Comparing models with and without PageValues will help assess its predictive contribution, but cannot by itself establish leakage.
+Second, I will complete the preprocessing pipeline, including numerical scaling where appropriate.
 
-I will reserve the test partition for final evaluation, while acknowledging that earlier exploration included those observations.
+Third, I will train and compare classifiers against a majority-class baseline, using cross-validation within the training set.
 
-In conclusion, this research has established a foundation for purchase prediction, not yet a validated predictor.
+Finally, I will evaluate their performance using accuracy, precision, recall and F1, and examine the effect of including or excluding PageValues. The final test evaluation must also acknowledge the earlier exploration of those observations.
+
+The main lesson from this research is that reliable prediction requires more than choosing a powerful algorithm. It requires understanding the data, questioning the features, and evaluating the model under appropriate conditions.
 
 Thank you for your attention. I welcome your questions.
 
 ### Delivery cues
 
 - Follow the four numbered stages; emphasize future tense.
-- Pause after the leakage caveat and before the closing sentence.
-- Estimated delivery: 75–95 seconds including pauses. Personal rehearsal pending.
+- Pause before the final methodological message and deliver the thank-you without rushing.
+- Estimated delivery: 65–85 seconds including pauses; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -56,6 +58,11 @@ Four equal sequential cards denote planned activities, not measured quantities. 
 ## Review record
 
 Scientific review: checked current implementation, Lesson 13, Slides 09, 18 and 21. No new results or external literature claims. Editorial refinement: made prediction-time availability apply to all features, aligned metrics with Slide 09, added explicit prior test exposure to spoken closing, and clarified training-only validation. Read through the Slide 21 handoff and closing; checked SVG text and coordinates against its viewBox. Personal rehearsal and projection inspection remain pending. No roadmap or implementation changes.
+
+### Final five-slide speech review
+
+- Aligned the delivery with the four visible roadmap stages, specified the majority-class baseline and retained the earlier test exposure limitation. Ended with a research-specific methodological message instead of repeating Slide 21's current-progress disclaimer. The with/without comparison is governed by Slide 18's matched training-fold protocol; the test partition is reserved for final evaluation, not configuration selection.
+- Checked continuity with the preceding slide and the original SVG source. No empirical results, figure assets or implementation files changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
