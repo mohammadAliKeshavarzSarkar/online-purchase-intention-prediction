@@ -1,7 +1,7 @@
 # Phase 02 — Understanding the Dataset: Master Speech
 
 **Status:** Consolidated reviewed scripts, ready for personal rehearsal.
-**Estimated length:** 432 words; approximately 3.5–4.5 minutes including pauses. Total presentation duration remains unspecified.
+**Estimated length:** 445 words; approximately 4–5 minutes including pauses.5–4.5 minutes including pauses. Total presentation duration remains unspecified.
 
 ## Slide 06 — Dataset Overview
 
@@ -29,29 +29,35 @@ Now that we understand the inputs, let us examine the distribution of the target
 
 ## Slide 08 — Class Imbalance
 
-The target distribution reveals an important challenge for this research: class imbalance.
+One of the first challenges I identified was the imbalance in the target variable.
 
-Of the 12,330 sessions, 10,422 ended without a purchase, while only 1,908 resulted in a purchase. This corresponds to approximately 84.5 percent and 15.5 percent, respectively.
+As the chart shows, about 84.5 percent of sessions ended without a purchase, while only 15.5 percent ended with one.
 
-Consider a rule that always predicts no purchase. On the complete dataset, its calculated accuracy would be 84.5 percent, while missing every purchasing session. Its purchase recall would be zero.
+Imagine predicting no purchase for every session. We would be correct in 10,422 out of 12,330 cases, giving us 84.5 percent accuracy. Yet we would miss all 1,908 purchasing sessions, so recall for the purchase class would be zero.
 
-These figures are calculated from the observed class counts, not from a trained model. It demonstrates why accuracy alone cannot establish effective purchase detection.
+This is a calculated reference from the class distribution, not a result from a trained classifier.
 
-To evaluate that ability, we need metrics that explicitly account for the positive class.
+A high accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
 
 ## Slide 09 — Evaluation Metrics
 
-To assess purchase detection, I will use precision, recall and F1 alongside accuracy.
+For that purpose, I will evaluate precision, recall and F1 alongside accuracy, treating purchase as the positive class.
 
-Precision asks: among sessions predicted to result in a purchase, what proportion actually purchased? Recall asks: among all actual purchasing sessions, what proportion did we identify?
+Consider the hypothetical example on this slide. A classifier correctly identifies fifteen purchases, predicts ten additional purchases that do not occur, and misses five actual purchases.
 
-Consider a fictional example with fifteen correctly identified purchases, ten false alarms and five missed purchases. Precision is sixty percent, recall is seventy-five percent, and their harmonic mean, F1, is approximately sixty-seven percent.
+Of the twenty-five sessions predicted to end in a purchase, fifteen actually purchased. That gives us sixty percent precision.
 
-These are teaching values, not measured project performance. F1 summarizes the balance between precision and recall, but does not capture every aspect of model quality.
+Of the twenty actual purchasing sessions, fifteen were identified. That gives us seventy-five percent recall.
 
-With these evaluation concepts established, let me turn to the observed browsing patterns in the dataset.
+F1 combines these two measures using their harmonic mean, giving approximately sixty-seven percent. It penalizes a low value of either measure.
+
+These numbers are illustrative, not results from my project.
+
+With the evaluation criteria established, I began exploring the actual behavior recorded in the dataset.
 
 ## Review and preparation notes
+
+Deep speech review of Slides 08–09 completed; clarified the majority-class reference, the hypothetical confusion counts and metric denominators. Scripts synchronized with the individual slides.
 
 The narrative progresses from dataset structure to feature semantics, observed imbalance and planned evaluation. The majority-class reference uses full-dataset counts; Slide 09 is a fictional example, not measured performance. Earlier exploration included the eventual test partition; PageValues leakage remains unproven. No classifier has been trained in the inspected implementation. Personal rehearsal and projected visual checks remain pending.
 
