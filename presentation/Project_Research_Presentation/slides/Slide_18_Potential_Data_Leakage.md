@@ -35,20 +35,24 @@ The PageValues analysis uses all rows, including the eventual test partition eve
 
 ## Speaker notes — delivery script
 
-I examined that question by comparing PageValues across the two outcome groups. A nonzero value appeared in about eleven percent of non-purchasing sessions, compared with eighty-one percent of purchasing sessions. The correlation with Revenue was about zero point four nine.
+To investigate this possibility, I first examined how PageValues differs between purchasing and non-purchasing sessions.
 
-These results show an association, not proof of leakage. The feature may reflect valid historical information, or it may include information from the current transaction. This analysis also used the full dataset after the split.
+As the bars show, about eleven percent of non-purchasing sessions had a value above zero, compared with eighty-one percent of purchasing sessions. The Pearson correlation with Revenue was about zero point four nine.
 
-I therefore plan to compare models with all seventeen raw features and with sixteen, excluding PageValues. Both configurations will use the same training cross-validation folds and evaluation metrics. This will measure its influence on performance, but cannot by itself establish leakage.
+The association is substantial, but it does not establish leakage. If PageValues includes information unavailable when a prediction is made, it could give the model an unfair advantage. We do not yet know exactly how the feature was constructed.
 
-**Transition to Phase 05:** That comparison is still pending. Meanwhile, I began preparing the features through categorical encoding.
+This analysis also included the test observations.
+
+I plan to compare two configurations: all seventeen original features and sixteen without PageValues, using the same training cross-validation folds and metrics. A performance difference would show the feature's contribution under that protocol, not prove leakage.
+
+**Transition to Phase 05:** Before making that comparison, I need to complete the preprocessing. I began with categorical encoding.
 
 ### Delivery cues
 
 - Point to the observed bars first; say the percentages are within each outcome group.
 - Emphasize that correlation measures association, not leakage or accuracy.
 - Pause at the two proposed configurations; explicitly state that the experiment has not been performed.
-- Estimated delivery: 65–85 seconds including pauses and transition; confirm through personal rehearsal.
+- Estimated delivery: 65–85 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -81,6 +85,11 @@ I therefore plan to compare models with all seventeen raw features and with sixt
 
 - Rechecked the analysis code: the PageValues summaries use X.copy() and the full target y after the split, not only X_train. The revised speech explicitly acknowledges this limitation. The comparison will use matched training folds and evaluation metrics, and cannot alone establish feature provenance or leakage.
 - Refined the spoken script against the documented experiments and neighboring slides to remove repeated introductions and make the methodological argument easier to deliver. Preserved the distinction between observed findings, unresolved feature construction and planned modeling. No new experiments or changes to the original visual assets. Personal rehearsal and projection remain pending.
+
+### Final five-slide speech review
+
+- Distinguished the initial association analysis from a provenance investigation; explained leakage in terms of information unavailable at prediction time. Retained the explicit full-dataset exposure, proposed comparison and limitation of the ablation.
+- Read against the preceding and following slides and original figure source. No empirical results, figure assets or implementation files changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
