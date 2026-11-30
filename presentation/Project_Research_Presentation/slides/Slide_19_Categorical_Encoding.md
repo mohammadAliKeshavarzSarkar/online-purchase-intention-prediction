@@ -19,20 +19,22 @@ The training split contains rare categories: Browser 9 and TrafficType 12 and 17
 
 ## Speaker notes — delivery script
 
-Some of our inputs, such as browser identifiers, are stored as numbers but represent categories rather than quantities. To represent these categories without introducing an artificial ranking, I used one-hot encoding.
+Not every number in the dataset represents a quantity. For example, browser code four is not twice browser code two. Treating these codes as measurements could introduce an artificial ordering.
 
-Consider this illustrative example. A new visitor is represented by one in the New column and zero in the other two. A returning visitor activates a different column. Each indicator describes category membership, not whether a purchase occurred.
+I used one-hot encoding to represent six categorical features.
 
-I learned the category mapping from the training set and applied it unchanged to the test set. If an unseen category appears, its corresponding block contains only zeros.
+Look at the VisitorType example. A new visitor has a one in the New column and zeros in the Other and Returning columns. A returning visitor activates the Returning column instead. These indicators describe category membership, not purchase outcome.
 
-**Transition to Slide 20:** I applied this method to six categorical features. Let us look at the actual transformation results.
+I fitted the encoder on the training data and applied the same mapping to the test data. An unseen category would produce zeros in its own block, rather than changing the learned columns.
+
+**Transition to Slide 20:** The resulting dimensions are shown on the next slide.
 
 ### Delivery cues
 
 - Point to one row, then contrast it with another.
 - Emphasize that the table is illustrative and zeros mean nonmembership.
 - Point to fit + transform versus transform only.
-- Estimated delivery: 60–80 seconds including pauses; personal rehearsal pending.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -54,6 +56,11 @@ Use the original editable SVG, with navy and green membership cells. The three r
 - Reopened Lesson 13 and implementation. Checked the actual New/Other/Returning column order and documented New and Returning sample rows; the diagram's Other row is illustrative, not a sampled observation. Verified fit_transform on training and transform on test, with unknown-category handling.
 - Reviewed SVG source geometry: three aligned category rows, distinct active indicators, separated training and testing steps. Rendering and projection remain pending.
 - Refined the speech to connect semantic types to encoding, clarify that indicators do not represent purchase outcomes, and distinguish training-only fitting from test transformation. Preserved the limitations and transition to measured dimensions on Slide 20. Editorial read-through completed; personal rehearsal pending. No new experiments or implementation edits.
+
+### Final five-slide speech review
+
+- Added the concrete browser-code example from Lesson 13 and made the visual explanation follow the actual column order. Distinguished the conditional unknown-category behavior from an observed event and preserved the train-only fit rule.
+- Read against the preceding and following slides and original figure source. No empirical results, figure assets or implementation files changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
