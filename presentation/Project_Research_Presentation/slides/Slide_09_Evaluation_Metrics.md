@@ -17,21 +17,25 @@ F1 is threshold-dependent and ignores TN directly; it is not universally prefera
 
 ## Speaker notes — delivery script
 
-To assess purchase detection, I will use precision, recall and F1 alongside accuracy.
+For that purpose, I will evaluate precision, recall and F1 alongside accuracy, treating purchase as the positive class.
 
-Precision asks: among sessions predicted to result in a purchase, what proportion actually purchased? Recall asks: among all actual purchasing sessions, what proportion did we identify?
+Consider the hypothetical example on this slide. A classifier correctly identifies fifteen purchases, predicts ten additional purchases that do not occur, and misses five actual purchases.
 
-Consider a fictional example with fifteen correctly identified purchases, ten false alarms and five missed purchases. Precision is sixty percent, recall is seventy-five percent, and their harmonic mean, F1, is approximately sixty-seven percent.
+Of the twenty-five sessions predicted to end in a purchase, fifteen actually purchased. That gives us sixty percent precision.
 
-These are teaching values, not measured project performance. F1 summarizes the balance between precision and recall, but does not capture every aspect of model quality.
+Of the twenty actual purchasing sessions, fifteen were identified. That gives us seventy-five percent recall.
 
-**Transition to Phase 03:** With these evaluation concepts established, let me turn to the observed browsing patterns in the dataset.
+F1 combines these two measures using their harmonic mean, giving approximately sixty-seven percent. It penalizes a low value of either measure.
+
+These numbers are illustrative, not results from my project.
+
+**Transition to Phase 03:** With the evaluation criteria established, I began exploring the actual behavior recorded in the dataset.
 
 ### Delivery cues (not spoken)
 
-- Contrast the denominators before explaining F1.
+- Point to the precision denominator (25 predicted purchases), then recall denominator (20 actual purchases), then the F1 card. Do not infer accuracy because true negatives are not specified.
 - Point to the hypothetical label; do not describe these numbers as results.
-- Estimated delivery: 55–75 seconds including pauses; confirm personally.
+- Estimated delivery: 65–85 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions (preparation only)
 
@@ -53,6 +57,11 @@ Use the three aligned metric cards; preserve the hypothetical label and distingu
 - Refined the spoken definitions to emphasize proportions and their distinct denominators.
 - Checked SVG labels and relative figure reference; no measured performance is implied.
 - Checked transition from Slide 08 and into exploratory analysis. Editorial read-through completed; personal rehearsal and projected appearance remain pending.
+
+### Final deep speech review (Slides 08–12)
+
+- Organized the hypothetical example around actual and predicted denominators; independently checked TP=15, FP=10, FN=5, precision 60%, recall 75%, F1 66.7%. The lesson's spam example is not presented as project output. TN remains unspecified; no hypothetical accuracy is implied.
+- Checked against the relevant documented lesson and SVG source, with continuity into neighboring slides. No research data, Python implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
