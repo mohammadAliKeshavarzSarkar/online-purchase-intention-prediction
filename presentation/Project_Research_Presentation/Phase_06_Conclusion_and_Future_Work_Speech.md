@@ -1,39 +1,44 @@
 # Phase 06 — Conclusion and Future Work: Master Speech
 
-Editorial consolidation of reviewed scripts; personal rehearsal and projection inspection pending.
+**Status:** Final speech review completed; ready for personal rehearsal. Projection pending.
 
-## [Slide 21 — Current Progress](slides/Slide_21_Current_Progress.md)
+**Spoken words:** 231. Estimated delivery: approximately 2–3 minutes including pauses. Headings are cues, not spoken text.
 
-At this stage, my research has established the data foundation for purchase prediction and identified several important methodological challenges.
+## Slide 21 — Current Progress
 
-The exploratory analysis revealed class imbalance and differences in visitor behavior. I also investigated PageValues, whose suitability for prediction still requires further examination.
+Looking back at the research so far, I have made progress in three areas.
 
-On the implementation side, I created a stratified training and testing split and successfully transformed six categorical features into sixty-three indicator columns.
+First, the exploratory analysis helped me understand the dataset, particularly its class imbalance and the differences in shopping behavior.
 
-However, the complete preprocessing pipeline and classifier training remain unfinished. Therefore, these achievements demonstrate research progress rather than predictive performance.
+Second, I identified a methodological concern: some features may contain information that is not available when a prediction is made.
 
-**Transition to Slide 22:** These findings and limitations define the next stage of my research.
+Third, I established an initial data preparation workflow, including stratified partitioning and categorical encoding.
 
-Estimated delivery: 50–65 seconds.
+These are the foundations of the next modeling stage. I have not yet trained a classifier, so I cannot report predictive performance.
 
-## [Slide 22 — Conclusion and Future Work](slides/Slide_22_Conclusion_and_Future_Work.md)
+The remaining work follows directly from what this investigation has revealed.
 
-The next stage of my research is to move from understanding the dataset to developing and evaluating predictive models.
+## Slide 22 — Conclusion and Future Work
 
-First, I will establish which features are available at the intended prediction time, especially PageValues. Then I will complete preprocessing and compare classifiers against a simple baseline using training-only validation.
+My next steps follow four stages.
 
-Because the dataset is imbalanced, I will report precision, recall and F1 alongside accuracy. Comparing models with and without PageValues will help assess its predictive contribution, but cannot by itself establish leakage.
+First, I will define when the prediction should be made and verify which features are available at that point.
 
-I will reserve the test partition for final evaluation, while acknowledging that earlier exploration included those observations.
+Second, I will complete the preprocessing pipeline, including numerical scaling where appropriate.
 
-In conclusion, this research has established a foundation for purchase prediction, not yet a validated predictor.
+Third, I will train and compare classifiers against a majority-class baseline, using cross-validation within the training set.
+
+Finally, I will assess performance using accuracy, precision, recall and F1, including the PageValues comparison during validation. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
+
+The main lesson from this research is that reliable prediction requires more than choosing a powerful algorithm. It requires understanding the data, questioning the features, and evaluating the model under appropriate conditions.
 
 Thank you for your attention. I welcome your questions.
 
-Estimated delivery: 75–95 seconds.
+## Review notes
 
-**Combined estimate:** 125–160 seconds (2:05–2:40), excluding questions. No fixed overall presentation duration assumed.
+Slide 21 summarizes the actual research contribution and its boundary; Slide 22 follows the four-stage roadmap and closes with a methodological takeaway. PageValues comparison and selection take place within training validation, not on the test partition. Earlier full-dataset exploration limits test independence. No classifier has been trained in the inspected implementation. No original figures or research data changed. Personal rehearsal remains pending.
 
-## Review
+## Slide references
 
-The transition connects documented progress to proposed experiments. The closing acknowledges prior full-dataset exploration and distinguishes PageValues sensitivity from proof of leakage. The inspected implementation ends at categorical encoding; no predictive performance is claimed. Scripts preserved verbatim.
+- [Slide 21 — Current Progress](slides/Slide_21_Current_Progress.md)
+- [Slide 22 — Conclusion and Future Work](slides/Slide_22_Conclusion_and_Future_Work.md)
