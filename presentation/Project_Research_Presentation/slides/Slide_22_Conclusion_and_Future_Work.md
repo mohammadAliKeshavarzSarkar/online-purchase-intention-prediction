@@ -29,7 +29,7 @@ Second, I will complete the preprocessing pipeline, including numerical scaling 
 
 Third, I will train and compare classifiers against a majority-class baseline, using cross-validation within the training set.
 
-Finally, I will evaluate their performance using accuracy, precision, recall and F1, and examine the effect of including or excluding PageValues. The final test evaluation must also acknowledge the earlier exploration of those observations.
+Finally, I will assess performance using accuracy, precision, recall and F1, including the PageValues comparison during validation. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
 
 The main lesson from this research is that reliable prediction requires more than choosing a powerful algorithm. It requires understanding the data, questioning the features, and evaluating the model under appropriate conditions.
 
