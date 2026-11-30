@@ -1,7 +1,7 @@
 # Slide 02 — Problem Definition
 
 **Phase:** 01 — Research Introduction  
-**Status:** Reviewed and ready for rehearsal  
+**Status:** Deep scientific and editorial speech review completed; ready for personal rehearsal
 **Presentation type:** Research progress report
 
 ## Full preparation notes (not displayed or read aloud)
@@ -26,17 +26,17 @@ The proposed model is not yet implemented. The dataset contains session aggregat
 
 ## Speaker notes — delivery script
 
-Each row in our dataset represents an online shopping session. It records information such as product-page visits, browsing duration and visitor type.
+In this study, each observation represents one online shopping session, rather than necessarily a unique customer.
 
-My research question is whether these features can help distinguish sessions that end in a purchase from those that do not.
+As the diagram shows, the proposed classifier receives session features such as product-page visits, browsing duration and visitor type. It predicts one of two outcomes: purchase or no purchase.
 
-As the diagram shows, the planned classifier takes session features as input and predicts one of two classes: purchase or no purchase.
+The recorded outcome is called Revenue. Despite its name, this variable indicates whether a purchase occurred, not how much money was spent. It is our target, not an input feature.
 
-The actual outcome is stored separately in the target variable, Revenue. It records whether a purchase occurred, not how much money was spent or the visitor's psychological intention.
+The known outcomes provide the labels for supervised learning. With two possible classes, this is a binary classification problem.
 
-Because the training examples have known labels and there are two possible classes, this is supervised binary classification.
+The term purchase intention in the title refers to this recorded outcome. Predicting a purchase before it occurs would require checking which features are available at that time.
 
-**Transition to Slide 03:** Beyond prediction, I want to investigate which features are useful and how reliably we can evaluate the model.
+**Transition to Slide 03:** This distinction helps define the objectives of my research.
 
 ### Delivery cues (not spoken)
 
@@ -45,7 +45,7 @@ Because the training examples have known labels and there are two possible class
 - Point to the separate Revenue strip when discussing actual labels. Make clear that Revenue is not supplied to the model as an input feature.
 - Pause briefly after explaining Revenue and emphasize "supervised binary classification."
 - Keep the explanation focused on the task definition; leave the data distribution, evaluation metrics and feature-leakage experiments for their dedicated slides.
-- Estimated delivery time: 60–75 seconds including the transition and pauses; verify through rehearsal.
+- Estimated delivery: 65–85 seconds including the transition and pauses; verify through personal rehearsal.
 
 ### Possible professor questions (preparation only)
 
@@ -67,6 +67,11 @@ Because the training examples have known labels and there are two possible class
 - Use consistent navy, slate-blue and muted green colors, matching Slide 01. Use readable labels and a single conceptual diagram rather than additional charts.
 - No separate duplicate target caption is necessary: the diagram already contains the label and its meaning.
 - This is a project-authored conceptual diagram, not an implemented classifier or an experimental result.
+
+## Final deep speech review
+
+- Aligned the description with the conceptual input/model/output diagram; distinguished the observed target from the predicted class, session from customer, and purchase outcome from direct intent. Explicitly qualified prediction timing without implying a trained model or real-time capability.
+- Checked against the project scope and existing conceptual SVG labels; reviewed continuity with the neighboring slide. No data, code or figures changed. Actual delivery and projection remain untested.
 
 ## Source references
 
