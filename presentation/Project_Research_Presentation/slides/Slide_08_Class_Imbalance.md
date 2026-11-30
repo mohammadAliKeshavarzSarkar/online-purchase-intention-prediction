@@ -27,21 +27,21 @@ Earlier exploration included the eventual test partition. The reserved test part
 
 ## Speaker notes — delivery script
 
-The target distribution reveals an important challenge for this research: class imbalance.
+One of the first challenges I identified was the imbalance in the target variable.
 
-Of the 12,330 sessions, 10,422 ended without a purchase, while only 1,908 resulted in a purchase. This corresponds to approximately 84.5 percent and 15.5 percent, respectively.
+As the chart shows, about 84.5 percent of sessions ended without a purchase, while only 15.5 percent ended with one.
 
-Consider a rule that always predicts no purchase. On the complete dataset, its calculated accuracy would be 84.5 percent, while missing every purchasing session. Its purchase recall would be zero.
+Imagine predicting no purchase for every session. We would be correct in 10,422 out of 12,330 cases, giving us 84.5 percent accuracy. Yet we would miss all 1,908 purchasing sessions, so recall for the purchase class would be zero.
 
-These figures are calculated from the observed class counts, not from a trained model. It demonstrates why accuracy alone cannot establish effective purchase detection.
+This is a calculated reference from the class distribution, not a result from a trained classifier.
 
-**Transition to Slide 09:** To evaluate that ability, we need metrics that explicitly account for the positive class.
+**Transition to Slide 09:** A high accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
 
 ### Delivery cues (not spoken)
 
 - Point to the observed distribution first, then the hypothetical rule panel.
 - Emphasize the contrast between accuracy and purchase recall.
-- Estimated delivery: 50–65 seconds including pauses; confirm by personal rehearsal.
+- Estimated delivery: 50–70 seconds including pauses and transition; confirm in personal rehearsal.
 - Do not describe the arithmetic reference as a measured test score.
 
 ### Possible professor questions (preparation only)
@@ -67,6 +67,11 @@ These figures are calculated from the observed class counts, not from a trained 
 - Refined the speech to explicitly name purchase recall and distinguish the arithmetic reference from model evaluation.
 - Confirmed continuity with Slide 07 and transition to Slide 09. Editorial read-through completed; personal rehearsal and projected visual inspection remain pending.
 - No new experiments or implementation changes.
+
+### Final deep speech review (Slides 08–12)
+
+- Used the observed counts to explain the always-no-purchase arithmetic and zero purchase recall. Kept the distinction between a full-dataset calculated reference and a future evaluated baseline. Avoided implying that imbalance automatically requires resampling.
+- Checked against the relevant documented lesson and SVG source, with continuity into neighboring slides. No research data, Python implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
