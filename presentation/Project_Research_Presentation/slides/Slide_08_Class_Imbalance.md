@@ -35,7 +35,7 @@ Imagine predicting no purchase for every session. We would be correct in 10,422 
 
 This is a calculated reference from the class distribution, not a result from a trained classifier.
 
-**Transition to Slide 09:** A high accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
+**Transition to Slide 09:** High accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
 
 ### Delivery cues (not spoken)
 
@@ -72,6 +72,10 @@ This is a calculated reference from the class distribution, not a result from a 
 
 - Used the observed counts to explain the always-no-purchase arithmetic and zero purchase recall. Kept the distinction between a full-dataset calculated reference and a future evaluated baseline. Avoided implying that imbalance automatically requires resampling.
 - Checked against the relevant documented lesson and SVG source, with continuity into neighboring slides. No research data, Python implementation or figure assets changed. Personal rehearsal and projection remain pending.
+
+### Whole-presentation speech review
+
+- Whole-presentation read-through: removed the unnecessary article in the transition.
 
 ## Source references
 
