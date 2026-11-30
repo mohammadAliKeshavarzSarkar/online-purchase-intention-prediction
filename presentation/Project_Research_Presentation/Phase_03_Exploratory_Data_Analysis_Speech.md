@@ -2,41 +2,49 @@
 
 **Status:** Final phase-level scientific and editorial review completed; ready for personal rehearsal. Original PNG display checks for Slides 14–15 remain pending.
 
-**Spoken word count:** 658. Estimated delivery: approximately 6–8 minutes including brief pauses and figure-pointing; total presentation time remains unspecified. Headings are delivery cues, not spoken words.
+**Spoken word count:** 782. Estimated delivery: approximately 6–8 minutes including brief pauses and figure-pointing; total presentation time remains unspecified. Headings are delivery cues, not spoken words.
 
 ## Slide 10 — Visitor Behavior
 
-I started with a question: are returning-visitor sessions more likely to end in a purchase?
+My first question was whether sessions from returning visitors were more likely to end in a purchase than sessions from new visitors.
 
-To compare the groups fairly, I calculated the percentage of sessions that resulted in a purchase.
+To investigate this, I divided the number of purchasing sessions in each visitor group by the total number of sessions in that group.
 
-The new-visitor group had a purchase rate of 24.9 percent, compared with 13.9 percent for returning visitors. Yet returning visitors accounted for more purchases in total because their group was much larger.
+The result was interesting. New-visitor sessions had a purchase rate of 24.9 percent, compared with 13.9 percent for returning visitors.
 
-The Other category contains only 85 sessions, so its rate needs particular caution.
+Yet returning visitors contributed 1,470 purchasing sessions, compared with 422 for new visitors. Their group was much larger, which explains why the higher count and the lower rate can coexist.
 
-Would this difference remain if I compared the groups within the same month?
+The Other category contains only 85 sessions, so I interpret its rate cautiously.
+
+Would the same pattern remain if I compared new and returning visitors within each month?
 
 ## Slide 11 — Monthly Purchase Patterns
 
-To explore that question, I calculated the purchase rates separately for each month.
+I grouped the sessions by both month and visitor type, and calculated a separate purchase rate for each group.
 
-New-visitor sessions had higher rates in nine of the ten months represented in the dataset. Look at May and October: the gap is much wider in May, so the difference is not constant.
+New-visitor sessions had a higher observed purchase rate in nine of the ten months represented in the dataset.
 
-February is the exception, but there was only one new-visitor session in that month. Its zero percent rate provides very limited evidence.
+The size of the difference varied. In May, the rates were about 27.6 percent for new visitors and 9.1 percent for returning visitors. In October, they were much closer: 22.6 and 20.5 percent.
 
-The pattern is not confined to one month, but this comparison cannot establish causality.
+February was the exception. However, there was only one new-visitor session that month, and it did not end in a purchase. A zero percent rate based on one session is very limited evidence.
 
-I then turned to another behavioral feature: the number of product-page visits.
+The overall pattern is therefore visible across most represented months, but other factors could still explain the difference.
+
+I then examined another behavioral feature: the number of product-page visits.
 
 ## Slide 12 — Descriptive Statistics: Mean, Median and Outliers
 
-Purchasing sessions averaged about 48 product-page visits, compared with 29 for non-purchasing sessions. The median also differed: 29 versus 16 visits.
+I wanted to know whether the number of product-page visits differs between purchasing and non-purchasing sessions.
 
-What interested me was that the largest observed count, 705, actually belonged to a non-purchasing session.
+The mean was about 48 visits for purchasing sessions, compared with 29 for non-purchasing sessions. However, the mean can be influenced by unusually large values.
 
-In both groups, the mean is higher than the median. This suggests possible right skew, because large values can influence the mean. But an unusually high value is not automatically a data error.
+So I also examined the median, which is less sensitive to extremes. The medians were 29 and 16 visits, respectively. Both measures show higher central values in purchasing sessions.
 
-To see more than the average, I examined how widely the observations were spread.
+Interestingly, the largest individual count was 705 visits in a non-purchasing session, despite that group's lower mean.
+
+In both groups, the mean exceeds the median. This is consistent with possible right skew, but it does not prove the shape of the distribution. Nor does an unusually high count automatically indicate an error.
+
+To understand the distribution more fully, I needed to look beyond its central values.
 
 ## Slide 13 — Percentiles and Interquartile Range (IQR)
 
@@ -75,6 +83,8 @@ The plot ends at 210 visits. Larger counts remain in the dataset and in the perc
 To evaluate a future model, I then introduced a training and testing split.
 
 ## Review and rehearsal notes
+
+- Deep speech review of Slides 10–12 completed: clarified conditional purchase rates, month-specific denominators and central tendency versus extremes. All six Phase 03 scripts have now received the deep review.
 
 - Deep speech review of Slides 13–17 synchronized the revised sections; preserved all other slide scripts. Original PNG visual display checks and personal rehearsal remain pending.
 
