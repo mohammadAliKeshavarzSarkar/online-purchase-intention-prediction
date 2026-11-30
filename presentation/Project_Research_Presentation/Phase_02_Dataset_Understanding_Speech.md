@@ -1,7 +1,7 @@
 # Phase 02 — Understanding the Dataset: Master Speech
 
 **Status:** Consolidated reviewed scripts, ready for personal rehearsal.
-**Estimated length:** 470 words; approximately 4–5 minutes including pauses. Total presentation duration remains unspecified.
+**Estimated length:** 472 words; approximately 4–5 minutes including pauses. Total presentation duration remains unspecified.
 
 ## Slide 06 — Dataset Overview
 
@@ -43,7 +43,7 @@ Imagine predicting no purchase for every session. We would be correct in 10,422 
 
 This is a calculated reference from the class distribution, not a result from a trained classifier.
 
-A high accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
+High accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
 
 ## Slide 09 — Evaluation Metrics
 
@@ -51,7 +51,7 @@ For that purpose, I will evaluate precision, recall and F1 alongside accuracy, t
 
 Consider the hypothetical example on this slide. A classifier correctly identifies fifteen purchases, predicts ten additional purchases that do not occur, and misses five actual purchases.
 
-Of the twenty-five sessions predicted to end in a purchase, fifteen actually purchased. That gives us sixty percent precision.
+Of the twenty-five sessions predicted to end in a purchase, fifteen actually ended in a purchase. That gives us sixty percent precision.
 
 Of the twenty actual purchasing sessions, fifteen were identified. That gives us seventy-five percent recall.
 
@@ -62,6 +62,8 @@ These numbers are illustrative, not results from my project.
 With the evaluation criteria established, I began exploring the actual behavior recorded in the dataset.
 
 ## Review and preparation notes
+
+Final whole-presentation read-through included small language refinements on Slides 08–09; the numerical examples are unchanged.
 
 Deep speech review of Slides 06–07 completed: clarified feature-target separation, null-check limitations, semantic feature grouping and model-dependent scaling. All four Phase 02 scripts have now received deep review.
 
