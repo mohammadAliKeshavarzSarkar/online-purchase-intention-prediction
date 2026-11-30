@@ -45,7 +45,7 @@ Interestingly, the largest individual count was 705 visits in a non-purchasing s
 
 In both groups, the mean exceeds the median. This is consistent with possible right skew, but it does not prove the shape of the distribution. Nor does an unusually high count automatically indicate an error.
 
-**Transition to Slide 13:** I therefore examined percentiles to understand the spread beyond these central values.
+**Transition to Slide 13:** To understand the distribution more fully, I needed to look beyond its central values.
 
 ### Delivery cues
 
