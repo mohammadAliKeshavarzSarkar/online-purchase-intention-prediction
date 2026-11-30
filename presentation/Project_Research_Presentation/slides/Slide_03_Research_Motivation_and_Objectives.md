@@ -38,24 +38,22 @@ Research motivation and objectives
 
 ## Speaker notes — delivery script
 
-A high accuracy score does not necessarily mean that a model is useful. That is why I organized my research around three objectives.
+My research is organized around three objectives.
 
-First, I want to understand the data by examining how browsing behavior and visitor characteristics are associated with purchase outcomes.
+First, I want to understand the data. I have examined how visitor characteristics and browsing behavior differ between purchasing and non-purchasing sessions.
 
-Second, I want to investigate feature relevance. My goal is to determine whether a smaller feature set can maintain or improve predictive performance, while checking whether any features contain information that would not be available at prediction time.
+Second, I want to investigate the features themselves. Feature selection means retaining a subset of the available inputs. I want to test whether fewer features can preserve or improve predictive performance. I also need to check whether those features would genuinely be available when a prediction is made.
 
-Third, I want to evaluate the models reliably. Because purchases are the minority class, I plan to compare classifiers using consistent validation conditions and metrics such as precision, recall and F1-score, alongside accuracy.
+Third, I want to evaluate the classifiers under consistent conditions. A useful model must generalize beyond its training data and identify purchasing sessions, not simply achieve high overall accuracy.
 
-These objectives guide both the analysis I have completed and the experiments I plan to conduct.
-
-**Transition to Slide 04:** To establish a scientific foundation for these decisions, I selected three academic articles.
+**Transition to Slide 04:** These objectives are informed by the machine learning literature.
 
 ### Delivery cues (not spoken)
 
 - Emphasize the three headings in order: Understand, Investigate features, Evaluate.
 - Pause briefly after the opening sentence. Explain each objective in your own words while pointing to its corresponding panel.
 - Say “plan to compare” rather than implying classifiers have already been trained.
-- Estimated delivery: 65–85 seconds including the transition and pauses. Confirm during rehearsal.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions (preparation only)
 
@@ -77,6 +75,11 @@ These objectives guide both the analysis I have completed and the experiments I 
 - Use the same navy and muted slate palette as Slides 01 and 02.
 - The graphic is original, conceptual and contains no numerical research outcomes.
 - No additional charts are required here. Dataset imbalance and observed findings have dedicated slides later.
+
+### Final deep speech review (Slides 03–07)
+
+- Separated completed descriptive investigation from planned feature selection and model evaluation; defined selection as retaining inputs rather than transforming them. Avoided promising that a smaller subset improves performance. Left metric details to Slides 08–09.
+- Checked the speech against the documented project sources and original SVG labels, and reviewed its transition to adjacent slides. No research data, implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
