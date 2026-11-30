@@ -1,36 +1,36 @@
 # Phase 01 — Research Introduction: Master Speech
 
-**Status:** Consolidated rehearsal draft from Slides 01–05.  
-**Scope:** Introduction only; the remaining project presentation will follow in subsequent phases.  
-**Estimated length:** 625 spoken words, approximately 5–6 minutes at 120–140 words per minute before extended pauses; confirm by rehearsal.
+**Status:** All five individual speeches deeply reviewed and synchronized; ready for personal rehearsal.  
+**Scope:** Introduction to the research progress presentation.  
+**Estimated length:** 614 words; approximately 5–6 minutes including brief pauses. Confirm by rehearsal.
 
 This document consolidates the individual slide scripts in delivery order. Headings are slide cues, not spoken text. The preceding master narrative remains available in Git history.
 
 ## Slide 01 — Research Title
 
-Good morning, everyone.
+Hello, everyone.
 
-Today, I would like to present the progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
+Today, I will present the progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
 
-My research focuses on understanding online shopping behavior and investigating which features may help us predict whether a shopping session will result in a purchase.
+The central question is whether the information recorded during an online shopping session can help us predict its purchase outcome.
 
-I will walk you through my dataset exploration, the patterns I discovered, and the decisions I made while preparing the data for machine learning.
+At this stage, my work focuses on understanding the data and establishing a reliable approach to modeling.
 
-First, let me explain the problem behind this research.
+Let me begin by defining exactly what we want to predict.
 
 ## Slide 02 — Problem Definition
 
-Each row in our dataset represents an online shopping session. It records information such as product-page visits, browsing duration and visitor type.
+In this study, each observation represents one online shopping session, rather than necessarily a unique customer.
 
-My research question is whether these features can help distinguish sessions that end in a purchase from those that do not.
+As the diagram shows, the proposed classifier receives session features such as product-page visits, browsing duration and visitor type. It predicts one of two outcomes: purchase or no purchase.
 
-As the diagram shows, the planned classifier takes session features as input and predicts one of two classes: purchase or no purchase.
+The recorded outcome is called Revenue. Despite its name, this variable indicates whether a purchase occurred, not how much money was spent. It is our target, not an input feature.
 
-The actual outcome is stored separately in the target variable, Revenue. It records whether a purchase occurred, not how much money was spent or the visitor's psychological intention.
+The known outcomes provide the labels for supervised learning. With two possible classes, this is a binary classification problem.
 
-Because the training examples have known labels and there are two possible classes, this is supervised binary classification.
+The term purchase intention in the title refers to this recorded outcome. Predicting a purchase before it occurs would require checking which features are available at that time.
 
-Beyond prediction, I want to investigate which features are useful and how reliably we can evaluate the model.
+This distinction helps define the objectives of my research.
 
 ## Slide 03 — Research Motivation and Objectives
 
@@ -75,6 +75,8 @@ Earlier exploration involved the full dataset, so the later evaluation has a lim
 To understand these decisions, we need to start with the dataset itself.
 
 ## Preparation notes
+
+- Final review of Slides 01–02 clarified the opening, task definition, target meaning and prediction-time limitation. All five scripts have now received deep review.
 
 - Purchase intention is operationalized as the recorded purchase outcome, not psychological intent or a monetary amount.
 - Deep speech review of Slides 03–05 completed. The publication records, Springer abstract and dataset declaration, and Wang accessible article text were checked on 2026-11-30. Detailed methodological review and reproduction of the two recent papers remain pending; ranking and benchmark figures were not newly audited. The spoken script emphasizes methodological relevance rather than journal quartile or scores.
