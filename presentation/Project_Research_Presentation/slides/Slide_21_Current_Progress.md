@@ -15,21 +15,23 @@ The documented dataset contains 12,330 sessions (9,864 + 2,466) and 17 original 
 
 ## Speaker notes — delivery script
 
-At this stage, my research has established the data foundation for purchase prediction and identified several important methodological challenges.
+Looking back at the research so far, I have made progress in three areas.
 
-The exploratory analysis revealed class imbalance and differences in visitor behavior. I also investigated PageValues, whose suitability for prediction still requires further examination.
+First, the exploratory analysis helped me understand the dataset, particularly its class imbalance and the differences in shopping behavior.
 
-On the implementation side, I created a stratified training and testing split and successfully transformed six categorical features into sixty-three indicator columns.
+Second, I identified a methodological concern: some features may contain information that is not available when a prediction is made.
 
-However, the complete preprocessing pipeline and classifier training remain unfinished. Therefore, these achievements demonstrate research progress rather than predictive performance.
+Third, I established an initial data preparation workflow, including stratified partitioning and categorical encoding.
 
-**Transition to Slide 22:** These findings and limitations define the next stage of my research.
+These are the foundations of the next modeling stage. I have not yet trained a classifier, so I cannot report predictive performance.
+
+**Transition to Slide 22:** The remaining work follows directly from what this investigation has revealed.
 
 ### Delivery cues
 
-- Briefly indicate the four numerical milestones, then move from completed to remaining work.
+- Briefly gesture to the milestones, then explain the three research contributions. Do not repeat the encoded dimensions already discussed on Slide 20.
 - Emphasize “rather than predictive performance”; pause before the transition.
-- Estimated delivery: 50–65 seconds including pauses. Personal rehearsal pending.
+- Estimated delivery: 45–65 seconds including pauses; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -50,6 +52,11 @@ Use the original SVG. Green denotes completed activities, neutral denotes pendin
 - Scientific review: reopened implementation, Lesson 13, Slides 10 and 20; reconciled 9,864 + 2,466 = 12,330 and verified 17 inputs, stratification and 63 encoded indicators. Distinguished executed blocks from planned integration. No unsupported model metrics.
 - Editorial refinement: retained the interrupted draft's concise summary, removed repeated implementation detail, and made the boundary between research progress and predictive performance explicit. Checked Slide 20 transition and planned Slide 22 handoff. SVG labels and geometry checked in source; no personal rehearsal or projected visual inspection claimed.
 - No implementation or lesson edits; no roadmap changes.
+
+### Final five-slide speech review
+
+- Reframed the summary around three distinct contributions—understanding the data, identifying a methodological concern, and initial preparation—rather than repeating the dimensions already presented on Slide 20. Kept the explicit no-classifier boundary.
+- Checked continuity with the preceding slide and the original SVG source. No empirical results, figure assets or implementation files changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
