@@ -37,9 +37,9 @@ Product-page visits by purchase outcome
 
 To understand the spread of product-page visits, I calculated four percentiles for each outcome group.
 
-The shaded box represents the middle half of the distribution, from the first to the third quartile. The line inside marks the median, and the separate dot marks the ninety-fifth percentile.
+The shaded box represents the middle half of the distribution, from the first to the third quartile. The line inside marks the median. The separate dot marks the ninety-fifth percentile, not an individual outlier.
 
-For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions.
+Purchasing sessions have higher values at all four reported percentiles. For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions.
 
 The width of each box is the interquartile range, or IQR. It is calculated by subtracting the first quartile from the third. Here, it is 42 visits for purchasing sessions and 29 for non-purchasing sessions. So the middle half of the purchase group spans a wider range of page counts.
 
