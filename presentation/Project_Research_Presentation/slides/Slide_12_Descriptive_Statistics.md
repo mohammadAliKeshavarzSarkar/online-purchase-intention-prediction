@@ -35,20 +35,24 @@ Product-page visits by purchase outcome
 
 ## Speaker notes — delivery script
 
-Purchasing sessions averaged about 48 product-page visits, compared with 29 for non-purchasing sessions. The median also differed: 29 versus 16 visits.
+I wanted to know whether the number of product-page visits differs between purchasing and non-purchasing sessions.
 
-What interested me was that the largest observed count, 705, actually belonged to a non-purchasing session.
+The mean was about 48 visits for purchasing sessions, compared with 29 for non-purchasing sessions. However, the mean can be influenced by unusually large values.
 
-In both groups, the mean is higher than the median. This suggests possible right skew, because large values can influence the mean. But an unusually high value is not automatically a data error.
+So I also examined the median, which is less sensitive to extremes. The medians were 29 and 16 visits, respectively. Both measures show higher central values in purchasing sessions.
 
-**Transition to Slide 13:** To see more than the average, I examined how widely the observations were spread.
+Interestingly, the largest individual count was 705 visits in a non-purchasing session, despite that group's lower mean.
+
+In both groups, the mean exceeds the median. This is consistent with possible right skew, but it does not prove the shape of the distribution. Nor does an unusually high count automatically indicate an error.
+
+**Transition to Slide 13:** I therefore examined percentiles to understand the spread beyond these central values.
 
 ### Delivery cues
 
 - Point to the mean bars, then the medians, then the maximum counts.
 - Emphasize that the mean and median describe groups, whereas the maximum describes an extreme observation.
 - Do not describe the maxima as proven erroneous outliers.
-- Estimated delivery: 45–60 seconds including pauses and transition; confirm in personal rehearsal.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -78,6 +82,11 @@ In both groups, the mean is higher than the median. This suggests possible right
 ### Phase 03 speech continuity review
 
 - Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
+
+### Final deep speech review (Slides 08–12)
+
+- Clarified the reason for computing the median after the mean and interpreted the agreement in central values without inferring causal or predictive effects. Distinguished a maximum from a formally identified outlier and possible skew from verified distribution shape.
+- Checked against the relevant documented lesson and SVG source, with continuity into neighboring slides. No research data, Python implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
