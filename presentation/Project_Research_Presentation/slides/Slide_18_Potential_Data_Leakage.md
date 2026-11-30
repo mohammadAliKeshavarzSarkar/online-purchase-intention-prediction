@@ -43,7 +43,7 @@ The association is substantial, but it does not establish leakage. If PageValues
 
 This analysis also included the test observations.
 
-I plan to compare two configurations: all seventeen original features and sixteen without PageValues, using the same training cross-validation folds and metrics. A performance difference would show the feature's contribution under that protocol, not prove leakage.
+I plan to compare two configurations: all seventeen original features and sixteen without PageValues, using the same training cross-validation folds and metrics. A performance difference would show how sensitive the results are to this feature, not prove leakage.
 
 **Transition to Phase 05:** Before making that comparison, I need to complete the preprocessing. I began with categorical encoding.
 
