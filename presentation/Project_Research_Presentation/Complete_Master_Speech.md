@@ -1,34 +1,36 @@
 # Complete Research Presentation — Master Speech
 
-Consolidated from the six reviewed phase speeches. Slide headings are cues, not spoken text. Personal rehearsal and projection checks remain pending. Full presentation duration is unspecified.
+**Status:** Deep scientific and editorial speech review completed for all 22 slides. Ready for personal rehearsal.
 
-Estimated spoken words: 2734. At 120–140 words/minute, approximately 20–23 minutes before extended pauses and questions. Allow additional time for figures.
+Consolidated from the six reviewed phase speeches. Slide headings are cues, not spoken text. Personal rehearsal and projection checks remain pending. Required presentation duration is unspecified.
+
+Estimated word count: 2743 (whitespace-delimited text; spoken numbers and abbreviations may take longer). At 120–140 words/minute, approximately 20–23 minutes before extended pauses and questions. Allow additional time for figures.
 
 ## Slide 01 — Research Title
 
-Good morning, everyone.
+Hello, everyone.
 
-Today, I would like to present the progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
+Today, I will present the progress of my Data Mining research project, titled *Predicting Online Shopping Purchase Intention Using Machine Learning and Feature Selection*.
 
-My research focuses on understanding online shopping behavior and investigating which features may help us predict whether a shopping session will result in a purchase.
+The central question is whether the information recorded during an online shopping session can help us predict its purchase outcome.
 
-I will walk you through my dataset exploration, the patterns I discovered, and the decisions I made while preparing the data for machine learning.
+At this stage, my work focuses on understanding the data and establishing a reliable approach to modeling.
 
-First, let me explain the problem behind this research.
+Let me begin by defining exactly what we want to predict.
 
 ## Slide 02 — Problem Definition
 
-Each row in our dataset represents an online shopping session. It records information such as product-page visits, browsing duration and visitor type.
+In this study, each observation represents one online shopping session, rather than necessarily a unique customer.
 
-My research question is whether these features can help distinguish sessions that end in a purchase from those that do not.
+As the diagram shows, the proposed classifier receives session features such as product-page visits, browsing duration and visitor type. It predicts one of two outcomes: purchase or no purchase.
 
-As the diagram shows, the planned classifier takes session features as input and predicts one of two classes: purchase or no purchase.
+The recorded outcome is called Revenue. Despite its name, this variable indicates whether a purchase occurred, not how much money was spent. It is our target, not an input feature.
 
-The actual outcome is stored separately in the target variable, Revenue. It records whether a purchase occurred, not how much money was spent or the visitor's psychological intention.
+The known outcomes provide the labels for supervised learning. With two possible classes, this is a binary classification problem.
 
-Because the training examples have known labels and there are two possible classes, this is supervised binary classification.
+The term purchase intention in the title refers to this recorded outcome. Predicting a purchase before it occurs would require checking which features are available at that time.
 
-Beyond prediction, I want to investigate which features are useful and how reliably we can evaluate the model.
+This distinction helps define the objectives of my research.
 
 ## Slide 03 — Research Motivation and Objectives
 
@@ -112,7 +114,7 @@ Imagine predicting no purchase for every session. We would be correct in 10,422 
 
 This is a calculated reference from the class distribution, not a result from a trained classifier.
 
-A high accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
+High accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
 
 ## Slide 09 — Evaluation Metrics
 
@@ -120,7 +122,7 @@ For that purpose, I will evaluate precision, recall and F1 alongside accuracy, t
 
 Consider the hypothetical example on this slide. A classifier correctly identifies fifteen purchases, predicts ten additional purchases that do not occur, and misses five actual purchases.
 
-Of the twenty-five sessions predicted to end in a purchase, fifteen actually purchased. That gives us sixty percent precision.
+Of the twenty-five sessions predicted to end in a purchase, fifteen actually ended in a purchase. That gives us sixty percent precision.
 
 Of the twenty actual purchasing sessions, fifteen were identified. That gives us seventy-five percent recall.
 
@@ -294,9 +296,9 @@ First, I will define when the prediction should be made and verify which feature
 
 Second, I will complete the preprocessing pipeline, including numerical scaling where appropriate.
 
-Third, I will train and compare classifiers against a majority-class baseline, using cross-validation within the training set.
+Third, I will establish a majority-class baseline and compare classifiers and feature subsets using cross-validation within the training set.
 
-Finally, I will assess performance using accuracy, precision, recall and F1, including the PageValues comparison during validation. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
+Finally, I will assess performance using accuracy, precision, recall and F1. This includes testing whether feature selection can reduce the number of inputs without sacrificing performance, as well as the planned PageValues comparison. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
 
 The main lesson from this research is that reliable prediction requires more than choosing a powerful algorithm. It requires understanding the data, questioning the features, and evaluating the model under appropriate conditions.
 
@@ -311,8 +313,10 @@ Thank you for your attention. I welcome your questions.
 - [Phase_05_Data_Preparation_Speech.md](Phase_05_Data_Preparation_Speech.md)
 - [Phase_06_Conclusion_and_Future_Work_Speech.md](Phase_06_Conclusion_and_Future_Work_Speech.md)
 
+## Final whole-presentation speech review
+
+All 22 scripts have received detailed scientific and editorial review in the batches 18–22, 13–17, 08–12, 03–07 and 01–02. The whole-presentation read-through checked progression, terminology, transitions, repeated explanations, research status, and the link between the opening objectives and conclusion. The final refinements clarified the task definition (Slides 01–02), improved the wording of the hypothetical metric examples (Slides 08–09), and explicitly restored formal feature selection in the proposed future work (Slide 22).
+
 ## Review boundaries
 
-Deep speech reviews completed for Slides 03–22. Updated individual scripts and all six phase speeches are synchronized for the reviewed sections. Slides 01–02 remain preserved for the final deep review batch.
-
-No new experiments or performance claims. Prior full-dataset exploration limits test independence; PageValues leakage remains unproven. Numerical scaling, unified preprocessing and classifier training remain pending in the reviewed scripts. Full slide-level source and visual audit remains outstanding.
+No new experiments or performance claims. Prior full-dataset exploration limits test independence; PageValues leakage remains unproven. Numerical scaling, unified preprocessing, formal feature-selection experiments and classifier training remain pending in the reviewed implementation. The existing literature review distinguishes studied and selected papers; a full methodology and benchmark audit of the two selected 2026 papers remains pending. Original PNG display checks for Slides 14–15, full rendered visual audit, classroom projection and personal rehearsal remain outstanding. This master is the detailed delivery version, not a time-constrained speech or an assembled PowerPoint. Presentation timing must be verified aloud after the required duration is confirmed.
