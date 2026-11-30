@@ -2,7 +2,7 @@
 
 **Status:** Final phase-level scientific and editorial review completed; ready for personal rehearsal. SVG projection checks remain pending.
 
-**Spoken word count:** 341. Estimated delivery: approximately 3–4 minutes including pauses and figure-pointing; actual timing depends on rehearsal. Total presentation duration is unspecified. Headings are delivery cues, not spoken words.
+**Spoken word count:** 358. Estimated delivery: approximately 3–4 minutes including pauses and figure-pointing; actual timing depends on rehearsal. Total presentation duration is unspecified. Headings are delivery cues, not spoken words.
 
 ## Slide 16 — Training and Testing Split
 
@@ -26,15 +26,21 @@ Could the recorded feature contain information from the purchase we want to pred
 
 ## Slide 18 — Potential Data Leakage
 
-I examined that question by comparing PageValues across the two outcome groups. A nonzero value appeared in about eleven percent of non-purchasing sessions, compared with eighty-one percent of purchasing sessions. The correlation with Revenue was about zero point four nine.
+To investigate this possibility, I first examined how PageValues differs between purchasing and non-purchasing sessions.
 
-These results show an association, not proof of leakage. The feature may reflect valid historical information, or it may include information from the current transaction. This analysis also used the full dataset after the split.
+As the bars show, about eleven percent of non-purchasing sessions had a value above zero, compared with eighty-one percent of purchasing sessions. The Pearson correlation with Revenue was about zero point four nine.
 
-I therefore plan to compare models with all seventeen raw features and with sixteen, excluding PageValues. Both configurations will use the same training cross-validation folds and evaluation metrics. This will measure its influence on performance, but cannot by itself establish leakage.
+The association is substantial, but it does not establish leakage. If PageValues includes information unavailable when a prediction is made, it could give the model an unfair advantage. We do not yet know exactly how the feature was constructed.
 
-That comparison is still pending. Meanwhile, I began preparing the features through categorical encoding.
+This analysis also included the test observations.
+
+I plan to compare two configurations: all seventeen original features and sixteen without PageValues, using the same training cross-validation folds and metrics. A performance difference would show how sensitive the results are to this feature, not prove leakage.
+
+Before making that comparison, I need to complete the preprocessing. I began with categorical encoding.
 
 ## Review and rehearsal notes
+
+- Final five-slide speech review synchronized the revised script(s) and clarified the distinct role of each slide. No experimental results or visuals changed.
 
 - All three scripts were reviewed together with the preceding Phase 03 transition and synchronized directly from the individual slide files. The revised narrative distinguishes preserving the class distribution from balancing classes, connects the split to the feature-availability question, and distinguishes the observed PageValues association from the planned sensitivity analysis.
 - The observed purchase-group proportions, correlation and hypothetical example agree with the documented Lessons 11–12. The proposed comparison uses 17 versus 16 raw input features before encoding, with matched training cross-validation folds, metrics and comparable model/tuning protocols.
