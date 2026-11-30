@@ -30,20 +30,24 @@ A historical value available at prediction time could be a legitimate feature. A
 
 ## Speaker notes — delivery script
 
-Page Value is a web analytics metric that assigns monetary value to pages associated with conversions. It is not the amount spent by an individual visitor.
+One feature that deserves particular attention is PageValues.
 
-Consider this hypothetical example. Three sessions view the same product page. Two end in purchases of one hundred dollars each after viewing the page, and the third ends without a purchase. With two hundred dollars in attributed revenue, three eligible unique pageviews and no additional goal value, the Page Value is about sixty-seven dollars.
+In legacy web analytics, Page Value describes the monetary value attributed to a page based on conversions associated with it. It is not the amount an individual visitor spends.
 
-This illustrates the concept, but we do not know the dataset's exact calculation.
+Consider this hypothetical example. Three sessions view the same product page. Two lead to purchases of one hundred dollars each after viewing the page, and one ends without a purchase.
 
-**Transition to Slide 18:** Could the recorded feature contain information from the purchase we want to predict?
+Assuming those three eligible unique pageviews and no additional goal value, we divide the two hundred dollars of attributed revenue by three. The Page Value is approximately sixty-seven dollars per unique pageview.
+
+This explains the concept, not the exact calculation used in our dataset.
+
+**Transition to Slide 18:** Could the recorded PageValues feature contain information from the purchase we want to predict?
 
 ### Delivery cues
 
 - Introduce the feature's meaning, then point to each session in the illustration.
 - Say the example is hypothetical before presenting the calculation.
 - Emphasize that the illustration is not the UCI calculation.
-- Estimated delivery: 55–75 seconds including pauses and transition; confirm through personal rehearsal.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
 - Reserve measured PageValues statistics and the proposed ablation for Slide 18.
 
 ### Possible professor questions
@@ -81,6 +85,11 @@ This illustrates the concept, but we do not know the dataset's exact calculation
 ### Phase 04 final speech continuity review
 
 - Refined the spoken script against the documented experiments and neighboring slides to remove repeated introductions and make the methodological argument easier to deliver. Preserved the distinction between observed findings, unresolved feature construction and planned modeling. No new experiments or changes to the original visual assets. Personal rehearsal and projection remain pending.
+
+### Final deep speech review (Slides 13–17)
+
+- Introduced PageValues directly from the feature-availability question, specified the legacy analytics framing and the per-unique-pageview unit, and separated the assumptions and arithmetic into shorter spoken sentences. Preserved the hypothetical status and the exact UCI construction uncertainty. No new external verification was performed in this speech pass.
+- Reviewed the script against the documented lesson, implementation and neighboring slides. No research data, Python code or figure assets changed; personal rehearsal and projection remain pending.
 
 ## Source references
 
