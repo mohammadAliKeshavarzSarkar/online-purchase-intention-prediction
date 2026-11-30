@@ -2,7 +2,7 @@
 
 Consolidated from the six reviewed phase speeches. Slide headings are cues, not spoken text. Personal rehearsal and projection checks remain pending. Full presentation duration is unspecified.
 
-Estimated spoken words: 2602. At 120–140 words/minute, approximately 19–22 minutes before extended pauses and questions. Allow additional time for figures.
+Estimated spoken words: 2739. At 120–140 words/minute, approximately 20–23 minutes before extended pauses and questions. Allow additional time for figures.
 
 ## Slide 01 — Research Title
 
@@ -98,61 +98,73 @@ Now that we understand the inputs, let us examine the distribution of the target
 
 ## Slide 08 — Class Imbalance
 
-The target distribution reveals an important challenge for this research: class imbalance.
+One of the first challenges I identified was the imbalance in the target variable.
 
-Of the 12,330 sessions, 10,422 ended without a purchase, while only 1,908 resulted in a purchase. This corresponds to approximately 84.5 percent and 15.5 percent, respectively.
+As the chart shows, about 84.5 percent of sessions ended without a purchase, while only 15.5 percent ended with one.
 
-Consider a rule that always predicts no purchase. On the complete dataset, its calculated accuracy would be 84.5 percent, while missing every purchasing session. Its purchase recall would be zero.
+Imagine predicting no purchase for every session. We would be correct in 10,422 out of 12,330 cases, giving us 84.5 percent accuracy. Yet we would miss all 1,908 purchasing sessions, so recall for the purchase class would be zero.
 
-These figures are calculated from the observed class counts, not from a trained model. It demonstrates why accuracy alone cannot establish effective purchase detection.
+This is a calculated reference from the class distribution, not a result from a trained classifier.
 
-To evaluate that ability, we need metrics that explicitly account for the positive class.
+A high accuracy alone is therefore not enough. We also need to measure how well a model identifies purchasing sessions.
 
 ## Slide 09 — Evaluation Metrics
 
-To assess purchase detection, I will use precision, recall and F1 alongside accuracy.
+For that purpose, I will evaluate precision, recall and F1 alongside accuracy, treating purchase as the positive class.
 
-Precision asks: among sessions predicted to result in a purchase, what proportion actually purchased? Recall asks: among all actual purchasing sessions, what proportion did we identify?
+Consider the hypothetical example on this slide. A classifier correctly identifies fifteen purchases, predicts ten additional purchases that do not occur, and misses five actual purchases.
 
-Consider a fictional example with fifteen correctly identified purchases, ten false alarms and five missed purchases. Precision is sixty percent, recall is seventy-five percent, and their harmonic mean, F1, is approximately sixty-seven percent.
+Of the twenty-five sessions predicted to end in a purchase, fifteen actually purchased. That gives us sixty percent precision.
 
-These are teaching values, not measured project performance. F1 summarizes the balance between precision and recall, but does not capture every aspect of model quality.
+Of the twenty actual purchasing sessions, fifteen were identified. That gives us seventy-five percent recall.
 
-With these evaluation concepts established, let me turn to the observed browsing patterns in the dataset.
+F1 combines these two measures using their harmonic mean, giving approximately sixty-seven percent. It penalizes a low value of either measure.
+
+These numbers are illustrative, not results from my project.
+
+With the evaluation criteria established, I began exploring the actual behavior recorded in the dataset.
 
 ## Slide 10 — Visitor Behavior
 
-I started with a question: are returning-visitor sessions more likely to end in a purchase?
+My first question was whether sessions from returning visitors were more likely to end in a purchase than sessions from new visitors.
 
-To compare the groups fairly, I calculated the percentage of sessions that resulted in a purchase.
+To investigate this, I divided the number of purchasing sessions in each visitor group by the total number of sessions in that group.
 
-The new-visitor group had a purchase rate of 24.9 percent, compared with 13.9 percent for returning visitors. Yet returning visitors accounted for more purchases in total because their group was much larger.
+The result was interesting. New-visitor sessions had a purchase rate of 24.9 percent, compared with 13.9 percent for returning visitors.
 
-The Other category contains only 85 sessions, so its rate needs particular caution.
+Yet returning visitors contributed 1,470 purchasing sessions, compared with 422 for new visitors. Their group was much larger, which explains why the higher count and the lower rate can coexist.
 
-Would this difference remain if I compared the groups within the same month?
+The Other category contains only 85 sessions, so I interpret its rate cautiously.
+
+Would the same pattern remain if I compared new and returning visitors within each month?
 
 ## Slide 11 — Monthly Purchase Patterns
 
-To explore that question, I calculated the purchase rates separately for each month.
+I grouped the sessions by both month and visitor type, and calculated a separate purchase rate for each group.
 
-New-visitor sessions had higher rates in nine of the ten months represented in the dataset. Look at May and October: the gap is much wider in May, so the difference is not constant.
+New-visitor sessions had a higher observed purchase rate in nine of the ten months represented in the dataset.
 
-February is the exception, but there was only one new-visitor session in that month. Its zero percent rate provides very limited evidence.
+The size of the difference varied. In May, the rates were about 27.6 percent for new visitors and 9.1 percent for returning visitors. In October, they were much closer: 22.6 and 20.5 percent.
 
-The pattern is not confined to one month, but this comparison cannot establish causality.
+February was the exception. However, there was only one new-visitor session that month, and it did not end in a purchase. A zero percent rate based on one session is very limited evidence.
 
-I then turned to another behavioral feature: the number of product-page visits.
+The overall pattern is therefore visible across most represented months, but other factors could still explain the difference.
+
+I then examined another behavioral feature: the number of product-page visits.
 
 ## Slide 12 — Descriptive Statistics: Mean, Median and Outliers
 
-Purchasing sessions averaged about 48 product-page visits, compared with 29 for non-purchasing sessions. The median also differed: 29 versus 16 visits.
+I wanted to know whether the number of product-page visits differs between purchasing and non-purchasing sessions.
 
-What interested me was that the largest observed count, 705, actually belonged to a non-purchasing session.
+The mean was about 48 visits for purchasing sessions, compared with 29 for non-purchasing sessions. However, the mean can be influenced by unusually large values.
 
-In both groups, the mean is higher than the median. This suggests possible right skew, because large values can influence the mean. But an unusually high value is not automatically a data error.
+So I also examined the median, which is less sensitive to extremes. The medians were 29 and 16 visits, respectively. Both measures show higher central values in purchasing sessions.
 
-To see more than the average, I examined how widely the observations were spread.
+Interestingly, the largest individual count was 705 visits in a non-purchasing session, despite that group's lower mean.
+
+In both groups, the mean exceeds the median. This is consistent with possible right skew, but it does not prove the shape of the distribution. Nor does an unusually high count automatically indicate an error.
+
+To understand the distribution more fully, I needed to look beyond its central values.
 
 ## Slide 13 — Percentiles and Interquartile Range (IQR)
 
@@ -295,6 +307,6 @@ Thank you for your attention. I welcome your questions.
 
 ## Review boundaries
 
-Deep speech reviews completed for Slides 13–22. Updated individual scripts and Phases 03–06 speeches are synchronized. Slides 01–12 remain preserved for the next deep review batch.
+Deep speech reviews completed for Slides 08–22. Updated individual scripts and Phases 02–06 speeches are synchronized. Slides 01–07 remain preserved for the next deep review batch.
 
 No new experiments or performance claims. Prior full-dataset exploration limits test independence; PageValues leakage remains unproven. Numerical scaling, unified preprocessing and classifier training remain pending in the reviewed scripts. Full slide-level source and visual audit remains outstanding.
