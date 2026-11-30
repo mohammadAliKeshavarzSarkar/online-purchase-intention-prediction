@@ -27,7 +27,7 @@ Other has only 85 sessions; avoid overinterpreting its rate. Month, traffic sour
 
 ## Speaker notes — delivery script
 
-My first question was whether returning visitors were more likely to make a purchase than new visitors.
+My first question was whether sessions from returning visitors were more likely to end in a purchase than sessions from new visitors.
 
 To investigate this, I divided the number of purchasing sessions in each visitor group by the total number of sessions in that group.
 
