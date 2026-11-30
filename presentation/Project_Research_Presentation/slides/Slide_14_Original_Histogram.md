@@ -38,11 +38,13 @@ This is full-dataset descriptive exploration, including the eventual test partit
 
 ## Speaker notes — delivery script
 
-The left histogram shows non-purchasing sessions, and the right shows purchasing sessions. Both have a concentration of observations at lower page counts and long right tails. This is consistent with the differences between the means and medians.
+To see the shape of the distributions, I plotted these two histograms using the original session counts.
 
-But I noticed a problem with comparing the two panels. There are 10,422 non-purchasing sessions and only 1,908 purchasing sessions. Also, the two histograms use different bin widths, even though each contains forty bins.
+The left panel represents non-purchasing sessions, and the right represents purchasing sessions. Both distributions are right-skewed. Most sessions have relatively low page counts, but a smaller number extend far to the right. This helps explain why the means are higher than the medians.
 
-**Transition to Slide 15:** I therefore needed a common set of intervals and a comparable frequency scale.
+There is a problem, however, if we compare the bar heights directly. The non-purchase group contains many more sessions. Also, although each histogram has forty bins, the bins cover different ranges and therefore have different widths.
+
+**Transition to Slide 15:** To make the comparison more meaningful, I needed to use the same intervals and account for the unequal group sizes.
 
 ### Delivery cues
 
@@ -50,7 +52,7 @@ But I noticed a problem with comparing the two panels. There are 10,422 non-purc
 - Point to the concentration of observations at low counts and then the right tails.
 - Point to the vertical axes and explain why raw counts cannot be interpreted as relative frequencies across groups.
 - Do not estimate exact bin frequencies or claim the shape establishes causation.
-- Estimated delivery: 45–60 seconds including pauses and transition; confirm in personal rehearsal.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -86,6 +88,11 @@ But I noticed a problem with comparing the two panels. There are 10,422 non-purc
 ### Phase 03 speech continuity review
 
 - Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
+
+### Final deep speech review (Slides 13–17)
+
+- Restored the explicit raw-count interpretation and the term right-skewed, linking the observed tails to Slide 12. Explained why independent ranges produce different bin widths, not merely that the widths differ. The original PNG remains the empirical figure; no fresh pixel-level inspection was performed.
+- Reviewed the script against the documented lesson, implementation and neighboring slides. No research data, Python code or figure assets changed; personal rehearsal and projection remain pending.
 
 ## Source references
 
