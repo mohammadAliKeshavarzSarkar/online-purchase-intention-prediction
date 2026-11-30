@@ -2,7 +2,7 @@
 
 Consolidated from the six reviewed phase speeches. Slide headings are cues, not spoken text. Personal rehearsal and projection checks remain pending. Full presentation duration is unspecified.
 
-Estimated spoken words: 2739. At 120–140 words/minute, approximately 20–23 minutes before extended pauses and questions. Allow additional time for figures.
+Estimated spoken words: 2734. At 120–140 words/minute, approximately 20–23 minutes before extended pauses and questions. Allow additional time for figures.
 
 ## Slide 01 — Research Title
 
@@ -32,69 +32,75 @@ Beyond prediction, I want to investigate which features are useful and how relia
 
 ## Slide 03 — Research Motivation and Objectives
 
-A high accuracy score does not necessarily mean that a model is useful. That is why I organized my research around three objectives.
+My research is organized around three objectives.
 
-First, I want to understand the data by examining how browsing behavior and visitor characteristics are associated with purchase outcomes.
+First, I want to understand the data. I have examined how visitor characteristics and browsing behavior differ between purchasing and non-purchasing sessions.
 
-Second, I want to investigate feature relevance. My goal is to determine whether a smaller feature set can maintain or improve predictive performance, while checking whether any features contain information that would not be available at prediction time.
+Second, I want to investigate the features themselves. Feature selection means retaining a subset of the available inputs. I want to test whether fewer features can preserve or improve predictive performance. I also need to check whether those features would genuinely be available when a prediction is made.
 
-Third, I want to evaluate the models reliably. Because purchases are the minority class, I plan to compare classifiers using consistent validation conditions and metrics such as precision, recall and F1-score, alongside accuracy.
+Third, I want to evaluate the classifiers under consistent conditions. A useful model must generalize beyond its training data and identify purchasing sessions, not simply achieve high overall accuracy.
 
-These objectives guide both the analysis I have completed and the experiments I plan to conduct.
-
-To establish a scientific foundation for these decisions, I selected three academic articles.
+These objectives are informed by the machine learning literature.
 
 ## Slide 04 — Scientific Literature
 
-I selected three publications to guide different aspects of my research.
+I have selected three publications, each serving a different purpose in this research.
 
-The first is Pedro Domingos's 2012 article, which I have already studied. Its discussion of generalization, feature engineering and overfitting helps me understand why a reliable methodology matters more than simply choosing a powerful algorithm.
+The first is Pedro Domingos's 2012 article, which I have already studied. One of its central lessons is that learning a model is not enough: we must evaluate whether it generalizes to new data. That principle also guides my approach to features and overfitting.
 
-The second is a 2026 study by Zhen and colleagues. They investigate feature selection and compare several classifiers, proposing an ensemble that combines TabNet with K-nearest neighbors. This is particularly relevant to my planned feature-selection experiments.
+The second is a 2026 study by Zhen and colleagues. They examine feature selection and classifier performance, and propose an ensemble combining TabNet with K-nearest neighbors. I selected it because of its relevance to my planned model comparisons.
 
-The third, by Wang and colleagues, explores how advanced feature representations can improve classification on imbalanced data. Its evaluation provides useful reference points for assessing minority-class prediction.
+The third, by Wang and colleagues, studies learned feature representations for imbalanced purchase prediction. It provides a different perspective on representation and evaluation.
 
-Both recent studies use the same UCI Online Shoppers dataset and appear in journals ranked Q1 by SCImago for 2025. I have selected them for detailed review, not yet reproduced their results.
+Both recent studies use the same UCI dataset as my project. Their detailed methods still need to be reviewed before I can make meaningful comparisons with my own future results.
 
-These publications help guide my experimental design. Let me now explain how I have structured the research.
+With this foundation, let me show how I have organized the research.
 
 ## Slide 05 — Research Methodology
 
-I began by validating the dataset and examining its features and class distribution. I then used exploratory analysis to investigate differences between purchasing and non-purchasing sessions.
+This roadmap separates the work I have completed from the experiments that are still planned.
 
-Next, I created a stratified training and testing split and investigated PageValues as a potential source of data leakage. I also completed one-hot encoding of six categorical features, fitting the encoder on the training data and applying it to the test data.
+I started by validating the dataset and understanding its features. I then explored shopping behavior, looking for patterns and questioning the limitations of my initial findings.
 
-This marks my current research position. No classifier has been trained yet.
+Next, I created a stratified training and testing split, investigated PageValues as a possible source of leakage, and completed one-hot encoding of six categorical features.
 
-My next steps are numerical scaling and a unified preprocessing pipeline, followed by baseline models, feature selection and comparative evaluation.
+That is my current position. The categorical transformation is complete, but the full preprocessing pipeline and classifier training are not.
 
-One methodological limitation is that my earlier exploratory analysis included the full dataset. To avoid further test-driven decisions, I will perform model selection and preprocessing within the training-validation process.
+The planned stages are numerical scaling where appropriate, baseline model development, feature selection and comparative evaluation.
 
-Let me now introduce the dataset and its characteristics.
+Earlier exploration involved the full dataset, so the later evaluation has a limitation that I will explain in more detail.
+
+To understand these decisions, we need to start with the dataset itself.
 
 ## Slide 06 — Dataset Overview
 
-For this project, I selected the Online Shoppers Purchasing Intention Dataset from the UCI Machine Learning Repository.
+For this research, I used the Online Shoppers Purchasing Intention Dataset from the UCI Machine Learning Repository.
 
-I loaded the dataset in Python and checked its structure and missing values.
+I retrieved it programmatically in Python and inspected its dimensions, column names, target distribution and missing values.
 
-As the figure shows, the dataset contains 12,330 shopping sessions and 18 columns. Seventeen columns are input features, and the remaining column, Revenue, is the target that records whether a purchase occurred.
+The dataset contains 12,330 shopping sessions. As this diagram shows, I separate the seventeen input features, represented by X, from the target, represented by y. The target is Revenue, which indicates whether the session resulted in a purchase.
 
-My initial validation found no missing values in any column. However, this does not establish that all features are reliable or available at prediction time.
+Together, these form a table with eighteen columns.
 
-The next step was to understand what these features represent and how they should be prepared for machine learning.
+My initial checks found no missing values. That is a useful starting point, but it does not establish that all values are valid or that every feature is suitable for prediction.
+
+I therefore examined what the input features actually represent.
 
 ## Slide 07 — Understanding Features
 
-The seventeen input features fall into three groups in my preprocessing approach.
+I organized the seventeen original inputs into three groups according to their meaning.
 
-Ten are numerical, including page counts, browsing durations and web analytics measures. Six are categorical, describing characteristics such as visitor type, browser and traffic source. Weekend is a binary indicator.
+The first group contains ten numerical features, such as page counts, browsing durations and web analytics measures.
 
-The important distinction is between a feature's meaning and its storage type. For example, browser code four does not represent twice the quantity of browser code two.
+The second contains six categorical features, including visitor type, month and browser. Although some category labels are stored as integers, their numerical distances do not necessarily represent meaningful differences.
 
-These differences guide preprocessing: categorical labels need an appropriate representation, while numerical scaling depends on the model. Revenue remains separate as the purchase outcome.
+The final input is Weekend, which is already a binary indicator.
 
-Now that we understand the inputs, let us examine the distribution of the target.
+This distinction guides my preprocessing approach. Categorical features need an appropriate numerical representation, while the need for scaling numerical features depends on the classifier.
+
+Revenue remains separate because it is the outcome we want to predict.
+
+After understanding the inputs, I examined how frequently each target class occurs.
 
 ## Slide 08 — Class Imbalance
 
@@ -307,6 +313,6 @@ Thank you for your attention. I welcome your questions.
 
 ## Review boundaries
 
-Deep speech reviews completed for Slides 08–22. Updated individual scripts and Phases 02–06 speeches are synchronized. Slides 01–07 remain preserved for the next deep review batch.
+Deep speech reviews completed for Slides 03–22. Updated individual scripts and all six phase speeches are synchronized for the reviewed sections. Slides 01–02 remain preserved for the final deep review batch.
 
 No new experiments or performance claims. Prior full-dataset exploration limits test independence; PageValues leakage remains unproven. Numerical scaling, unified preprocessing and classifier training remain pending in the reviewed scripts. Full slide-level source and visual audit remains outstanding.
