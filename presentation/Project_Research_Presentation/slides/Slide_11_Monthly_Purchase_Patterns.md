@@ -23,7 +23,7 @@ The executed code groups the full dataset by Month and VisitorType, then aggrega
 | Nov | 419 | 128 | 30.55% | 2557 | 629 | 24.60% |
 | Dec | 335 | 75 | 22.39% | 1330 | 128 | 9.62% |
 
-New-visitor sessions have higher observed rates in nine of the ten represented months. This is an unweighted descriptive count of months, not a purchase rate or inferential test. February is the exception: zero purchases among one new-visitor session versus three purchases among 183 returning-visitor sessions. In May the gap is about 18.49 percentage points, in October 2.11 points, and in November 5.95 points, calculated from the displayed rounded rates. The spoken script highlights May and October without requiring the presenter to read all four rates aloud.
+New-visitor sessions have higher observed rates in nine of the ten represented months. This is an unweighted descriptive count of months, not a purchase rate or inferential test. February is the exception: zero purchases among one new-visitor session versus three purchases among 183 returning-visitor sessions. In May the gap is about 18.49 percentage points, in October 2.11 points, and in November 5.95 points, calculated from the displayed rounded rates. The spoken script uses the four rounded May and October rates to illustrate the changing gap; other exact rates remain available in the preparation table.
 
 This is a descriptive subgroup comparison, not a causal estimate, significance test or adjustment for all confounders. Month alone does not account for traffic sources, promotions or other differences. Session counts are not unique customer counts. January and April are absent, not zero-rate months. Other is omitted from this two-group chart but not removed from the dataset. Unequal group sizes and small denominators limit interpretation. Earlier full-dataset exploration included the eventual test partition. The findings do not establish predictive performance or resolve PageValues availability or leakage.
 
@@ -37,22 +37,24 @@ This is a descriptive subgroup comparison, not a causal estimate, significance t
 
 ## Speaker notes — delivery script
 
-To explore that question, I calculated the purchase rates separately for each month.
+I grouped the sessions by both month and visitor type, and calculated a separate purchase rate for each group.
 
-New-visitor sessions had higher rates in nine of the ten months represented in the dataset. Look at May and October: the gap is much wider in May, so the difference is not constant.
+New-visitor sessions had a higher observed purchase rate in nine of the ten months represented in the dataset.
 
-February is the exception, but there was only one new-visitor session in that month. Its zero percent rate provides very limited evidence.
+The size of the difference varied. In May, the rates were about 27.6 percent for new visitors and 9.1 percent for returning visitors. In October, they were much closer: 22.6 and 20.5 percent.
 
-The pattern is not confined to one month, but this comparison cannot establish causality.
+February was the exception. However, there was only one new-visitor session that month, and it did not end in a purchase. A zero percent rate based on one session is very limited evidence.
 
-**Transition to Slide 12:** I then turned to another behavioral feature: the number of product-page visits.
+The overall pattern is therefore visible across most represented months, but other factors could still explain the difference.
+
+**Transition to Slide 12:** I then examined another behavioral feature: the number of product-page visits.
 
 ### Delivery cues
 
 - Introduce the question, then follow the grouped bars.
 - Point to May and October to explain variation in the size of the observed difference.
 - Pause at February and emphasize the denominator.
-- Estimated delivery: 50–65 seconds including pauses and transition; confirm in personal rehearsal.
+- Estimated delivery: 60–80 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -85,6 +87,11 @@ Use a zero-based grouped bar chart on a common percentage axis. Preserve chronol
 ### Phase 03 speech continuity review
 
 - Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
+
+### Final deep speech review (Slides 08–12)
+
+- Restored selected May and October rates to make variation in the size of the association concrete. Explicitly stated the joint grouping method and February's single-session denominator. Kept the nine-of-ten result descriptive, without claiming causal adjustment or significance.
+- Checked against the relevant documented lesson and SVG source, with continuity into neighboring slides. No research data, Python implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
