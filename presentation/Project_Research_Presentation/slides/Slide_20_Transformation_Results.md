@@ -17,18 +17,20 @@ The proposed combined width is 63 + 10 numerical + 1 Weekend = 74, assuming all 
 
 ## Speaker notes — delivery script
 
-The transformation matched our expected dimensions. Six categorical inputs became sixty-three indicator columns, while the number of sessions stayed unchanged: 9,864 for training and 2,466 for testing.
+Here are the actual results of the transformation.
 
-These are the actual encoded blocks, not the complete model inputs. The next step is to combine them with ten numerical features and one Weekend indicator. If we retain all original inputs, we expect seventy-four columns in total.
+The six categorical features expanded into sixty-three indicator columns, exactly as expected from the categories observed in the training set. Both partitions kept the same number of sessions, and both now have the same sixty-three encoded columns.
 
-That combined representation is still planned. Numerical scaling and classifier training also remain pending, so these results demonstrate successful encoding, not predictive performance.
+The lower part of the figure shows the planned combined representation. By adding ten numerical features and one binary Weekend indicator, I expect seventy-four columns if all original features are retained.
 
-**Transition to Phase 06:** With that distinction in mind, let me summarize what we have achieved and what remains.
+That complete matrix has not yet been assembled. Numerical scaling and integration remain to be done.
+
+**Transition to Phase 06:** This brings us to the current stage of the research.
 
 ### Delivery cues
 
-- Point to the observed blocks before the planned width.
-- Estimated delivery: 55–75 seconds including pauses; personal rehearsal pending.
+- Point to both observed matrix shapes and say that row counts are unchanged; do not read every dimension aloud. Then point to the planned width and its all-features assumption.
+- Estimated delivery: 50–65 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -50,6 +52,11 @@ Use the original SVG; observed blocks in green, planned arithmetic in outlined n
 - Reopened Lesson 13 and implementation; confirmed both reported shapes, the six-category count sum of 63, unchanged row counts and the conditional 74-column expectation. Checked actual example rows against the documented output.
 - Checked SVG source labels, separation of observed and planned blocks, and geometry; rendered projection remains pending.
 - Editorial read-through refined the speech to distinguish encoded blocks from complete inputs and successful encoding from predictive performance. Transition from Slide 19 and into Phase 06 checked. Personal rehearsal remains pending. No experiments or implementation changes.
+
+### Final five-slide speech review
+
+- Focused the delivery on the observed matrix dimensions, matching training and testing column widths, and the conditional planned width. Removed redundant no-model disclaimers so Slide 21 can state the overall research boundary.
+- Read against the preceding and following slides and original figure source. No empirical results, figure assets or implementation files changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
