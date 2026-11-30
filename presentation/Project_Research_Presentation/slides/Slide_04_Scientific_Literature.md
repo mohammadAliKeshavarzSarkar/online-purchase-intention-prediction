@@ -34,25 +34,25 @@ One foundational article · Two recent dataset-specific studies
 
 ## Speaker notes — delivery script
 
-I selected three publications to guide different aspects of my research.
+I have selected three publications, each serving a different purpose in this research.
 
-The first is Pedro Domingos's 2012 article, which I have already studied. Its discussion of generalization, feature engineering and overfitting helps me understand why a reliable methodology matters more than simply choosing a powerful algorithm.
+The first is Pedro Domingos's 2012 article, which I have already studied. One of its central lessons is that learning a model is not enough: we must evaluate whether it generalizes to new data. That principle also guides my approach to features and overfitting.
 
-The second is a 2026 study by Zhen and colleagues. They investigate feature selection and compare several classifiers, proposing an ensemble that combines TabNet with K-nearest neighbors. This is particularly relevant to my planned feature-selection experiments.
+The second is a 2026 study by Zhen and colleagues. They examine feature selection and classifier performance, and propose an ensemble combining TabNet with K-nearest neighbors. I selected it because of its relevance to my planned model comparisons.
 
-The third, by Wang and colleagues, explores how advanced feature representations can improve classification on imbalanced data. Its evaluation provides useful reference points for assessing minority-class prediction.
+The third, by Wang and colleagues, studies learned feature representations for imbalanced purchase prediction. It provides a different perspective on representation and evaluation.
 
-Both recent studies use the same UCI Online Shoppers dataset and appear in journals ranked Q1 by SCImago for 2025. I have selected them for detailed review, not yet reproduced their results.
+Both recent studies use the same UCI dataset as my project. Their detailed methods still need to be reviewed before I can make meaningful comparisons with my own future results.
 
-**Transition to Slide 05:** These publications help guide my experimental design. Let me now explain how I have structured the research.
+**Transition to Slide 05:** With this foundation, let me show how I have organized the research.
 
 ### Delivery cues (not spoken)
 
 - Move through the three rows from foundational reading to recent related work.
 - Pronounce TabNet–KNN as “TabNet, K-nearest neighbors.”
 - Emphasize the relevance of each publication to the project, rather than the ranking alone.
-- Keep numerical benchmark scores for the optional follow-up below.
-- Estimated delivery: 75–95 seconds including transition and pauses; confirm by rehearsal.
+- Keep numerical benchmark scores and the documented SCImago ranking explanation for questions; do not equate journal quartile with article quality.
+- Estimated delivery: 70–90 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Optional benchmark explanation (only if asked)
 
@@ -79,6 +79,11 @@ Wang and colleagues report an F1-score of 0.930 and a PR-AUC of 0.915 on the Onl
 - Keep the main slide focused on contributions and research relevance. Retain reported numerical results in the optional speaker notes and existing benchmark chart instead.
 - The existing [published benchmark comparison](../../../research/figures/published_benchmark_comparison.svg) is optional backup material for questions, not a second competing chart on this slide. Its selected PR-AUC means were checked against the article's Section IV-B narrative; the original table image and standard deviations were not inspected.
 - The SVG is a project-authored literature synthesis, not a reproduction of publisher artwork.
+
+### Final deep speech review (Slides 03–07)
+
+- Rechecked publication identities, Zhen's Springer abstract and dataset declaration, and Wang's accessible article text and benchmark dataset description on 2026-11-30. Domingos's bibliographic record is consistent with the existing studied article. Kept the speech focused on relevance, not ranking or benchmark scores. The two recent papers remain selected rather than fully studied or reproduced; Zhen full text is subscription-limited. Existing rankings and detailed benchmark notes were not newly audited in this speech pass.
+- Checked the speech against the documented project sources and original SVG labels, and reviewed its transition to adjacent slides. No research data, implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## References
 
