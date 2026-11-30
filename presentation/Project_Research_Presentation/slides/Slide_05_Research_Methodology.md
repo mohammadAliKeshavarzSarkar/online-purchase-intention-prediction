@@ -42,17 +42,19 @@ From dataset exploration to planned model evaluation
 
 ## Speaker notes — delivery script
 
-I began by validating the dataset and examining its features and class distribution. I then used exploratory analysis to investigate differences between purchasing and non-purchasing sessions.
+This roadmap separates the work I have completed from the experiments that are still planned.
 
-Next, I created a stratified training and testing split and investigated PageValues as a potential source of data leakage. I also completed one-hot encoding of six categorical features, fitting the encoder on the training data and applying it to the test data.
+I started by validating the dataset and understanding its features. I then explored shopping behavior, looking for patterns and questioning the limitations of my initial findings.
 
-This marks my current research position. No classifier has been trained yet.
+Next, I created a stratified training and testing split, investigated PageValues as a possible source of leakage, and completed one-hot encoding of six categorical features.
 
-My next steps are numerical scaling and a unified preprocessing pipeline, followed by baseline models, feature selection and comparative evaluation.
+That is my current position. The categorical transformation is complete, but the full preprocessing pipeline and classifier training are not.
 
-One methodological limitation is that my earlier exploratory analysis included the full dataset. To avoid further test-driven decisions, I will perform model selection and preprocessing within the training-validation process.
+The planned stages are numerical scaling where appropriate, baseline model development, feature selection and comparative evaluation.
 
-**Transition to Phase 02:** Let me now introduce the dataset and its characteristics.
+Earlier exploration involved the full dataset, so the later evaluation has a limitation that I will explain in more detail.
+
+**Transition to Phase 02:** To understand these decisions, we need to start with the dataset itself.
 
 ### Delivery cues (not spoken)
 
@@ -62,7 +64,7 @@ One methodological limitation is that my earlier exploratory analysis included t
 - Point to the lower row only when explaining planned experiments.
 - Acknowledge the full-dataset exploration limitation without suggesting that the encoder was fitted on test data. During later cross-validation, all learned transformations must be refitted inside each training fold.
 - Treat the current test partition as previously explored; if a genuinely untouched evaluation is required, seek independent data rather than claiming that a new split of the same already-explored data eliminates this limitation.
-- Estimated delivery: 65–85 seconds, including transition and pauses. Confirm by rehearsal.
+- Estimated delivery: 60–80 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions (preparation only)
 
@@ -84,6 +86,11 @@ One methodological limitation is that my earlier exploratory analysis included t
 - The scientific foundations band is cross-cutting, not a claim that the entire literature review is finished.
 - Preserve the documented chronology: stratified split, preliminary PageValues investigation, then categorical encoding.
 - Do not add a model-performance chart or suggest that this roadmap is a trained pipeline.
+
+### Final deep speech review (Slides 03–07)
+
+- Aligned the spoken sequence to the roadmap's completed and planned bands; avoided duplicating detailed split/encoding methods and future-work speech. Preserved the prior full-dataset exposure and the distinction between preliminary leakage investigation and proof. Confirmed the implementation ends at categorical encoding.
+- Checked the speech against the documented project sources and original SVG labels, and reviewed its transition to adjacent slides. No research data, implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
