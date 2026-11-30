@@ -35,20 +35,22 @@ Product-page visits by purchase outcome
 
 ## Speaker notes — delivery script
 
-This figure summarizes four percentiles for each group. The shaded box runs from the twenty-fifth to the seventy-fifth percentile. The line inside marks the median, and the separate dot marks the ninety-fifth percentile.
+To understand the spread of product-page visits, I calculated four percentiles for each outcome group.
 
-Notice that purchasing sessions have higher values at all four reported percentiles. For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions. The box is also wider: the interquartile range, or IQR, is 42 visits for purchasing sessions and 29 for non-purchasing sessions.
+The shaded box represents the middle half of the distribution, from the first to the third quartile. The line inside marks the median, and the separate dot marks the ninety-fifth percentile.
 
-This tells us that the central part of the purchase distribution is more spread out in page-count units.
+For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions.
 
-**Transition to Slide 14:** To examine the overall shape, I created histograms for both groups.
+The width of each box is the interquartile range, or IQR. It is calculated by subtracting the first quartile from the third. Here, it is 42 visits for purchasing sessions and 29 for non-purchasing sessions. So the middle half of the purchase group spans a wider range of page counts.
+
+**Transition to Slide 14:** These summaries are useful, but they do not show the full distribution.
 
 ### Delivery cues
 
 - Explain the rectangle, line and dot before comparing the two groups.
-- Point to Q3 values of 35 and 57, then the IQR calculations.
+- Point to the Q3 values of 35 and 57, then explain Q3 minus Q1 using the IQR cards; leave the remaining exact values for questions.
 - Stress that percentages refer to sessions within each group, not the entire dataset.
-- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
+- Estimated delivery: 65–85 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -86,6 +88,11 @@ This tells us that the central part of the purchase distribution is more spread 
 ### Phase 03 speech continuity review
 
 - Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
+
+### Final deep speech review (Slides 13–17)
+
+- Made the visual explanation self-contained: distinguished the central quantile interval, median and P95 marker; retained the approximate Q3 interpretation and explicitly defined IQR as Q3 minus Q1 in page-count units. Did not infer whiskers, outliers, or predictive utility.
+- Reviewed the script against the documented lesson, implementation and neighboring slides. No research data, Python code or figure assets changed; personal rehearsal and projection remain pending.
 
 ## Source references
 
