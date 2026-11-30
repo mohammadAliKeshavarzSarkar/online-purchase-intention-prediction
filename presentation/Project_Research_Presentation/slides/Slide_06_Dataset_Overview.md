@@ -32,22 +32,24 @@ UCI Machine Learning Repository · Dataset 468
 
 ## Speaker notes — delivery script
 
-For this project, I selected the Online Shoppers Purchasing Intention Dataset from the UCI Machine Learning Repository.
+For this research, I used the Online Shoppers Purchasing Intention Dataset from the UCI Machine Learning Repository.
 
-I loaded the dataset in Python and checked its structure and missing values.
+I retrieved it programmatically in Python and inspected its dimensions, column names, target distribution and missing values.
 
-As the figure shows, the dataset contains 12,330 shopping sessions and 18 columns. Seventeen columns are input features, and the remaining column, Revenue, is the target that records whether a purchase occurred.
+The dataset contains 12,330 shopping sessions. As this diagram shows, I separate the seventeen input features, represented by X, from the target, represented by y. The target is Revenue, which indicates whether the session resulted in a purchase.
 
-My initial validation found no missing values in any column. However, this does not establish that all features are reliable or available at prediction time.
+Together, these form a table with eighteen columns.
 
-**Transition to Slide 07:** The next step was to understand what these features represent and how they should be prepared for machine learning.
+My initial checks found no missing values. That is a useful starting point, but it does not establish that all values are valid or that every feature is suitable for prediction.
+
+**Transition to Slide 07:** I therefore examined what the input features actually represent.
 
 ### Delivery cues (not spoken)
 
 - Introduce the dataset source, then point to the observed counts.
 - Explain the separation between X and y by referring to the two matrix blocks.
 - Read the shape as “twelve thousand three hundred and thirty rows and eighteen columns.”
-- Estimated speaking time: 50–65 seconds; confirm through rehearsal.
+- Estimated delivery: 50–65 seconds including pauses and transition; confirm in personal rehearsal.
 - Leave the exact class counts and evaluation implications for Slides 08–09.
 
 ### Possible professor questions (preparation only)
@@ -73,6 +75,11 @@ My initial validation found no missing values in any column. However, this does 
 - Confirmed that the visual separates 17 input columns from the target and contains no invented sample records.
 - Refined the spoken explanation to distinguish null-value validation from feature reliability and prediction-time availability.
 - Confirmed transition continuity from Slide 05 and into Slide 07. Editorial read-through only; final projected appearance and personal rehearsal remain pending.
+
+### Final deep speech review (Slides 03–07)
+
+- Explained the X/y schematic and the relationship between the 17 inputs and 18 total columns. Matched documented validation operations and avoided interpreting the schematic as sampled records. Restricted the null-check conclusion to the observed data.
+- Checked the speech against the documented project sources and original SVG labels, and reviewed its transition to adjacent slides. No research data, implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
