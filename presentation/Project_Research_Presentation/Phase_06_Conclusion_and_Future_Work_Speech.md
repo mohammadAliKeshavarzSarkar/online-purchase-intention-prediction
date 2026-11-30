@@ -2,7 +2,7 @@
 
 **Status:** Final speech review completed; ready for personal rehearsal. Projection pending.
 
-**Spoken words:** 231. Estimated delivery: approximately 2–3 minutes including pauses. Headings are cues, not spoken text.
+**Spoken words:** 249. Estimated delivery: approximately 2–3 minutes including pauses. Headings are cues, not spoken text.
 
 ## Slide 21 — Current Progress
 
@@ -26,15 +26,17 @@ First, I will define when the prediction should be made and verify which feature
 
 Second, I will complete the preprocessing pipeline, including numerical scaling where appropriate.
 
-Third, I will train and compare classifiers against a majority-class baseline, using cross-validation within the training set.
+Third, I will establish a majority-class baseline and compare classifiers and feature subsets using cross-validation within the training set.
 
-Finally, I will assess performance using accuracy, precision, recall and F1, including the PageValues comparison during validation. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
+Finally, I will assess performance using accuracy, precision, recall and F1. This includes testing whether feature selection can reduce the number of inputs without sacrificing performance, as well as the planned PageValues comparison. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
 
 The main lesson from this research is that reliable prediction requires more than choosing a powerful algorithm. It requires understanding the data, questioning the features, and evaluating the model under appropriate conditions.
 
 Thank you for your attention. I welcome your questions.
 
 ## Review notes
+
+The final whole-presentation review explicitly returns to formal feature selection, distinct from the PageValues sensitivity comparison, as part of the proposed training-validation experiments.
 
 Slide 21 summarizes the actual research contribution and its boundary; Slide 22 follows the four-stage roadmap and closes with a methodological takeaway. PageValues comparison and selection take place within training validation, not on the test partition. Earlier full-dataset exploration limits test independence. No classifier has been trained in the inspected implementation. No original figures or research data changed. Personal rehearsal remains pending.
 
