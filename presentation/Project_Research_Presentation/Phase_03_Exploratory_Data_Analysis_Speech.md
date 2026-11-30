@@ -2,7 +2,7 @@
 
 **Status:** Final phase-level scientific and editorial review completed; ready for personal rehearsal. Original PNG display checks for Slides 14–15 remain pending.
 
-**Spoken word count:** 592. Estimated delivery: approximately 5–7 minutes including brief pauses and figure-pointing; total presentation time remains unspecified. Headings are delivery cues, not spoken words.
+**Spoken word count:** 658. Estimated delivery: approximately 6–8 minutes including brief pauses and figure-pointing; total presentation time remains unspecified. Headings are delivery cues, not spoken words.
 
 ## Slide 10 — Visitor Behavior
 
@@ -40,33 +40,43 @@ To see more than the average, I examined how widely the observations were spread
 
 ## Slide 13 — Percentiles and Interquartile Range (IQR)
 
-This figure summarizes four percentiles for each group. The shaded box runs from the twenty-fifth to the seventy-fifth percentile. The line inside marks the median, and the separate dot marks the ninety-fifth percentile.
+To understand the spread of product-page visits, I calculated four percentiles for each outcome group.
 
-Notice that purchasing sessions have higher values at all four reported percentiles. For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions. The box is also wider: the interquartile range, or IQR, is 42 visits for purchasing sessions and 29 for non-purchasing sessions.
+The shaded box represents the middle half of the distribution, from the first to the third quartile. The line inside marks the median. The separate dot marks the ninety-fifth percentile, not an individual outlier.
 
-This tells us that the central part of the purchase distribution is more spread out in page-count units.
+Purchasing sessions have higher values at all four reported percentiles. For example, roughly three quarters of purchasing sessions recorded 57 visits or fewer, compared with 35 for non-purchasing sessions.
 
-To examine the overall shape, I created histograms for both groups.
+The width of each box is the interquartile range, or IQR. It is calculated by subtracting the first quartile from the third. Here, it is 42 visits for purchasing sessions and 29 for non-purchasing sessions. So the middle half of the purchase group spans a wider range of page counts.
+
+These summaries are useful, but they do not show the full distribution.
 
 ## Slide 14 — Product-Page Visits: Original Histogram
 
-The left histogram shows non-purchasing sessions, and the right shows purchasing sessions. Both have a concentration of observations at lower page counts and long right tails. This is consistent with the differences between the means and medians.
+To see the shape of the distributions, I plotted these two histograms using the original session counts.
 
-But I noticed a problem with comparing the two panels. There are 10,422 non-purchasing sessions and only 1,908 purchasing sessions. Also, the two histograms use different bin widths, even though each contains forty bins.
+The left panel represents non-purchasing sessions, and the right represents purchasing sessions. Both distributions are right-skewed. Most sessions have relatively low page counts, but a smaller number extend far to the right. This helps explain why the means are higher than the medians.
 
-I therefore needed a common set of intervals and a comparable frequency scale.
+There is a problem, however, if we compare the bar heights directly. The non-purchase group contains many more sessions. Also, although each histogram has forty bins, the bins cover different ranges and therefore have different widths.
+
+To make the comparison more meaningful, I needed to use the same intervals and account for the unequal group sizes.
 
 ## Slide 15 — Product-Page Visits: Normalized Histogram
 
-In this revised histogram, both groups use the same ten-visit intervals. Each bar shows the percentage of its own outcome group that falls within that interval.
+I addressed both problems by using shared ten-visit intervals and expressing the frequencies as percentages within each group.
 
-Low page counts are more common among non-purchasing sessions, while purchasing sessions have higher percentages in several moderate and higher intervals. But there is substantial overlap, so this feature alone does not perfectly separate the outcomes.
+This means that a bar represents the proportion of sessions in its own outcome group, not the probability of purchasing.
 
-Notice that the displayed range ends at 210 visits. Higher counts are not shown, but they remain in the dataset and in the percentage denominators.
+The blue bars are for non-purchasing sessions, and the orange bars are for purchasing sessions. Low page counts are more common in the non-purchase group, while the purchase group has higher percentages in several intervals, including around twenty to forty visits.
 
-These exploratory findings help identify features worth investigating, but they do not establish predictive performance. I then created a stratified train-test split to structure the subsequent evaluation. However, I had already explored the full dataset, and that remains a limitation.
+There is still substantial overlap between the distributions. These patterns motivate further investigation, but they do not tell us how accurately a model can predict purchases.
+
+The plot ends at 210 visits. Larger counts remain in the dataset and in the percentage denominators.
+
+To evaluate a future model, I then introduced a training and testing split.
 
 ## Review and rehearsal notes
+
+- Deep speech review of Slides 13–17 synchronized the revised sections; preserved all other slide scripts. Original PNG visual display checks and personal rehearsal remain pending.
 
 - All six scripts have been refined together to avoid repeated introductions, reduce spoken numerical detail where the figure already shows it, and create a continuous research narrative. This master speech is synchronized with the latest individual slide scripts, with transition labels removed.
 - The speech retains the observed purchase-rate differences, February sample-size limitation, mean/median and maximum comparisons, quantile and IQR interpretation, original histogram limitations, and normalized histogram denominator and display-range caveats.
