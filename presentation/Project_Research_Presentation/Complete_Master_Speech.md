@@ -2,7 +2,7 @@
 
 Consolidated from the six reviewed phase speeches. Slide headings are cues, not spoken text. Personal rehearsal and projection checks remain pending. Full presentation duration is unspecified.
 
-Estimated spoken words: 2454. At 120–140 words/minute, approximately 18–21 minutes before extended pauses and questions. Allow additional time for figures.
+Estimated spoken words: 2490. At 120–140 words/minute, approximately 18–21 minutes before extended pauses and questions. Allow additional time for figures.
 
 ## Slide 01 — Research Title
 
@@ -204,57 +204,69 @@ Could the recorded feature contain information from the purchase we want to pred
 
 ## Slide 18 — Potential Data Leakage
 
-I examined that question by comparing PageValues across the two outcome groups. A nonzero value appeared in about eleven percent of non-purchasing sessions, compared with eighty-one percent of purchasing sessions. The correlation with Revenue was about zero point four nine.
+To investigate this possibility, I first examined how PageValues differs between purchasing and non-purchasing sessions.
 
-These results show an association, not proof of leakage. The feature may reflect valid historical information, or it may include information from the current transaction. This analysis also used the full dataset after the split.
+As the bars show, about eleven percent of non-purchasing sessions had a value above zero, compared with eighty-one percent of purchasing sessions. The Pearson correlation with Revenue was about zero point four nine.
 
-I therefore plan to compare models with all seventeen raw features and with sixteen, excluding PageValues. Both configurations will use the same training cross-validation folds and evaluation metrics. This will measure its influence on performance, but cannot by itself establish leakage.
+The association is substantial, but it does not establish leakage. If PageValues includes information unavailable when a prediction is made, it could give the model an unfair advantage. We do not yet know exactly how the feature was constructed.
 
-That comparison is still pending. Meanwhile, I began preparing the features through categorical encoding.
+This analysis also included the test observations.
+
+I plan to compare two configurations: all seventeen original features and sixteen without PageValues, using the same training cross-validation folds and metrics. A performance difference would show how sensitive the results are to this feature, not prove leakage.
+
+Before making that comparison, I need to complete the preprocessing. I began with categorical encoding.
 
 ## Slide 19 — Categorical Encoding
 
-Some of our inputs, such as browser identifiers, are stored as numbers but represent categories rather than quantities. To represent these categories without introducing an artificial ranking, I used one-hot encoding.
+Not every number in the dataset represents a quantity. For example, browser code four is not twice browser code two. Treating these codes as measurements could introduce an artificial ordering.
 
-Consider this illustrative example. A new visitor is represented by one in the New column and zero in the other two. A returning visitor activates a different column. Each indicator describes category membership, not whether a purchase occurred.
+I used one-hot encoding to represent six categorical features.
 
-I learned the category mapping from the training set and applied it unchanged to the test set. If an unseen category appears, its corresponding block contains only zeros.
+Look at the VisitorType example. A new visitor has a one in the New column and zeros in the Other and Returning columns. A returning visitor activates the Returning column instead. These indicators describe category membership, not purchase outcome.
 
-I applied this method to six categorical features. Let us look at the actual transformation results.
+I fitted the encoder on the training data and applied the same mapping to the test data. An unseen category would produce zeros in its own block, rather than changing the learned columns.
+
+The resulting dimensions are shown on the next slide.
 
 ## Slide 20 — Transformation Results
 
-The transformation matched our expected dimensions. Six categorical inputs became sixty-three indicator columns, while the number of sessions stayed unchanged: 9,864 for training and 2,466 for testing.
+Here are the actual results of the transformation.
 
-These are the actual encoded blocks, not the complete model inputs. The next step is to combine them with ten numerical features and one Weekend indicator. If we retain all original inputs, we expect seventy-four columns in total.
+The six categorical features expanded into sixty-three indicator columns, exactly as expected from the categories observed in the training set. Both partitions kept the same number of sessions, and both now have the same sixty-three encoded columns.
 
-That combined representation is still planned. Numerical scaling and classifier training also remain pending, so these results demonstrate successful encoding, not predictive performance.
+The lower part of the figure shows the planned combined representation. By adding ten numerical features and one binary Weekend indicator, I expect seventy-four columns if all original features are retained.
 
-With that distinction in mind, let me summarize what we have achieved and what remains.
+That complete matrix has not yet been assembled. Numerical scaling and integration remain to be done.
+
+This brings us to the current stage of the research.
 
 ## Slide 21 — Current Progress
 
-At this stage, my research has established the data foundation for purchase prediction and identified several important methodological challenges.
+Looking back at the research so far, I have made progress in three areas.
 
-The exploratory analysis revealed class imbalance and differences in visitor behavior. I also investigated PageValues, whose suitability for prediction still requires further examination.
+First, the exploratory analysis helped me understand the dataset, particularly its class imbalance and the differences in shopping behavior.
 
-On the implementation side, I created a stratified training and testing split and successfully transformed six categorical features into sixty-three indicator columns.
+Second, I identified a methodological concern: some features may contain information that is not available when a prediction is made.
 
-However, the complete preprocessing pipeline and classifier training remain unfinished. Therefore, these achievements demonstrate research progress rather than predictive performance.
+Third, I established an initial data preparation workflow, including stratified partitioning and categorical encoding.
 
-These findings and limitations define the next stage of my research.
+These are the foundations of the next modeling stage. I have not yet trained a classifier, so I cannot report predictive performance.
+
+The remaining work follows directly from what this investigation has revealed.
 
 ## Slide 22 — Conclusion and Future Work
 
-The next stage of my research is to move from understanding the dataset to developing and evaluating predictive models.
+My next steps follow four stages.
 
-First, I will establish which features are available at the intended prediction time, especially PageValues. Then I will complete preprocessing and compare classifiers against a simple baseline using training-only validation.
+First, I will define when the prediction should be made and verify which features are available at that point.
 
-Because the dataset is imbalanced, I will report precision, recall and F1 alongside accuracy. Comparing models with and without PageValues will help assess its predictive contribution, but cannot by itself establish leakage.
+Second, I will complete the preprocessing pipeline, including numerical scaling where appropriate.
 
-I will reserve the test partition for final evaluation, while acknowledging that earlier exploration included those observations.
+Third, I will train and compare classifiers against a majority-class baseline, using cross-validation within the training set.
 
-In conclusion, this research has established a foundation for purchase prediction, not yet a validated predictor.
+Finally, I will assess performance using accuracy, precision, recall and F1, including the PageValues comparison during validation. I will reserve the test set for evaluating the selected approach, while acknowledging that those observations were explored earlier.
+
+The main lesson from this research is that reliable prediction requires more than choosing a powerful algorithm. It requires understanding the data, questioning the features, and evaluating the model under appropriate conditions.
 
 Thank you for your attention. I welcome your questions.
 
@@ -268,5 +280,7 @@ Thank you for your attention. I welcome your questions.
 - [Phase_06_Conclusion_and_Future_Work_Speech.md](Phase_06_Conclusion_and_Future_Work_Speech.md)
 
 ## Review boundaries
+
+Final five-slide speech review completed for Slides 18–22; updated individual scripts and Phases 04–06 speeches synchronized. The first 17 slide scripts were preserved in this pass.
 
 No new experiments or performance claims. Prior full-dataset exploration limits test independence; PageValues leakage remains unproven. Numerical scaling, unified preprocessing and classifier training remain pending in the reviewed scripts. Full slide-level source and visual audit remains outstanding.
