@@ -47,22 +47,26 @@ Earlier exploratory work used all rows, including the eventual test partition. T
 
 ## Speaker notes — delivery script
 
-In this revised histogram, both groups use the same ten-visit intervals. Each bar shows the percentage of its own outcome group that falls within that interval.
+I addressed both problems by using shared ten-visit intervals and expressing the frequencies as percentages within each group.
 
-Low page counts are more common among non-purchasing sessions, while purchasing sessions have higher percentages in several moderate and higher intervals. But there is substantial overlap, so this feature alone does not perfectly separate the outcomes.
+This means that a bar represents the proportion of sessions in its own outcome group, not the probability of purchasing.
 
-Notice that the displayed range ends at 210 visits. Higher counts are not shown, but they remain in the dataset and in the percentage denominators.
+The blue bars are for non-purchasing sessions, and the orange bars are for purchasing sessions. Low page counts are more common in the non-purchase group, while the purchase group has higher percentages in several intervals, including around twenty to forty visits.
 
-**Transition to Phase 04:** These exploratory findings help identify features worth investigating, but they do not establish predictive performance. I then created a stratified train-test split to structure the subsequent evaluation. However, I had already explored the full dataset, and that remains a limitation.
+There is still substantial overlap between the distributions. These patterns motivate further investigation, but they do not tell us how accurately a model can predict purchases.
+
+The plot ends at 210 visits. Larger counts remain in the dataset and in the percentage denominators.
+
+**Transition to Phase 04:** To evaluate a future model, I then introduced a training and testing split.
 
 ### Delivery cues
 
 - Point to the shared horizontal intervals and the percentage y-axis.
 - Identify blue as no purchase and orange as purchase, following the actual Python figure rather than the custom SVG palette.
 - Explain that each bar uses its own group's full denominator. It is not the probability of purchasing given a page count.
-- Point to the low-count region and overlap; do not state visual estimates as exact values.
+- Point to the low-count region, the intervals around 20–40 visits, and the overlap; do not state visual estimates as exact values.
 - Mention the 210-visit display boundary and that observations beyond it remain in the dataset.
-- Estimated delivery: 60–80 seconds including pauses and transition; confirm in personal rehearsal.
+- Estimated delivery: 65–85 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -94,6 +98,11 @@ Notice that the displayed range ends at 210 visits. Higher counts are not shown,
 ### Phase 03 speech continuity review
 
 - Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
+
+### Final deep speech review (Slides 13–17)
+
+- Explained the denominator and conditioning direction, named the actual plotted colors, and used the documented qualitative 20–40 interval finding rather than treating earlier visual estimates as exact measurements. Avoided claiming that grouped-bin overlap alone proves impossibility of perfect classification at individual integer counts. Moved the spoken test-exposure caveat to Slide 16 while retaining it in preparation notes.
+- Reviewed the script against the documented lesson, implementation and neighboring slides. No research data, Python code or figure assets changed; personal rehearsal and projection remain pending.
 
 ## Source references
 
