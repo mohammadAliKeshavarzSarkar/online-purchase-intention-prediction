@@ -1,31 +1,37 @@
 # Phase 02 — Understanding the Dataset: Master Speech
 
 **Status:** Consolidated reviewed scripts, ready for personal rehearsal.
-**Estimated length:** 445 words; approximately 4–5 minutes including pauses.5–4.5 minutes including pauses. Total presentation duration remains unspecified.
+**Estimated length:** 470 words; approximately 4–5 minutes including pauses. Total presentation duration remains unspecified.
 
 ## Slide 06 — Dataset Overview
 
-For this project, I selected the Online Shoppers Purchasing Intention Dataset from the UCI Machine Learning Repository.
+For this research, I used the Online Shoppers Purchasing Intention Dataset from the UCI Machine Learning Repository.
 
-I loaded the dataset in Python and checked its structure and missing values.
+I retrieved it programmatically in Python and inspected its dimensions, column names, target distribution and missing values.
 
-As the figure shows, the dataset contains 12,330 shopping sessions and 18 columns. Seventeen columns are input features, and the remaining column, Revenue, is the target that records whether a purchase occurred.
+The dataset contains 12,330 shopping sessions. As this diagram shows, I separate the seventeen input features, represented by X, from the target, represented by y. The target is Revenue, which indicates whether the session resulted in a purchase.
 
-My initial validation found no missing values in any column. However, this does not establish that all features are reliable or available at prediction time.
+Together, these form a table with eighteen columns.
 
-The next step was to understand what these features represent and how they should be prepared for machine learning.
+My initial checks found no missing values. That is a useful starting point, but it does not establish that all values are valid or that every feature is suitable for prediction.
+
+I therefore examined what the input features actually represent.
 
 ## Slide 07 — Understanding Features
 
-The seventeen input features fall into three groups in my preprocessing approach.
+I organized the seventeen original inputs into three groups according to their meaning.
 
-Ten are numerical, including page counts, browsing durations and web analytics measures. Six are categorical, describing characteristics such as visitor type, browser and traffic source. Weekend is a binary indicator.
+The first group contains ten numerical features, such as page counts, browsing durations and web analytics measures.
 
-The important distinction is between a feature's meaning and its storage type. For example, browser code four does not represent twice the quantity of browser code two.
+The second contains six categorical features, including visitor type, month and browser. Although some category labels are stored as integers, their numerical distances do not necessarily represent meaningful differences.
 
-These differences guide preprocessing: categorical labels need an appropriate representation, while numerical scaling depends on the model. Revenue remains separate as the purchase outcome.
+The final input is Weekend, which is already a binary indicator.
 
-Now that we understand the inputs, let us examine the distribution of the target.
+This distinction guides my preprocessing approach. Categorical features need an appropriate numerical representation, while the need for scaling numerical features depends on the classifier.
+
+Revenue remains separate because it is the outcome we want to predict.
+
+After understanding the inputs, I examined how frequently each target class occurs.
 
 ## Slide 08 — Class Imbalance
 
@@ -56,6 +62,8 @@ These numbers are illustrative, not results from my project.
 With the evaluation criteria established, I began exploring the actual behavior recorded in the dataset.
 
 ## Review and preparation notes
+
+Deep speech review of Slides 06–07 completed: clarified feature-target separation, null-check limitations, semantic feature grouping and model-dependent scaling. All four Phase 02 scripts have now received deep review.
 
 Deep speech review of Slides 08–09 completed; clarified the majority-class reference, the hypothetical confusion counts and metric denominators. Scripts synchronized with the individual slides.
 
