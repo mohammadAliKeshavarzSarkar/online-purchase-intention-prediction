@@ -21,7 +21,7 @@ For that purpose, I will evaluate precision, recall and F1 alongside accuracy, t
 
 Consider the hypothetical example on this slide. A classifier correctly identifies fifteen purchases, predicts ten additional purchases that do not occur, and misses five actual purchases.
 
-Of the twenty-five sessions predicted to end in a purchase, fifteen actually purchased. That gives us sixty percent precision.
+Of the twenty-five sessions predicted to end in a purchase, fifteen actually ended in a purchase. That gives us sixty percent precision.
 
 Of the twenty actual purchasing sessions, fifteen were identified. That gives us seventy-five percent recall.
 
@@ -62,6 +62,10 @@ Use the three aligned metric cards; preserve the hypothetical label and distingu
 
 - Organized the hypothetical example around actual and predicted denominators; independently checked TP=15, FP=10, FN=5, precision 60%, recall 75%, F1 66.7%. The lesson's spam example is not presented as project output. TN remains unspecified; no hypothetical accuracy is implied.
 - Checked against the relevant documented lesson and SVG source, with continuity into neighboring slides. No research data, Python implementation or figure assets changed. Personal rehearsal and projection remain pending.
+
+### Whole-presentation speech review
+
+- Whole-presentation read-through: clarified session-level wording in the hypothetical example; counts and metrics unchanged.
 
 ## Source references
 
