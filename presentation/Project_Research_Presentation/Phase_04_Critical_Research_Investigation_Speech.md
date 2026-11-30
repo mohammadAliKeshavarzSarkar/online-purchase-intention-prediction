@@ -2,27 +2,33 @@
 
 **Status:** Final phase-level scientific and editorial review completed; ready for personal rehearsal. SVG projection checks remain pending.
 
-**Spoken word count:** 358. Estimated delivery: approximately 3–4 minutes including pauses and figure-pointing; actual timing depends on rehearsal. Total presentation duration is unspecified. Headings are delivery cues, not spoken words.
+**Spoken word count:** 404. Estimated delivery: approximately 3–5 minutes including pauses and figure-pointing; actual timing depends on rehearsal. Total presentation duration is unspecified. Headings are delivery cues, not spoken words.
 
 ## Slide 16 — Training and Testing Split
 
-I reserved eighty percent of the sessions for training and twenty percent for testing. That gives us 9,864 training sessions and 2,466 test sessions.
+I divided the dataset into eighty percent for training and twenty percent for testing. As the figure shows, that gives us 9,864 training sessions and 2,466 test sessions.
 
-Notice that the purchase proportion is about 15.5 percent in both sets. This is the purpose of stratification: it preserves the class proportions rather than balancing the classes.
+I used stratification because purchases represent only about 15.5 percent of the observations. Notice that this proportion is almost identical in both sets. Stratification preserves the class distribution; it does not balance the classes.
 
-I will use the training set to fit preprocessing and validate models, reserving the test set for final evaluation. As mentioned earlier, the full dataset has already been explored, which limits the independence of that evaluation.
+During model development, I will fit preprocessing and validate models using the training data, with learned transformations fitted separately inside each training fold. The test set is reserved for final evaluation.
 
-A split alone cannot prevent leakage. I also needed to investigate what individual features represent, especially PageValues.
+However, I had already explored the full dataset, including these test observations. This limits the independence of that evaluation.
+
+A split alone is not enough. We must also ask whether each feature would be available when making a prediction.
 
 ## Slide 17 — Understanding PageValues
 
-Page Value is a web analytics metric that assigns monetary value to pages associated with conversions. It is not the amount spent by an individual visitor.
+One feature that deserves particular attention is PageValues.
 
-Consider this hypothetical example. Three sessions view the same product page. Two end in purchases of one hundred dollars each after viewing the page, and the third ends without a purchase. With two hundred dollars in attributed revenue, three eligible unique pageviews and no additional goal value, the Page Value is about sixty-seven dollars.
+In legacy web analytics, Page Value describes the monetary value attributed to a page based on conversions associated with it. It is not the amount an individual visitor spends.
 
-This illustrates the concept, but we do not know the dataset's exact calculation.
+Consider this hypothetical example. Three sessions view the same product page. Two lead to purchases of one hundred dollars each after viewing the page, and one ends without a purchase.
 
-Could the recorded feature contain information from the purchase we want to predict?
+Assuming those three eligible unique pageviews and no additional goal value, we divide the two hundred dollars of attributed revenue by three. The Page Value is approximately sixty-seven dollars per unique pageview.
+
+This explains the concept, not the exact calculation used in our dataset.
+
+Could the recorded PageValues feature contain information from the purchase we want to predict?
 
 ## Slide 18 — Potential Data Leakage
 
@@ -39,6 +45,8 @@ I plan to compare two configurations: all seventeen original features and sixtee
 Before making that comparison, I need to complete the preprocessing. I began with categorical encoding.
 
 ## Review and rehearsal notes
+
+- Deep speech review of Slides 13–17 synchronized the revised sections; preserved all other slide scripts. Original PNG visual display checks and personal rehearsal remain pending.
 
 - Final five-slide speech review synchronized the revised script(s) and clarified the distinct role of each slide. No experimental results or visuals changed.
 
