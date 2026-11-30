@@ -26,19 +26,21 @@ Stratification approximately preserves target proportions; it does not balance c
 
 ## Speaker notes — delivery script
 
-I reserved eighty percent of the sessions for training and twenty percent for testing. That gives us 9,864 training sessions and 2,466 test sessions.
+I divided the dataset into eighty percent for training and twenty percent for testing. As the figure shows, that gives us 9,864 training sessions and 2,466 test sessions.
 
-Notice that the purchase proportion is about 15.5 percent in both sets. This is the purpose of stratification: it preserves the class proportions rather than balancing the classes.
+I used stratification because purchases represent only about 15.5 percent of the observations. Notice that this proportion is almost identical in both sets. Stratification preserves the class distribution; it does not balance the classes.
 
-I will use the training set to fit preprocessing and validate models, reserving the test set for final evaluation. As mentioned earlier, the full dataset has already been explored, which limits the independence of that evaluation.
+During model development, I will fit preprocessing and validate models using the training data, with learned transformations fitted separately inside each training fold. The test set is reserved for final evaluation.
 
-**Transition to Slide 17:** A split alone cannot prevent leakage. I also needed to investigate what individual features represent, especially PageValues.
+However, I had already explored the full dataset, including these test observations. This limits the independence of that evaluation.
+
+**Transition to Slide 17:** A split alone is not enough. We must also ask whether each feature would be available when making a prediction.
 
 ### Delivery cues
 
 - Point to the 80/20 partition first, then the nearly identical purchase proportions.
 - Distinguish stratification from balancing and acknowledge earlier exploration.
-- Estimated delivery: 55–75 seconds including pauses and transition; confirm through personal rehearsal.
+- Estimated delivery: 60–80 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -61,6 +63,11 @@ I will use the training set to fit preprocessing and validate models, reserving 
 ### Phase 04 final speech continuity review
 
 - Refined the spoken script against the documented experiments and neighboring slides to remove repeated introductions and make the methodological argument easier to deliver. Preserved the distinction between observed findings, unresolved feature construction and planned modeling. No new experiments or changes to the original visual assets. Personal rehearsal and projection remain pending.
+
+### Final deep speech review (Slides 13–17)
+
+- Connected stratification to observed imbalance, clarified fold-specific preprocessing and the intended final test use, and placed prior test exposure at the point of discussing evaluation. No classifier training or unseen-test claim is implied.
+- Reviewed the script against the documented lesson, implementation and neighboring slides. No research data, Python code or figure assets changed; personal rehearsal and projection remain pending.
 
 ## Source references
 
