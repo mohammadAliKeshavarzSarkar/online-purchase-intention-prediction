@@ -27,21 +27,23 @@ Other has only 85 sessions; avoid overinterpreting its rate. Month, traffic sour
 
 ## Speaker notes — delivery script
 
-I started with a question: are returning-visitor sessions more likely to end in a purchase?
+My first question was whether returning visitors were more likely to make a purchase than new visitors.
 
-To compare the groups fairly, I calculated the percentage of sessions that resulted in a purchase.
+To investigate this, I divided the number of purchasing sessions in each visitor group by the total number of sessions in that group.
 
-The new-visitor group had a purchase rate of 24.9 percent, compared with 13.9 percent for returning visitors. Yet returning visitors accounted for more purchases in total because their group was much larger.
+The result was interesting. New-visitor sessions had a purchase rate of 24.9 percent, compared with 13.9 percent for returning visitors.
 
-The Other category contains only 85 sessions, so its rate needs particular caution.
+Yet returning visitors contributed 1,470 purchasing sessions, compared with 422 for new visitors. Their group was much larger, which explains why the higher count and the lower rate can coexist.
 
-**Transition to Slide 11:** Would this difference remain if I compared the groups within the same month?
+The Other category contains only 85 sessions, so I interpret its rate cautiously.
+
+**Transition to Slide 11:** Would the same pattern remain if I compared new and returning visitors within each month?
 
 ### Delivery cues
 
-- Point to the percentage bars, then the denominators.
+- Point to the rate bars, then the purchase counts and group denominators on the right; make the count-versus-rate distinction explicit.
 - Emphasize rate versus count; do not call the groups unique customers.
-- Estimated delivery: 45–60 seconds including pauses and transition; confirm in personal rehearsal.
+- Estimated delivery: 55–75 seconds including pauses and transition; confirm in personal rehearsal.
 
 ### Possible professor questions
 
@@ -67,6 +69,11 @@ Use zero-based bars on a common percentage scale, with exact denominators. Color
 ### Phase 03 speech continuity review
 
 - Revised the spoken script as part of the complete phase read-through: removed repeated opening/transition explanations, retained documented findings, and used shorter, natural spoken sentences. Detailed preparation notes and original visuals remain intact. Timing is estimated; personal rehearsal and projection checks remain pending.
+
+### Final deep speech review (Slides 08–12)
+
+- Restored the actual purchase counts alongside the rates so the apparent count-versus-rate contradiction is concrete. Specified within-group denominators and session-level interpretation. Retained Other's small denominator and the within-month research question.
+- Checked against the relevant documented lesson and SVG source, with continuity into neighboring slides. No research data, Python implementation or figure assets changed. Personal rehearsal and projection remain pending.
 
 ## Source references
 
