@@ -14,6 +14,10 @@ This directory documents the scientific foundations, selected literature and met
 | [Zhen et al.](#zhen-et-al-2026--tabnet-based-ensemble-learning) | Feature selection and ensemble classification | 2026 | [Q1][sjr-zhen] | Selected |
 | [Wang et al.](#wang-et-al-2026--adversarial-disentanglement) | Robust classification of purchasing behavior | 2026 | [Q1][sjr-wang] | Selected |
 
+https://link.springer.com/article/10.1007/s41060-026-01104-x
+https://ieeexplore.ieee.org/document/11544088
+https://homes.cs.washington.edu/~pedrod/papers/cacm12o.pdf
+
 ¹ Q1 denotes the documented SCImago/SJR 2025 journal quartile, not Clarivate JCR Q1 or an assessment of individual article quality.
 
 ### Selection rationale
